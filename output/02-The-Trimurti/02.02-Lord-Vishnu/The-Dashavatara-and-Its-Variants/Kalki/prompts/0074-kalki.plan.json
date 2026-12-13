@@ -1,0 +1,32 @@
+{
+  "subject": "Kalki, the two-armed future horse-riding avatar, carrying a sword on the wingless white horse Devadatta",
+  "form": "ONE mature youthful-adult masculine HUMAN head, exactly TWO arms and TWO human legs. Cloud-blue complexion in familiar Vishnu devotional painted convention, noble resolute anime face, dark wind-swept hair, white Vaishnava mark and a compact distinctive gold warrior diadem rather than Rama's tall kirita. Ivory/gold traditional warrior tunic over opaque crimson trousers/dhoti-like riding drape, restrained gold chest/arm ornaments and deep red sash, traditional boots. No modern military gear, firearms, futuristic armor, horse head on deity, centaur body or four-arm conch/discus variant. Deity-RIGHT hand grips ONE recognizable steel curved sword raised diagonally upward away from own head and horse ears, entire blade/hilt clear. Deity-LEFT hand holds TWO connected leather reins leading naturally to the horse bridle, no free extra blessing hand, shield or second sword. Sword gleams in light, not an obscuring huge flame.",
+  "scene": "Kalki rides forward along an open road as storm clouds part toward a new dawn, resolute renewal and protective purpose. Mythic future scene, not a claim about a living person or dated prediction. No victims, battle crowd, gore, corpse or modern political symbols. Focus on the rider's clear sword/rein control and the white horse's purposeful stride.",
+  "environment": "Wide ochre-earth road crossing an open windswept plain, sparse low grass and dark distant hills, slate-violet retreating storm clouds with a pale gold/rose dawn break near horizon. Restrained dust at hoof level without hiding leg connections. No forest grove, palace garden, repeated waterfall, snowy temple terrace or cosmic Earth. Quiet sky behind sword/crown, luminous road leads into depth.",
+  "pose": "Gentle three-quarter side view of horse facing viewer-left, walking purposefully rather than rearing. Horse back/saddle established before rider: Kalki pelvis rests securely in saddle, thighs straddle barrel, each knee bends down toward a stirrup; near boot visible in stirrup, far boot may be naturally concealed by horse/garment. Exactly TWO underlying rider legs, do not add a floating far foot. Upright balanced torso follows saddle movement, right sword arm bent/raised with traceable shoulder/elbow/wrist, left rein arm low and forward. Horse has THREE hooves contacting road and ONE foreleg lifted in a small walking step with coherent shoulder-knee-fetlock chain. Complete rider head/sword blade/sash/boots and full horse ears/muzzle/mane/barrel/four underlying legs/hooves/tail inside central80percent square width/height with comfortable margins above and ground below. No accidental sword/horse-tail/hoof crop.",
+  "companions": "ONE Devadatta, a normal wingless WHITE HORSE with ONE long equine head, TWO ears, FOUR legs/hooves and ONE long flowing tail. No wings, horn, extra head or mythical bird parts. Elegant mature proportions, designed drawn mane/tail groups, expressive equine eye/muzzle, modest gold/crimson saddlecloth and coherent bridle/bit/reins/stirrups. Reins continuous from left hand to bridle without passing through horse neck; saddle supports rider, no human-horse body fusion. Far legs may overlap naturally but underlying four-leg stance must be plausible. No other animal or attendant. Horse uses same fine-contour2D anime/painted technique as rider, not a realistic photo or CGI horse.",
+  "lighting": "White horse/ivory-gold clothing, cloud-blue rider/crimson sash against violet-slate storm and warm apricot dawn. Fine selective DRAWN2D anime face/hand contours, deliberately designed equine muzzle/ears/legs, painted shadow planes and grouped mane/tail strokes, illustrated metal/textiles/road/clouds. Soft luminous atmospheric depth, no plastic horse, realistic groomed CGI hair, photographic landscape, videogame armor render or rigid flat poster. Keep sword edge and rein grip readable without bloom.",
+  "sources": [
+    {
+      "title": "Local catalogue Kalki and Devadatta qualification",
+      "path": "Comprehensive_List_Of_Hindu_Gods_And_Deities.md",
+      "line": 237,
+      "use": "Future avatar; following paragraph says wings must not be added without source. Wingless horse selected."
+    },
+    {
+      "title": "Bhagavata12.2.19-20",
+      "url": "https://vedabase.io/en/library/sb/12/2/19-20/",
+      "use": "Riding named Devadatta with sword; scene uses journey motif without graphic conflict. Blue complexion/garments/hand laterality/walking road are disclosed devotional artistic choices, not claims that verse specifies every visual detail."
+    },
+    {
+      "title": "British Museum Kalki riding white horse1940,0713,0.138",
+      "url": "https://www.britishmuseum.org/collection/object/A_1940-0713-0-138",
+      "use": "Institutional indexed identity confirms human rider/white horse type, kept separate from other four-arm horse-neck-emergence variants."
+    },
+    {
+      "title": "A.Krishna Sastri South-Indian Images Chapter3VIII",
+      "url": "https://en.wikisource.org/wiki/South-Indian_Images_of_Gods_and_Goddesses/Chapter_3",
+      "use": "Horseback hero sword-in-hand future avatar type. No claim of exact historical costume or modern identity."
+    }
+  ]
+}
