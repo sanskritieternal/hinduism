@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v1 PNG. Katyayani reads as the sixth Navadurga warrior form: one crowned adult female head, four separate arms, deity-left upper sword and lower lotus, deity-right upper abhaya and lower varada, seated over one alert lion. The distant citadel suggests impending conflict but no Mahishasura is depicted; this remains the recorded selected interpretation rather than an asserted canonical episode. A tiny central brow mark functions as the planned third-eye cue without a large separate painted eye.",
+    "Both feet are visible as separate bare feet with ankles, toes and stone-step contact. Two draped knee-shin volumes descend from the supported seated pelvis under opaque red-orange sari; thighs and exact seat/hip contact are partly concealed by cloth and lion mane, so continuity is visually inferred, not directly seen. All four shoulder-elbow-hand chains are readable and neither sword nor lotus intersects head, torso or lion. The sword tip has sky clearance.",
+    "The lion has a single mane/muzzle, broad torso, four ground-contact paws and tail fully inside the square; rear body is partly behind the sari as expected. Crown, blade, sari hem and both feet have margins. Warm sunset against cool storm/citadel, restrained flower garland, fine 2D anime outlines on face/hands/feet/lion and painted cloth/stone depth give a distinctive warrior scene. No visible text, watermark, logo, border, accidental crop or material structural defect. True PNG is 1254 x 1254, below the requested 2000 target; no resize was applied. Exact V8.0 19-section submission, full archive and source/foot plan are saved with this first attempt."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Katyayani of catalogue section 3.1 line 512, four-arm sword-bearing lion form, selected distinct from eight-plus-arm battle Durga."},
+    {"label":"Features/attire","pass":true,"evidence":"Fierce calm adult face, golden-brown illustrated complexion, black hair, ornate crown, modest opaque red-orange sari and flower garland; small third-eye cue."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms on each side and two underlying legs; shoulders, elbows, wrists and two draped lower-leg paths reviewed. Concealed thigh/seat anatomy not claimed directly visible."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two distinct bare feet with ankles/toes on forward stone step; separate contact shadows and draped shin-knee paths, no concealment exception."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-left upper sword grip and lower lotus stem, deity-right upper abhaya open palm and lower varada open palm; no object/body intersections."},
+    {"label":"Support/draping","pass":true,"evidence":"Seated pelvis supported across lion's broad saddle cloth, opaque sari follows two knee-shin volumes to step-supported feet; wind-blown side cloth remains attached."},
+    {"label":"Participants/vahana","pass":true,"evidence":"One alert lion with coherent muzzle, mane, torso, four paws and tail, all within frame with stone contact; no extra person or buffalo."},
+    {"label":"Framing","pass":true,"evidence":"Crown, whole curved blade, four hands, garment hem, both feet, lion paws/tail and step fit with margins in square composition."},
+    {"label":"Style","pass":true,"evidence":"Consistent drawn 2D anime contours and painted material depth across deity, lion, rock, flowers and distance; no photo-real insert."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct storm-clearing citadel approach, warm left light and cool blue distance; goddess/lion focal point remains clear."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop, extra limb/foot or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v1 opened; genuine PNG 1254 x 1254, target 2000 x 2000 unavailable and no manual upscaling."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 submitted prompt, full V8.0 archive with intact Sections 2-19, source/foot plan, v1 image and report retained; built-in imagegen method."},
+    {"label":"Hierarchy","pass":true,"evidence":"Images, prompts and report grouped under output/03-The-Tridevi-Supreme-Mahashakti/03.01-Devi-Durga-The-Navadurga/The-Nine-Forms-of-Durga-Navadurga/Katyayani; tracker/report links checked."}
+  ]
+}

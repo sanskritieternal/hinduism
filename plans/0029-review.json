@@ -1,0 +1,76 @@
+{
+  "selected_version": 3,
+  "status": "verified",
+  "observations": [
+    "First version placed serpent arm on wrong side and had tight margins/minor injury coloration; second corrected these but left weapon/asura contact gap; third re-angles weapon to meet adult asura side/waist.",
+    "Final four arm chains and specified kapala/serpent/trident assignments read coherently. Raised left foot supported by lotus base in attendant hands. Symbolic contact has no visible bleeding/wound.",
+    "Plan records that primary field-record text was accessible through indexed extract; full large PDF exceeded tool fetch limit. This is a selected documented variant, not an exact reconstruction of damaged Williams sculpture."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Four-arm Andhakasuravadha with adult Andhaka at trident and gana-supported lotus footrest, selected field-record variant."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Fierce adult Shiva with third eye/crescent/jata, adult crowned asura and adult attendant, all modest draping."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Shiva four arms, two per side; two human legs; Andhaka and attendant each two arms/two legs. Hidden portions assessed plausibly."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Lower right/upper left grip one trident, upper right kapala/lower left serpent. Head contacts Andhaka side/waist, no gap or duplicate head."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Shiva grounded right foot, left foot on attendant-held lotus; kneeling attendant supports base and lifted adult asura meets trident."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Three distinct adult figures, no elephant-hide/mothers variant mixed; symbolic non-gory contact."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Third version preserves clear margins around complete trident, hair, all poses and feet."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn anime face/hair/hand contours and rich painted cloth/metal/shrine depth."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Focused martial tableau with violet twilight, warm sandstone/lamp highlights and clean arm spaces."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text/logo/watermark/border, blood/wound or remaining material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True 1254 × 1254 square PNG,2000 target unmet without resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Three attempts, two exact edits, source plan/full archive/submission and report recorded."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source 2.1 / Selected Additional Forms / Andhakasuravadha folder."
+    }
+  ]
+}

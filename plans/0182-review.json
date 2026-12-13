@@ -1,0 +1,26 @@
+{
+ "selected_version":3,
+ "status":"verified",
+ "observations":[
+  "Opened savedv1/v2/v3. Selected DesikaStotram32/SVDD community teacherform: whitehorsehead/whitehumanbody/fourhumanarms/twofoldedhumanlegs, whitelotus. SB2.7.11goldenyajnaform acknowledgeddifferent, notfalsewhiteverseclaim. No hostile/BuddhistHayagriva/centaur/lapLakshmi merged. Oneequinehead with twoears/nostrils/muzzle/closedmouth, Vaishnavamark and crown; coherent horse-neck/humantorso junction.",
+  "UpperRIGHT/viewerLEFT goldchakra onshortgrip, upperLEFT/viewerRIGHT whiteconch, lowerRIGHT teachingthumb-indexring/threeotherfingers, lowerLEFT supportingblankleafbundle. Four armconnections plausible at pairedshoulders, jewelry/shawl naturallyoverlaps some roots. Handfingers/knucklegrips coherent with naturaloverlap, no visibleextradigit or shell/disc penetration at savedscale. Whiteopaque dhoti overtwofoldedlegs andindigoshawl; no forcedexposedfeet/horsehooves.",
+  "V1horse/bodymaterials read sculptural/glossy andtopcrown about2percent gap; v2strengthensfine equinecontours/designedmuzzle-cheek-shadowplanes continuouswithhumanhands/torso/cloth/paintedrockscenery. V2retainedtinyink-likemarks onmanuscripttop; v3targetededit removesall visiblemarks, leavingcleanpale-tantop, stackedsideedges/bindingcord intact. Thirdandfinalattempt selected, allversionspreserved.",
+  "V3topcrown about7percent belowtop, basebottom about5percent abovebottom versus12/10requested, group roughly88percentheight ratherthan75. Wholeears/crown/disc/conch/mudra/book/garment/lotus/base uncut, lateralpetalgapsabout7percent. Feet/shins/hips naturallycloth-and-seatconcealed, underlyingfoldedcontinuationplausible butnot directlyseen. Broadlotus/stonebasestable onrock, no danglingextrafoot. Originaldeepgrove/river/rockymountains/dawn largerlandscapethanplanthin-stream, notmappedtemple/actualvisionclaim.",
+  "Exact26237-character all19sectionoriginal/fullarchive preservingSections2-19/sourceplan/v1-v3/exacttwoedits/report retained. Fullresolvedmasterexceedsbuiltin32klimit, faithfulcondensation recorded. Actual1254squarePNG,2000targetunmet/noresize. Builtinoriginal+twoedits, no sourcephoto/stylecopy."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue480/section2.6, selectedDesika32/SVDDteacherform whiteequinehead/fourhands/bookmudra, distinctgoldenSB2.7.11variant andhostilenamesake."},
+  {"pass":true,"label":"Features/attire","evidence":"Opaquepearlwhite horse/humancomplexion, twoears/muzzle/nostrils/whitemane, crown/foreheadmark, ivorydhoti/indigosilk/goldpearls; maturemasculinehumanbody with dignifiedequineface."},
+  {"pass":true,"label":"Counts/connections","evidence":"Onehorsehead/fourhumanarms/twofoldedhumanlegs withnaturalclothconcealment; plausiblehorse-neck/torsocontinuity and pairedshoulderpaths, no extrahead/hooflimb. Hiddenknees/feetnot directlyverified."},
+  {"pass":true,"label":"Hands/objects","evidence":"URchakra/ULconch/LRteachingring+threefingers/LLblankleafbook supported; grips/wristsnormal atviewingscale, localdigitoverlapsqualified, no obviousmaterialintersection."},
+  {"pass":true,"label":"Support/draping","evidence":"Foldedpose/pelvis stablysupported bybroadwhitelotus/stonebaseonrock; dhoti/shawl/garlandjewelsfollowgravity, hiddenfeetplausible,no danglingaddition."},
+  {"na":true,"label":"Participants/vahana","evidence":"SoloDesika32meditationteacher, no requiredanimal/consort; horseheadpartofdeity notseparatemount."},
+  {"pass":true,"label":"Framing","evidence":"Wholecrown/ears/weapons/mudra/book/cloth/lotus/baseinside, top7percent/bottom5percentvs12/10requested; noessentialcrop."},
+  {"pass":true,"label":"Style","evidence":"V3fineequineeye/muzzle/earcontours and designedmattepaintedplanes sharehumanbody/hands/cloth treatment, illustratedrock/grove/riverdepth; nosculpturalCGIhorseheaddominance remains."},
+  {"pass":true,"label":"Scene/light","evidence":"Sereneteaching/bookfocus atbluegold dawn, pearlwhite/indigogold contrast, paintedrecedinggrove/river/rocks; originalscene notliteralnamedappearance."},
+  {"pass":true,"label":"Restrictions","evidence":"V3manuscripttopcleanblank; no visibleletters/watermark/logo/border or materialstructuraldefect/essentialcrop. Sacredforeheadmark/nonletterornamentretained."},
+  {"pass":true,"label":"File","evidence":"Actualsavedv3opened,truePNG1254x1254headerchecked,2000targetunmet/noresize,tooloriginalspreserved."},
+  {"pass":true,"label":"Artifacts","evidence":"Exact26237-characteroriginal/all19sections/fullarchive/sourceplan/v1-v3/twoexacteditprompts/13checkreport saved,builtinmethod/revisionhistoryrecorded."},
+  {"pass":true,"label":"Hierarchy","evidence":"Allartifactsin output/02-The-Trimurti/02.06-Other-Vaishnava-Deities-and-Sacred-Personalities/Hayagriva/{images,prompts,reports}; canonicaltracker/reportlinks checked aftersave."}
+ ]
+}

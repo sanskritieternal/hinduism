@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 had near-top jata/axe and overly realistic skin/landscape rendering. v2 adds clear air above figure/weapons and more designed painted face/hair/forest planes while preserving stance and grips.",
+  "Mature bearded copper-brown warrior sage with matted topknot, sacred ash, rudraksha/thread and ochre opaque dhoti/dark skin wrap. One head/two arms/two legs, no Vishnu extra arms or royal crown. Right axe shaft planted beside foot, left undrawn bow and back quiver retained.",
+  "Bow grip is lower than geometric midpoint but functional, both curved limbs and single taut string continuous. Some string aligns near wrist/forearm in perspective, without visibly piercing skin. Right fingers wrap shaft; fine overlapped digits not all independently countable.",
+  "Original restrained armed portrait uses Bhagavata9.15 weapon/hair/deerskin identity, does not claim exact pursuit scene or later Mahendra renunciation. Warm complexion/beard and hand assignment are disclosed artistic choices. No vahana or participants invented.",
+  "Full master archive unchanged outside Section1; supported-length exact submission condenses all19 sections, v2 edit saved.1254squarePNG returned below2000target, no resize."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line233 axe-bearing warrior sage; Bhagavata9.15.29 matted hair/deerskin/bow/arrows/axe, Met2009.103 ascetic axe identity. Armed rest portrait not later renunciation."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature stern masculine anime face, full dark/silver beard/jata, warm copper skin, ash forehead strokes, beads/sacred thread, opaque ochre dhoti and dark skin wrap, no royal crown."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two shoulder-connected arms/two wrists, two coherent legs/feet. Cloth naturally conceals upper leg sections, unseen anatomy not directly verified."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right grip wraps continuous axe pole; left wraps bow grip, single string joins tips, quiver arrow shafts grouped behind shoulder. No duplicated hand or unsupported held object."},
+  {"pass":true,"label":"Support/draping","evidence":"Both feet contact stable rock, relaxed left knee and balanced pelvis, dhoti follows hip/knee volume; planted axe butt rests beside right foot."},
+  {"na":true,"label":"Participants/vahana","evidence":"Selected solitary warrior sage has no required mount/participant; dark deerskin is worn material rather than separate animal."},
+  {"pass":true,"label":"Framing","evidence":"Full jata/axe blade/quiver tips/bow ends, garment silhouette and both feet inside with clear surrounding scenery in v2."},
+  {"pass":true,"label":"Style","evidence":"Selective face/beard/hair contours, designed skin/fold shadows, illustrated steel/wood/gold, painted tree/rock groups and atmospheric valley share ornate drawn2D depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Stern inwardly controlled gaze and resting weapons, copper/ochre focal figure against teal/green forest and warm post-rain sky; grips readable."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/watermark/logo/border, defining crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved selected v2 visually opened; truePNG1254x1254square.2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Both versions, full master/exact submission/v2 edit, source plan and review retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Parashurama folder under source Trimurti/Lord-Vishnu/Dashavatara hierarchy, linked prompt/image/report."}
+ ]
+}

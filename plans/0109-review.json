@@ -1,0 +1,24 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. One mature blue masculine human head/four arms/two feet. GPCS physically checked: lower deity-RIGHT grounded mace, upper RIGHT lotus, upper LEFT disc, lower LEFT conch. Catalogue301/Harnahalli/CC20.222/233 agree. Solo ordinary standing type, no mixed narrative.",
+  "Lower-right fingers close over continuous mace shaft, upper-right curled fingers/thumb grasp lotus stem, upper-left index supports disc center, lower-left fingers cup shell. Rear shell digits and arm roots beneath cloth/garland naturally concealed, not all hidden anatomy directly seen. Four plausible readable arm chains and no extra limb/material intersection. Both feet/mace head supported on full dark circular disk, level hips/natural knees under yellow/violet-grey gravitational drape.",
+  "V2 crown has about22percent sky, full base about9percent lower paving, numerically different but adequate complete margins. V1 tight crown/overly rendered garden/stone refined with fine mature anime face/eye/hair/hand/silk lines and designed painted skin/gold/stone/flower/cloud/leaf planes with soft depth. Head turns viewer-right rather than original viewer-left, deliberately retained by edit as harmless artistic variation. Lotus remains identifiable pink bud. Small low distant haze retained rather than distinct mountain scene. Reflective slight smile and sapphire-yellow-violet figure coherent in lavender/pearl dawn, warm lamp left/white shrub right. No exact site/event claim.",
+  "No visible writing/logo/watermark/border or material structural flaw. Actual1254squarePNG below2000target without resize. Full archive/all19-section23625-character exact condensed submission, two versions/exact edit retained for32k limit."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue301/Harnahalli/CC20.222/233 GPCS physical hand mapping verified."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature blue face/crown/mark/thread/jewel/white-purple garland/yellow-violet silk coherent standing Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four readable arm chains/two feet, covered roots/legs qualified with no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Grounded mace enclosure, closed lotus stem grip, index disc axis support, shell cupping; back digits qualified."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet/mace on full disk, level hips/natural knees and gravitational silk folds."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo standing four-emblem type has no required participant or vahana."},
+  {"pass":true,"label":"Framing","evidence":"Complete crown/emblems/garments/feet/mace/base inside adequate margins, numeric variance disclosed."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime contours with designed painted garden/sky/stone/material planes and soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Reflective slight smile/side turn and sapphire-yellow-violet figure in pearl-lavender dawn, small left lamp/right white shrub."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural flaw."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true1254squarePNG; unmet2000target disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit; full archive/exact23625-character submission/plan/two versions/exact edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Achyuta under catalogue Chaturvimshati hierarchy with images/prompts/reports and tracker links."}
+ ]
+}

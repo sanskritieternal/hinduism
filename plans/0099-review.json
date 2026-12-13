@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. One adult blue masculine human head/four arms/two feet. Exact Hrishikesha GCPS mapping checked: lower RIGHT mace, upper RIGHT discus, upper LEFT lotus, lower LEFT conch. Catalogue291 agrees CC20.222/231. Focused open-eyed expression, no extra ascetic/meditation hand or mixed reclining form.",
+  "Upper-right index supports disc center, upper-left closed fingers/thumb hold lotus stem, lower-right hand encloses mace grip and lower-left fingers/thumb clasp shell side. Conch held rather than open empty palm; part of back grip naturally hidden by shell, not all digits directly seen. Four arm chains plausible under pale-blue cloth/garland, no extra limb/material object intersection.",
+  "Two feet on full low disk, level pelvis/natural knees under opaque yellow dhoti, pale-blue silk drapes with gravity. Mace tip contacts stone outside right foot. Entire crown/emblems/garment/feet/support framed with broad sky/paving in v2. V1 tight/realistic ghat/mist revised into fine adult anime face/hair/material contours and designed painted step/tree/leaf/water/stone/cloud planes with soft depth.",
+  "Pearl-gold morning/blue river/red terrace and blue-yellow-pale-blue focal figure coherent light, disciplined calm gaze and exact four hands legible. Mist is reduced to distant haze, acceptable atmospheric variation. No exact Rishikesh site/ritual claimed and no visible writing/logo/watermark/border or material structural flaw.",
+  "Actual1254x1254PNG below2000target, no resize. Full archive and24362-character all19-section condensed exact prompt retained for32k limit; two versions and exact edit saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue291 GCPS/CC20.222/231: lower-right mace/upper-right disc/upper-left lotus/lower-left conch explicitly verified."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature blue face/dark waves/crown/mark/thread/jewels/white-blue garland/yellow-pale-blue silk coherent standing Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four readable arm chains/two feet and draped underlying legs, root/thigh concealment qualified, no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Disc index support/lotus closed grip/mace enclosure/conch side clasp plausible; back shell grip concealed naturally, no material intersection."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet/mace tip grounded on disk, balanced hips/natural knees, pale-blue/yellow gravity folds coherent."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo standing Chaturvimshati Hrishikesha, no required animal/participant."},
+  {"pass":true,"label":"Framing","evidence":"Complete crown/emblems/cloth/feet/support framed with broad air/paving and no essential crop."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/hair/material lines and designed painted step/tree/leaf/water/sky planes with soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet red ghat/river/fig in pearl-gold morning, clear blue-yellow-pale-blue figure and focused calm gaze."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border or material structural flaw/essential crop."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true PNG1254x1254 square;2000target unmet and disclosed without upscaling."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two versions/full archive/exact submission/plan/edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Hrishikesha within The24KeshavaMurtis with child images/prompts/reports and audited resolving links."}
+ ]
+}

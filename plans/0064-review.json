@@ -1,0 +1,78 @@
+{
+  "selected_version": 3,
+  "status": "verified",
+  "observations": [
+    "Selected v3 after two targeted edits: v1 had clipped tail/metallic render-like finish, v2 improved drawn materials but retained a tail-edge framing problem; v3 clearly surrounds both tail tips and whole fish with water.",
+    "One golden pure fish with one coherent forehead horn, visible fish eye/gill/mouth, continuous trunk/tail peduncle and one forked caudal tail. Visible fin roots connect plausibly; far eye/fin portions naturally concealed by three-quarter view are not directly verified.",
+    "Drawn contours, grouped golden scale shapes, fin-ray design and painted ocean/clouds unify nonhuman deity and environment. No human torso or Vishnu arm template imposed.",
+    "Solo appearance moment follows Bhagavata8.24.44; the later boat/Vasuki rescue is not reenacted. Illustration suggests sacred vastness without claiming measured scriptural cosmological scale.",
+    "Exact prompt and two edit prompts saved; full archive preserves Sections2–19, faithful tool-length adaptation covers all19 sections."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line228; Bhagavata8.24.44 golden one-horned fish appearance, coherent pure-fish Matsya."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Golden fish with cream underside, single forehead horn, expressive fish eye and recognizable gill cover/mouth; no humanoid features."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "One fish head/body, one horn, zero human arms/legs; single dorsal, visible paired pectoral arrangement, belly/rear fins and one forked caudal tail. Fin roots/trunk/tail continuity reviewed; far eye and concealed fin portions not claimed directly seen."
+    },
+    {
+      "na": true,
+      "label": "Human hands/fingers/grips",
+      "evidence": "Pure fish has no human hands or mudras; fins and horn reviewed instead."
+    },
+    {
+      "pass": true,
+      "label": "Pose/support",
+      "evidence": "Coherent gently curved swimming body supported by water, smooth trunk-to-tail taper; no floating detached fins or impossible ground contact."
+    },
+    {
+      "na": true,
+      "label": "Vahana/participants",
+      "evidence": "Solo avatar fish at appearance moment, no boat/rishis/serpent companions selected. Main fish anatomy reviewed directly above."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "v3 horn, head/mouth, full body, all defining visible fins and both forked tail tips inside broad clear-water margins."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn eye/gill/fin contours, designed scale groups and painted golden highlights; water/clouds share illustrated2D depth, no photographic fish inserted."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Warm dawn penetrates turquoise-indigo flood ocean, quiet water separates whole golden silhouette, painted rocks/leaves give restrained depth."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo, border, accidental fish crop or material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Selected saved v3 opens as true square1254 x1254 PNG; requested2000 not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Three versions retained, exact generation/v2/v3 edit prompts, full master, source-linked plan and review saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Matsya folder beneath catalogueDashavatara hierarchy; all linked local artifacts retained."
+    }
+  ]
+}

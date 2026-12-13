@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG after a targeted framing edit. Tripura Bhairavi is the selected red-complexioned, three-eyed four-arm tapas form: deity-left upper red-bead Akshamala and lower blank closed book, deity-right upper Abhaya and lower Varada. Her contained brazier and rocky dawn setting distinguish this disciplined vigil from the prior Lalita royal audience and Bhuvaneshwari world-space panorama. Small symbolic skull ornaments are present without gore; no corpse seat or extra weapon is claimed for this selected standing variant.",
+    "Both distinct bare red feet, ankles and toes have dry-stone contacts. Two opaque garnet draped leg paths descend from a stable standing pelvis; upper thigh contours remain under cloth and are not directly inspectable. Four separate shoulder/elbow/wrist/hand chains and rosary/book grips are readable; book cover has no visible writing. The v1 crown tip met the top edge; v2 leaves ample violet sky above the complete crown/crescent, while sari hem, both feet and whole fire vessel fit with ground margins.",
+    "Warm ember light against violet dawn shapes the face, red sari, stone, beads and fire with consistent ornate drawn 2D anime contours and painted depth. No visible text, watermark, logo, border, crop or material structural defect. True saved PNG is 1254 x 1254, below the 2000 target without resizing. Original V8.0 all-19-section prompt/archive, source/foot plan, both PNG versions and exact framing edit are retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Tripura Bhairavi of catalogue section 3.2 line 527 as selected four-arm red, three-eyed Akshamala/book/Abhaya/Varada form; distinct from Tripura Sundari."},
+    {"label":"Features/attire","pass":true,"evidence":"Rising-sun red mature face, third eye, focused expression, crescent gem crown, opaque garnet/ember sari and modest symbolic skull beads."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms each side and two underlying legs; four shoulder/elbow/wrist/hand chains and two lower-leg volumes reviewed, hidden thighs not claimed directly seen."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two separate bare feet with ankles/toes and stone contacts follow two draped knee/shin paths; no concealment exception."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-left upper discrete red rosary beads and lower blank closed book, deity-right upper open Abhaya/lower open Varada; no intersecting object or extra hand."},
+    {"label":"Support/draping","pass":true,"evidence":"Standing pelvis/weight supported by separated feet on terrace; opaque sari follows two leg paths naturally, no floating support."},
+    {"label":"Participants/vahana","na":true,"evidence":"Selected standing tapas vigil has no person or animal participant; contained brazier is environment only."},
+    {"label":"Framing","pass":true,"evidence":"v2 correction provides clear sky above full crown/crescent, complete four hands, book/rosary, full sari, feet and whole brazier within square margins."},
+    {"label":"Style","pass":true,"evidence":"Fine drawn 2D anime face/hands/feet contours and soft painted material depth on cloth, beads, book, rock and flame."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct red-stone tapas vigil with controlled ember glow and violet dawn landscape; clear Bhairavi focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, crop after edit, extra limb/foot, gore or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v2 genuine PNG opened at 1254 x 1254; 2000-square target unmet and no upscale."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 19-section base prompt, full archive, source/feet plan, v1/v2 images, exact edit prompt and review retained; built-in imagegen only."},
+    {"label":"Hierarchy","pass":true,"evidence":"Images, prompts and report within output/03-The-Tridevi-Supreme-Mahashakti/03.02-The-Dasha-Mahavidyas/Bhairavi; tracker/report links checked."}
+  ]
+}

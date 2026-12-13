@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 crown was near top edge and plinth tightly framed. v2 pulls back with air above crown/bow and landing around full feet/plinth, preserving identity and hand assignments.",
+  "One youthful adult masculine cloud-blue head, two arms/two legs; tall gold kirita, Vaishnava marking, curled dark hair, yellow dhoti/emerald sash and princely ornaments. Left bow/right arrow, back quiver, no conch/discus/flute or extra blessing hand.",
+  "Bow limbs/string and right-hand arrow point/shaft/fletching are distinct. Fingers naturally overlap grips; not every digit directly exposed. Two feet grounded, mild relaxed hip/shoulder counterbalance rather than emphatic tribhanga, still coherent selected standing type.",
+  "Solo riverside portrait uses institutional two-arm bow/arrow type and Valmiki physical/noble character. Blue shyama palette and imagined Sarayu/Ayodhya architecture disclosed as devotional choices. Tiny distant boat occupants are scenery silhouettes and cannot receive close anatomy verification.",
+  "Complete V7.1 archive preserved with supported-length all19-section prompt and exact edit.1254squarePNG returned below2000target, no resize."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line234 Rama; Asia Society1979.23 and Harvard1930.459 support two-arm left bow/right arrow princely type. Original riverside composition."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult masculine composed anime face, blue shyama painted convention, dark curls/tall kirita/mark, yellow opaque dhoti/emerald sash and royal gold ornaments."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two shoulder-connected arms/two wrists and two legs under dhoti, visible ankles/feet plausible. Concealed thighs not directly seen."},
+  {"pass":true,"label":"Hands/objects","evidence":"Left hand wraps bow grip, continuous bow limbs and single string clear of body; right fingers hold single upright arrow with recognizable point/fletching. No body intersection or extra hand."},
+  {"pass":true,"label":"Support/draping","evidence":"Both feet contact broad plinth, relaxed left knee/pelvis plausible, opaque yellow folds and green sash follow supported standing body."},
+  {"na":true,"label":"Participants/vahana","evidence":"Selected solo princely portrait requires no vahana or principal companion; Sita/Lakshmana/Hanuman not included in this focused entry."},
+  {"pass":true,"label":"Framing","evidence":"v2 crown/bow tips/arrow point and fletching/quiver, full garment silhouette/feet/plinth inside with generous surrounding landing and sky."},
+  {"pass":true,"label":"Style","evidence":"Refined anime eyes/face/curls with fine contours, painted blue skin and silk fold planes, illustrated gold/water/architecture share soft ornate2D depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet protective princely presence by waking city, yellow/emerald/blue contrasted with lavender/cyan/rose dawn river, readable focal identity."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible lettering/watermark/logo/border, defining crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v2 visually opened, truePNG1254x1254square;2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Two versions, full-master/exact initial/v2 edit prompts, source plan and review retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Rama folder beneath Trimurti/Lord-Vishnu/Dashavatara source headings, linked prompt/image/report."}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "selected_version":2,"status":"verified",
+  "observations":[
+    "v1 had a cropped flame ring and outward-pointing front-left arm. v2 reconstructs that arm across the torso so its fingers indicate the raised left foot.",
+    "Four arms now carry drum, fire, reassurance palm and the crossing dance gesture. One right foot supports the body on Apasmara; the other leg lifts across the body with a readable hip/knee/ankle chain.",
+    "The complete ring and top finial fit the frame in v2, with a narrow margin above the highest flame; head, flowing hair, raised foot, dwarf and pedestal remain inside.",
+    "Apasmara is a small adult symbolic participant, distinct from Shiva and shown non-graphically; no invented vahana or unrelated attendant."
+  ],
+  "checks":[
+    {"pass":true,"label":"Identity and source","evidence":"Nataraja dance follows local profile and National Museum/Met descriptions recorded in plan."},
+    {"pass":true,"label":"Attire, complexion and attributes","evidence":"Ash-toned masculine Shiva, jata/crescent, blue throat, third-eye motif, rudraksha, modest dance wrap, drum and sacred fire."},
+    {"pass":true,"label":"Counts and connections","evidence":"One head, four coherent arm chains, two connected legs and exactly two Shiva feet observed."},
+    {"pass":true,"label":"Hands and gestures","evidence":"v2 corrects front-left gajahasta toward lifted foot; front-right abhaya and upper hand objects remain readable."},
+    {"pass":true,"label":"Balance and support","evidence":"Supporting right leg meets Apasmara/platform; lifted left leg crosses naturally, garments follow motion."},
+    {"pass":true,"label":"Participants","evidence":"Distinct Apasmara with coherent reclining body and appropriate scale/contact; not treated as a mount."},
+    {"pass":true,"label":"Framing","evidence":"v2 retains whole sacred flame ring/finial, chosen dance, main attributes and platform; narrow top margin noted."},
+    {"pass":true,"label":"Unified illustration","evidence":"Drawn anime facial/hair design, controlled painted muscle and cloth shadows, coherent temple and symbolic participant."},
+    {"pass":true,"label":"Creative moment and lighting","evidence":"Cosmic dance in dark teal hall with orange-gold sacred fire, readable face and gestures."},
+    {"pass":true,"label":"Restrictions","evidence":"No text, watermark, logo, decorative canvas border or visible material structural defect observed."},
+    {"pass":true,"label":"File","evidence":"Registered square PNG 1254 × 1254 with checksum; target 2000 × 2000 not achieved, no resizing."},
+    {"pass":true,"label":"Artifacts","evidence":"Full archive, submission, edit prompt, plan/source links, two versions and report saved."},
+    {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Shiva-Nataraja folder with linked artifacts."}
+  ]
+}

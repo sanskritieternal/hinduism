@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG. V1 cut both elephants at the side edges, so a targeted framing edit created v2. Kamala appears as one crowned golden adult Goddess with four distinct arms: both upper hands hold separate pink lotuses, lower deity-right shows Abhaya and lower deity-left shows Varada. Two opaque red-sari leg paths reach two separately visible bare feet on a raised lotus plinth. The covered knee and upper-leg anatomy is plausible from drape but not directly seen.",
+    "Both white elephants are now entire inside the square, with tails, bodies, heads, trunks and grounded feet on their own solid banks. Each trunk supports a single golden vessel; water falls behind Kamala rather than crossing her face or hands. The left elephant has one forefoot slightly lifted as an ordinary walking stance, with the other feet supporting it. The pair is distinct from the central Goddess and no extra participant appears.",
+    "Whole crown, lotuses, elephants, water arcs, central lotus and feet have clear margins. Drawn 2D anime lines and soft painted depth are consistent across Goddess, elephants and pond. No visible text, watermark, logo, border, accidental crop or material structural defect. True saved PNG is 1254 x 1254, below 2000 target with no upscale. Exact V8 base prompt/full archive, v1/v2 PNGs and exact v2 edit prompt retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Kamala/Kamalatmika of catalogue section 3.2 line 532, selected standing four-arm lotus Goddess with two traditional lustrating elephants."},
+    {"label":"Features/attire","pass":true,"evidence":"Golden complexion, serene mature face, crown and opaque rose-red gold-trim sari; no Vishnu consort or duplicate figure."},
+    {"label":"Counts/connections","pass":true,"evidence":"One Goddess head, four separate shoulder-arm-hand chains, two draped leg paths and two visible feet; hidden upper legs not claimed seen."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two separate bare feet with ankles/toes and distinct plinth contacts under separate red-sari leg paths."},
+    {"label":"Hands/objects","pass":true,"evidence":"Upper hands each grip one lotus stem; lower deity-right open Abhaya, lower deity-left downward Varada, no merged palms or extra object."},
+    {"label":"Support/draping","pass":true,"evidence":"Standing weight centered over two feet on solid raised lotus plinth; red cloth makes two leg paths and all support connects to stone dais."},
+    {"label":"Participants/vahana","pass":true,"evidence":"Exactly two complete white elephants, one on each earth bank, each with a vessel in its trunk and coherent supported limbs; no vahana label."},
+    {"label":"Framing","pass":true,"evidence":"V2 corrects v1 elephant side crops; both entire animals, crown, upper lotuses, Goddess feet and central lotus base fit within square margins."},
+    {"label":"Style","pass":true,"evidence":"Consistent ornate drawn 2D anime rendering and painted depth across deity, elephants, water, lotus and pond."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct rose-gold sunrise, two water offerings and lotus-pond abundance scene with clear central focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop or material structural defect in selected v2."},
+    {"label":"File","pass":true,"evidence":"Saved genuine v2 PNG opened at 1254 x 1254; 2000-square target unmet, no resize."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 base prompt, complete master archive, source/foot plan, v1/v2 images, v2 edit prompt and review retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.02-The-Dasha-Mahavidyas/Kamala; tracker/report links resolve."}
+  ]
+}

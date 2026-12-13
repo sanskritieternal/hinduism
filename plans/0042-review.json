@@ -1,0 +1,77 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Selected v2 replaces render-like surface noise and reflections with drawn contours and painted shadows while preserving aniconic sacred form.",
+    "The ceremonial cobra is an ornamental silver canopy with a continuous curved neck behind the stone and single hood; it is not a live animal participant.",
+    "South-facing selection is documented in the plan and source account. An unlabeled image cannot independently prove cardinal orientation. This imagined interior is not an exact current shrine reconstruction.",
+    "Full master exceeds the tool limit; submitted faithful condensation preserves requirements from all 19 sections, full archive retains Sections 2–19."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line 181; official Ujjain source describes the self-manifest south-facing Mahakal linga. One rounded aniconic stone selected."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Dark stone dusted with white ash, three bands and red circular mark, bilva leaves and white/orange flower garland."
+    },
+    {
+      "na": true,
+      "label": "Human head/arm/leg counts",
+      "evidence": "No human body in selected aniconic form; one sacred stone, basin outlet and single-hood metal canopy visible."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/grips",
+      "evidence": "No hands or mudras in aniconic shrine portrait."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone seats in broad continuous basin; plinth supports basin and right outlet has visible small end support. Flowers rest on basin, cobra neck continues behind linga."
+    },
+    {
+      "na": true,
+      "label": "Living vahana/participants",
+      "evidence": "No live animals or humans; cobra is metal sacred ornament, reviewed for continuous neck and single hood."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Linga, full basin/spout and plinth framed inside canvas; hood finial has modest clear space above. Hanging chains intentionally continue to architecture outside image."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "v2 drawn ornament contours, designed painted stone planes, illustrated flames and smoke; soft highlights without dominant CGI finish."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Solemn indigo interior and warm amber lamps, clear central sacred focus, restrained orange/white offerings."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, logos, watermark, border or central-object crop."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved v2 opens as true square 1254 x 1254 PNG; target 2000 not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Two image versions, exact generation/edit prompts, full archive and source-linked form plan retained with review."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Mahakaleshwar named directory under catalogue Jyotirlinga hierarchy; linked image/prompt/report paths saved."
+    }
+  ]
+}

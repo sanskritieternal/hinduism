@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["One Shiva head and four connected arms carry axe, miniature mriga, abhaya and varada within a single luminous linga. Draped body continues coherently downward; feet are intentionally concealed by the sacred form, not falsely claimed visible.","Brahma-swan soars upward and Vishnu-boar digs down, each only in animal form. The boar's lower/far legs are naturally obscured by digging earth and body overlap; visible snout/tusks and foreleg structure remain clear.","v2 repositions/reduces the cropped v1 swan so both wings and every feather tip are inside the square. Main linga apex/base and Shiva framing remain intact; environmental light rays intentionally continue beyond the icon.","This is a Shaiva narrative-inspired devotional composition; the report does not turn its theological context into a universal claim."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Lingodbhava, hidden feet and selected four-hand/animal relationships follow local catalogue and source plan."},
+  {"pass":true,"label":"Features/attire","evidence":"Ash Shiva, blue throat, third-eye motif, crescent/jata, rudraksha and modest dhoti with specified attributes."},
+  {"pass":true,"label":"Counts/connections","evidence":"Main figure one head, four connected arms, two plausible legs under draping/linga; no added exposed feet."},
+  {"pass":true,"label":"Hands/objects","evidence":"Axe grip, intentionally supported miniature antelope, open abhaya/varada readable without intersections."},
+  {"pass":true,"label":"Support/concealment","evidence":"Manifestation coherently contained in linga; hidden ankle/foot continuation preserved rather than patched with isolated feet."},
+  {"pass":true,"label":"Animal forms","evidence":"Complete coherent swan; quadrupedal digging boar with valid earth/far-side concealment; no extra human Brahma/Vishnu."},
+  {"pass":true,"label":"Framing","evidence":"v2 fixes swan crop; complete sacred icon, main pose, hand objects and principal animal silhouettes inside frame."},
+  {"pass":true,"label":"Style","evidence":"Anime face/hair contours, designed feathers/boar features and soft painted depth with matching cosmic scenery."},
+  {"pass":true,"label":"Scene/light","evidence":"Revelation in indigo cosmic atmosphere, controlled amber-gold pillar light and clear central figure."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, canvas border or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG with checksum; requested 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, bird-framing edit, source/form plan, both versions and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Lingodbhava folder, tracker links selected v2."}
+ ]
+}

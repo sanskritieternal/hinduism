@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG. Chamunda is one aged, lean, fierce four-armed Matrika with ash-brown face, small skull tiara and sparse bone ornaments. Her entire chest, ribs, abdomen and pelvis are covered by opaque charcoal blouse and crimson/charcoal sari. V1 exposed the ribcage and abdomen and looked too photographic; targeted v2 corrects clothing and moves toward illustrated contours while preserving the gaunt character.",
+    "Four hand roles are readable: upper deity-right grips one trident, upper deity-left holds a clean skull-shaped cup of red petals, lower deity-right raises the admonition index finger, lower deity-left opens downward. Her stance shows two separate draped leg paths and two distinct bare feet with ankles, toes and stone contact. Covered torso and hip anatomy is inferred from visible connections and fabric, not claimed directly visible. No corpse or vahana is included in this chosen solo variation.",
+    "The quiet dawn terrace, extinguished lamps and ash-grey trees distinguish this protective scene. Crown, trident tip/base, skull cup, garment silhouette and both feet have square-frame margins. Fine outlined hair, cloth, weapons, stone and stylized face read as 2D fantasy anime with painted depth; the face retains some naturalistic detail but no material photo-real break. No visible text, watermark, logo, border, accidental crop or material structural defect. Saved genuine PNG opens at 1254 x 1254; 2000-square target was unavailable and no resize was applied. Exact V8 base/full archive, v1/v2 PNGs and v2 edit prompt retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Chamunda of catalogue section 3.4, coherent four-arm fierce Matrika variation; LACMA panel and British Museum Tantra guide inform lean aged identity and three documented hand roles. Fourth open palm and solo stance are explicit compositional choices."},
+    {"label":"Features/attire","pass":true,"evidence":"Ash-brown aged face, fierce protective expression, skull tiara, sparse bone ornaments, opaque charcoal blouse and crimson/charcoal sari. No exposed torso or gore."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, four distinct connected arm-hand chains, two sari-draped leg paths and two bare feet. Hidden torso/hip connections assessed as plausible under fabric."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both feet separately show ankles, toes and stone contact below distinct draped leg paths; neither is concealed."},
+    {"label":"Hands/objects","pass":true,"evidence":"One upper-right trident grip, upper-left skull cup support, lower-right single-finger admonition and lower-left downward open palm; wrists and fingers are readable."},
+    {"label":"Support/draping","pass":true,"evidence":"Standing pelvis appears centered above two grounded feet; opaque blouse and sari flow coherently across waist and along both legs."},
+    {"label":"Participants/vahana","pass":true,"evidence":"N/A: no vahana or participant in this selected solo form. No animal or corpse incorrectly introduced."},
+    {"label":"Framing","pass":true,"evidence":"Tiara, whole trident tip and base, cup, four hands, garment outline and both feet inside square margins."},
+    {"label":"Style","pass":true,"evidence":"Fine drawn fantasy anime contours in figure, hair, sari, trident, stones and trees, with soft painted depth."},
+    {"label":"Scene/light","pass":true,"evidence":"Protective solitary watch at pink sunrise on an emptied stone terrace; clear figure and atmospheric palette."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, crop, nudity, gore or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine v2 PNG opened at 1254 x 1254; 2000 x 2000 target unmet without upscaling."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8 base submission, complete archive, v1/v2 PNGs, exact v2 edit prompt and review retained; built-in imagegen used once per image."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.04-The-Saptamatrikas-and-Ashta-Matrikas/Chamunda; tracker/report paths resolve."}
+  ]
+}

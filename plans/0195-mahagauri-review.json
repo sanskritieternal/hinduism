@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v1 PNG. Mahagauri is distinguishable as the white-clad four-arm Navadurga on a white bull: deity-right upper hand grips an upright three-pronged Trishula, lower right gives Abhaya, deity-left upper holds a small hourglass Damaru, and lower left gives open Varada. One serene ivory-complexioned head has dark hair under a light crown/veil; the white sari is opaque, with shaded folds and a white flower garland.",
+    "Both separate bare feet, ankles and toes show against the dry stone step, with readable shadows and two covered knee/shin paths. Upper thigh and exact hip/saddle contact stay behind cloth and bull and cannot be directly inspected. Four arm chains remain separate and hands/attributes do not materially merge. The bull is clearly bovine with two horns, long ears, broad muzzle/dewlap, torso, tail and three distinct visible hoof placements; the farther rear leg/hoof is hidden by sari and near body, so a full fourth hoof cannot be directly counted. Its continuation is plausible and there is no apparent extra leg.",
+    "The Himalayan spring and jasmine terrace give an original calm scene with cool shadow and warm edge light. Fine 2D anime contours and painted depth are consistent on face, hands, feet, bull, stone and water. Crown, trident points, Damaru, all visible bull parts, cloth and both feet have square-frame margins. No visible text, watermark, logo, border, accidental crop or material structural defect. True PNG is 1254 x 1254, below 2000 target without upscaling. Exact V8.0 submission, full archive and source/foot plan are retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Mahagauri of catalogue section 3.1 line 514, four-armed white-clad Goddess with Trishula/Damaru and one white bull."},
+    {"label":"Features/attire","pass":true,"evidence":"Pale warm ivory face, dark hair, serene expression, opaque pearl-white sari/blouse and white garland; shaded material prevents blank white silhouette."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms each side and two underlying legs; four arm chains and two lower-leg volumes reviewed. Hidden thighs/seat continuity not claimed directly visible."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both separate pale bare feet with ankles and toes rest on dry stone with contact shadows, linked by two draped knee-shin paths; no concealment exception."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-right upper Trishula grip/lower Abhaya; deity-left upper Damaru/lower Varada, with distinct wrists, palms and objects."},
+    {"label":"Support/draping","pass":true,"evidence":"Side-saddle pelvis visually supported over bull's back; opaque white sari falls naturally over two legs to step-supported feet. Saddle contact partly concealed."},
+    {"label":"Participants/vahana","pass":true,"evidence":"One white bull with two horns, ears, bovine muzzle/dewlap, torso, tail and three visible hoof contacts. Far rear hoof naturally hidden; continuity plausible without a claim to see it."},
+    {"label":"Framing","pass":true,"evidence":"Crown, all three trident prongs, drum, white sari, both feet, bull horns/visible hooves/tail and spring ledge fit inside square margins."},
+    {"label":"Style","pass":true,"evidence":"Consistent drawn 2D anime lines and painted depth on Goddess, bull, mountains, stone and water; no photographic animal insert."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct calm alpine spring with white jasmine and cool pearly light, contrasting with earlier Shailaputri portrayal."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop, extra human limb/foot or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v1 genuine PNG opened at 1254 x 1254; 2000 target unmet and no manual resize."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 19-section submission, intact full archive, source/foot plan, saved image and report retained; built-in imagegen method."},
+    {"label":"Hierarchy","pass":true,"evidence":"Images, prompts and report within output/03-The-Tridevi-Supreme-Mahashakti/03.01-Devi-Durga-The-Navadurga/The-Nine-Forms-of-Durga-Navadurga/Mahagauri; tracker/report links checked."}
+  ]
+}

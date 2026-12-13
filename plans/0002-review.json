@@ -1,0 +1,26 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Four arms are readable: deity-right upper goad and lower raised palm; deity-left upper looped noose and lower open giving gesture. Object shafts and wrists remain separate.",
+    "Crown now sits fully inside the frame with sky above; garment hem and seated silhouette remain inside. Knees and pelvis are supported; feet naturally hidden under opaque sari.",
+    "Small central forehead eye is highly stylized and jewel-like at normal view, with a dark center; accepted as a stylized third-eye motif rather than claiming anatomical detail at this scale.",
+    "Rich drawn anime facial contours, cloth folds and selective painted depth unify the figure and pavilion. No additional animal or person was invented.",
+    "The Manidvipa setting and four attributes are text-inspired; the particular seat, framing and hand arrangement are an original composition, not an exact textual reconstruction."
+  ],
+  "checks": [
+    {"pass":true,"label":"Identity and source","evidence":"Supreme Goddess depiction consistent with the selected Devi Bhagavata-inspired plan; local catalogue and exact textual chapter linked in plan."},
+    {"pass":true,"label":"Complexion, attire and attributes","evidence":"Warm radiant complexion, crimson sari, crown, jasmine, noose, goad, blessing gestures and stylized third-eye motif present."},
+    {"pass":true,"label":"Intended counts and limb connections","evidence":"One head and four visible arm chains; two folded knee volumes plausible beneath sari. Hidden feet not directly verified."},
+    {"pass":true,"label":"Hands, joints and objects","evidence":"Raised/open palms and held handles readable with natural finger overlap; no obvious detached wrist or object passing through body."},
+    {"pass":true,"label":"Pose, support and fabric","evidence":"Seated pelvis and cross-legged draping agree with broad cushioned support."},
+    {"pass":true,"label":"Vahana and participants","evidence":"N/A: no animal or additional figure prescribed or included; jewel-inlaid seat is a support."},
+    {"pass":true,"label":"Framing","evidence":"v2 corrects crown clearance; complete pose, sari and two objects fit canvas."},
+    {"pass":true,"label":"Unified V7.1 style","evidence":"Drawn anime face, hair contours and soft painted material depth; richly illustrated environment with matching light."},
+    {"pass":true,"label":"Meaningful scene and color","evidence":"Calm protection/blessing at island pavilion; crimson and turquoise balanced by warm dawn."},
+    {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, border or material structural defect observed."},
+    {"pass":true,"label":"File verification","evidence":"PNG signature, square dimensions and checksum read during registration; actual 1254 × 1254, below requested target."},
+    {"pass":true,"label":"Saved prompts and review","evidence":"Full archive, adapted submission, v2 edit prompt, form/source plan and both image versions saved in the entry folder."},
+    {"pass":true,"label":"Hierarchy","evidence":"output/01-Supreme-Metaphysical-Absolute/Adi-Parashakti with images, prompts and reports subfolders."}
+  ]
+}

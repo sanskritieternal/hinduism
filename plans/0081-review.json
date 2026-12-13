@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 identity/pose/attributes were coherent but skin/hair/reeds too realistic. v2 strengthens drawn facial/material planes and designed golden hair/beard while preserving form and grips.",
+  "One mature masculine golden-haired head/two arms/two folded legs, right discus/left conch and upright pot resting on lap without extra hand. Golden-red jata/beard, lotus-like eyes, copper-gold artistic complexion and simple mark/thread/beads/ochre-brown garment distinguish sage identity.",
+  "Specific Sastri Chapter7VI two-hand Kapila type selected; right/left assignment artistic where source does not fix sides. Bhagavata3.24.17 supplies golden-hair/lotus-eye identity, not automatic four-arm prescription from3.28 meditation instructions. No other Kapila variant or complete Devahuti dialogue mixed in.",
+  "One foot edge/toes visible, other foot tucked naturally under folded legs/opaque drape. Both shoulder-elbow-wrist chains traceable, right index supports discus/left fingers support conch; hidden digits/leg segments not directly inspectable. Pot base rests in folded-lap fabric, no floating vessel.",
+  "Full V7.1 archive/all19-section supported-length submission and exact v2 edit retained.1254squarePNG below2000target, no resize."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line252 Kapila, SastriChapter7VI two-hand conch/discus/lap-pot type and Bhagavata3.24.17 golden hair/lotus eyes, teacher context distinct from other same-name figures."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature male anime face, golden-red jata/short beard, copper-gold skin palette, simple mark/beads/thread and opaque ochre-brown ascetic garment/dark skin wrap, no royal crown."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two arms/two underlying folded legs, traceable exposed shoulders/elbows/wrists and one visible foot. Concealed leg continuation plausible, not directly verified."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right index supports recognizable discus, left natural grip supports white conch, small pot stable on lap with no extra holding hand. Fingers overlap objects naturally, no body intersection."},
+  {"pass":true,"label":"Support/draping","evidence":"Pelvis supported on broad mat/stone, spine balanced, bent knees/opaque folds explain cross-legged posture and tucked far foot, pot rests on lap fabric."},
+  {"na":true,"label":"Participants/vahana","evidence":"Focused sage portrait requires no vahana/participant; Devahuti absent, no complete dialogue reconstruction claimed."},
+  {"pass":true,"label":"Framing","evidence":"Whole golden jata, conch/discus, garment/knees/visible foot/lap pot and immediate mat support inside clear margins."},
+  {"pass":true,"label":"Style","evidence":"Fine mature anime eye/jaw/hand contours, designed golden hair/beard, painted skin/folds/clay/metal and lake/reed/stone groups share soft ornate2D depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Contemplative insight, copper/gold/ochre figure against aquamarine lake/tawny reeds/coral dawn, defining attributes readable."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible lettering/watermark/logo/border, principal crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v2 visually opened; truePNG1254x1254square,2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Both versions, full-master/exact initial/v2 edit prompts, source plan and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Kapila folder beneath source Trimurti/Lord-Vishnu/Bhagavata-Avatar-Enumerations hierarchy, linked prompt/image/report."}
+ ]
+}

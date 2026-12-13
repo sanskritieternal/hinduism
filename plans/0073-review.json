@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 had polished sculptural curls/petals and delicate feminine facial emphasis. v2 strengthens jaw/neck and drawn facial/robe/petal/landscape planes while retaining calm graceful ascetic identity.",
+  "One adult masculine head with short curls/modest ushnisha and pendant earlobes, two arms, two folded legs. Right abhaya/left varada palms outward with small lotus-like marks; no extra earth-touching hand or Vishnu weapons. Foot tops/edges visible, soles concealed by cross-legged pose, so sole marks not directly verified or forced into view.",
+  "Warm ivory-gold skin, yellow robe and muted brown shoulder panel follow selected Rao Hindu-sculpture description. Catalogue theological qualification preserved: this entry is Hindu avatar context, not a claim that Buddhist traditions regard Buddha as Vishnu. No exact enlightenment/sermon event asserted.",
+  "Mature healthy ascetic silhouette supported by lotus seat, opaque robe folds account for bent knees and concealed shins. Fine digit overlaps natural, not all hidden finger surfaces inspectable.",
+  "Full V7.1 archive and all19-section tool-length submission plus v2 edit saved.1254squarePNG below2000target, no resize."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line236 and Rao ElementsI p218 Hindu-sculpture Buddha description; selected seated yellow-robed two-mudra form, tradition qualifications recorded."},
+  {"pass":true,"label":"Features/attire","evidence":"Calm adult masculine anime face, short curls/pendant ears, fair warm ivory-gold complexion, yellow opaque robe/brown shoulder panel, no crown/jewels/weapon array."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two shoulder-connected arms/two wrists, two folded leg continuations plausible under robe with partial foot exposure. Hidden knee/shin/sole surfaces not directly verified."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right raised palm five-digit silhouette, left lowered open palm with fingers down and separate thumb; wrists coherent, lotus marks ornamental rather than letters, empty hands."},
+  {"pass":true,"label":"Support/draping","evidence":"Pelvis rests on broad lotus seat, upright relaxed spine and folded legs supported, yellow robe follows knees/lap without arbitrary hanging foot."},
+  {"na":true,"label":"Participants/vahana","evidence":"Selected solitary seated ascetic requires no companion or mount; tree and lotus are environment/support."},
+  {"pass":true,"label":"Framing","evidence":"Whole curled head, both gesture hands, robe/knees/visible feet and all lotus petals inside frame with margins; tree/ground may continue as scenery."},
+  {"pass":true,"label":"Style","evidence":"Fine anime eye/jaw/hand contours, designed curls, robe/petal shadow planes, illustrated bark/leaves and soft painted grove depth unify drawn2D finish."},
+  {"pass":true,"label":"Scene/light","evidence":"Compassionate gestures and quiet gaze focal, yellow/ivory/pink balanced by jade/cyan grove and pearl morning backlight."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/watermark/logo/border, defining crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v2 visually opened; truePNG1254x1254square,2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Both versions, full-master/exact initial/v2 edit prompts, source plan and review retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Buddha folder under source Trimurti/Lord-Vishnu/Dashavatara hierarchy, linked prompt/image/report."}
+ ]
+}

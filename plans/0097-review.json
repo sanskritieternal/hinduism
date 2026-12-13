@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Opened saved v2: one normal adult blue masculine human head/four arms/two normal grounded legs. Exact Chaturvimshati Vamana SCGP mapping checked: lower RIGHT conch, upper RIGHT discus, upper LEFT short mace, lower LEFT lotus. Catalogue289 agrees CC20.222/230. No dwarf/student/umbrella/waterpot or Bali scene; distinct from0068avatar.",
+  "Lower-right palm/fingers cup shell with opposing thumb, upper-right index supports chakra center, upper-left fingers/thumb surround short mace shaft, lower-left closed fingers/left thumb grip lotus stem with ends visible above/below. Four continuous arm chains, no extra hand/material intersection; concealed digits/roots not claimed directly visible.",
+  "Two feet contact whole broad low disk, level pelvis/natural knees under opaque yellow dhoti, olive silk hangs with gravity. Head retains viewer-right turn instead of initial viewer-left, explicitly accepted non-defining variation in edit. Full crown/emblems/garment/feet/disk inside usable top/ground margins in v2; no essential crop.",
+  "V1 tight framing/realistic stone/water texture revised. V2 fine mature anime face/hair/material contours and designed painted stepped stone/garden/water/cloud planes with soft atmospheric depth. Sunlit pale sandstone/green pool and yellow-olive-blue focal figure convey gentle thoughtful calm, four hand positions clear. Stepwell is an artistic setting, not exact site/ritual claim.",
+  "No visible text/watermark/logo/border or material structural flaw. Actual1254x1254PNG below2000target, no resizing. Full-master archive and24514-character all19-section condensed exact submission retained for32k limit; two versions and exact edit saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue289 SCGP and CC20.222/230, lower-right shell/upper-right disc/upper-left mace/lower-left lotus explicitly verified; not dwarf avatar."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature blue human face/dark waves/crown/mark/thread/jewels/white-rose garland/yellow-olive cloth coherent standing Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four arm chains/two feet/normal underlying legs, draped roots/thighs naturally concealed with no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Shell cup/disc index support/mace enclosure/closed lotus grip plausible with natural digit concealment, no material intersections."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet firmly on disk, balanced pelvis/natural knees, cloth gravity folds, short mace fully hand-supported."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo Chaturvimshati Vamana, no animal/other participant selected."},
+  {"pass":true,"label":"Framing","evidence":"Complete crown/emblems/cloth/feet/disk framed with usable sky/paving margins, no essential crop."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/hair/material contours and designed painted stepwell/garden/sky/water shapes with soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet pale stepped tank, warm afternoon/cool green-blue shadows, blue-yellow-olive focal figure with gentle thoughtful gaze."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border or material structural error/essential crop."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true PNG1254x1254 square;2000target unmet and disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two versions/full archive/exact submission/plan/edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Vamana within The24KeshavaMurtis, distinct from Dashavatara folder, with child images/prompts/reports and audited links."}
+ ]
+}

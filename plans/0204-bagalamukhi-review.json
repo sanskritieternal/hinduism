@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v1 PNG. Bagalamukhi is one golden-yellow, yellow-clad, crowned adult Goddess with exactly two arms and two legs. Her deity-right hand firmly grips one raised gold mace, while deity-left hand holds the tongue of one ash-blue kneeling asura. The asura remains separate and clothed; no blow, wound, blood or injury is shown. The selected two-armed Pitambara form is not combined with four-armed iconography.",
+    "Her pelvis is supported by the broad low throne; two separate yellow-draped knee/shin paths lead to two fully visible bare feet with ankles and toes on the front lotus dais. The asura's bent legs and one exposed foot contact the lower step; the other foot is naturally concealed by his kneeling pose and cloth, so it cannot be directly checked. Raised mace and crown fit inside the image. The tongue-hand contact is clear without merged fingers. Some rear throne details are occluded naturally by the Goddess.",
+    "All figures and main objects are within the square frame. Warm turmeric-gold sunlight, still pond, suspended leaves, drawn anime contours and painted architecture give a distinct scene. No visible text, watermark, logo, border, accidental crop or material structural defect. True saved PNG is 1254 x 1254, below 2000 target without resizing; exact V8 prompt and full archive retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Bagalamukhi, catalogue 3.2 line 530, selected two-armed Pitambara form with right mace and left tongue hold; one asura."},
+    {"label":"Features/attire","pass":true,"evidence":"Golden skin, yellow sari, serene commanding face, crown and appropriate ornaments; ash-blue modestly draped asura."},
+    {"label":"Counts/connections","pass":true,"evidence":"One Goddess head, two arms/hands, two covered leg paths, two visible feet; one separate asura with plausible kneeling body."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both Goddess feet separately show ankles, toes and lotus-dais contact through distinct sari-covered knee/shin paths. Asura's hidden second foot is natural to kneeling and not claimed seen."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-right grip on one raised mace; deity-left finger contact with asura tongue. No impact or fused hands."},
+    {"label":"Support/draping","pass":true,"evidence":"Supported throne seat and side arms, Goddess feet on dais, asura knees and visible foot on lower solid step."},
+    {"label":"Participants/vahana","pass":true,"evidence":"Exactly one clothed kneeling asura as iconographic opponent; no vahana or additional deity."},
+    {"label":"Framing","pass":true,"evidence":"Crown and mace head have top margin; whole throne, Goddess feet and asura fit in square."},
+    {"label":"Style","pass":true,"evidence":"Consistent drawn 2D fantasy anime faces, contours, painted cloth, lotus, asura and architectural background."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct saffron-gold still-lake sunset and suspended leaves support arrest-of-speech motif; clear Goddess focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop, injury or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine PNG opens at 1254 x 1254; requested 2000 target unmet, no upscale."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 submission, full master archive, source/feet plan, image and report retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.02-The-Dasha-Mahavidyas/Bagalamukhi; tracker/report links resolve."}
+  ]
+}

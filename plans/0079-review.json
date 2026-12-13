@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 rendered face/body/instrument too realistically and added palace/cliff/waterfall skyline. v2 replaces distance with quiet clouds/sky and uses stronger anime facial/hair/material planes while retaining musician identity.",
+  "Narada one mature masculine head/two arms/two legs, yellow/cream/crimson ascetic garments, high tuft/mark/beads, joyful singing face. Both hands engaged with one long-necked vina: right plucks at resonator, left fingers press/support neck. Simple floral garland an incidental devotional adornment, not royal crown.",
+  "Chosen lute-shaped vina is a familiar illustrative construction, not an exact physical reconstruction of Mahati. Parallel strings run continuously bridge-to-pegbox; exact fine string/peg total is not asserted as the initial suggested four-string count or a canonical requirement. Hand/string contacts and overall support are readable.",
+  "Left foot leads with right trailing above cloud in deliberate celestial walk/suspension, two coherent leg continuations under opaque dhoti. Cloud support is symbolic; no physical ground claim. Entire figure/instrument/cloth contained with margins.",
+  "Complete V7.1 archive/all19-section supported-length prompt plus v2 edit retained.1254squarePNG below2000target, no resize."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line250 Narada, Bhagavata1.6.32/37 singing with vina/free wandering; BM institutional high tuft/yellow dhoti musician descriptions. Sacred celestial-sage identity."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature masculine joyful anime face, warm golden-brown skin, high dark tuft/mark/beads/sacred thread, yellow dhoti/cream-crimson cloth, no royal crown or weapon array."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two shoulder-connected arms/two wrists, two legs with trailing foot and lead foot, opaque drape explains covered thighs. Hidden segments not directly inspected."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right fingertips at bridge/strings, left hand follows raised neck/frets, continuous instrument bowl/neck/pegbox and parallel strings, sling/hip/forearm support. No extra hand/instrument; fine overlapping strings/digits not all countable."},
+  {"pass":true,"label":"Support/draping","evidence":"Deliberate divine cloud walk/suspension with two coherent leg structures, balanced torso and supported instrument; opaque dhoti/shawl follow motion."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solitary wandering musician sage requires no vahana or participant, no animal invented."},
+  {"pass":true,"label":"Framing","evidence":"Whole high tuft, instrument pegbox/resonator, full flowing cloth and both feet inside clear sky/cloud margins."},
+  {"pass":true,"label":"Style","evidence":"Fine mature anime face/hand contours, designed flowing hair, painted skin/wood/silk and luminous illustrated clouds unify ornate2D depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Joyful singing gaze and active vina hands focal, yellow/cream/crimson against lavender/teal/rose-gold celestial layers, quiet background after edit."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/watermark/logo/border, principal crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v2 visually opened; truePNG1254x1254square,2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Both versions, full-master/exact initial/v2 edit prompts, source plan and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Narada folder beneath source Trimurti/Lord-Vishnu/Bhagavata-Avatar-Enumerations hierarchy, linked prompt/image/report."}
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "v2 retains one sacred linga, broad basin with one left outlet, stable plinth, bilva/white-yellow flowers and the complete main lamp, while strengthening drawn contours and painted material planes.",
+    "The red ritual circle no longer contains a readable glyph. A tiny tonal spot remains ordinary mark texture, not visible lettering.",
+    "Suspended ritual vessel was added by generation; its chain support and falling drops are coherent and consistent with water offering, not a second deity form.",
+    "Verul red-stone shrine/courtyard is imaginative devotional setting, not a measured reconstruction of actual sanctum or present dressing. East-facing selection is documented but cardinal direction cannot be proved from unlabeled image alone.",
+    "Full master archive retains complete Sections2–19; exact tool submission faithfully condenses all19 sections below the tool limit."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line190 Grishneshwar and Maharashtra institutional shrine account; one aniconic Jyotirlinga selected, original devotional setting."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Dark rounded linga, three pale ash strokes/red round mark, bilva and restrained white-yellow/orange floral offerings."
+    },
+    {
+      "na": true,
+      "label": "Humanoid head/arm/leg counts",
+      "evidence": "No humanoid anatomy; one sacred stone, basin outlet and suspended water vessel visible."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No human hands or mudras in selected aniconic form."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone rests within continuous basin, low plinth supports it, flowers lie on edges; lamp rests firmly, hanging vessel carried by chain to architecture, drops and outlet water follow gravity."
+    },
+    {
+      "na": true,
+      "label": "Living vahana/participants",
+      "evidence": "No living animals or humans selected."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Whole linga, basin/spout, supporting plinth and main right lamp inside canvas. Chain continues to architectural support above frame intentionally; peripheral offering bowl may be cropped."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "v2 selective fine contours, painted stone planes, designed flower/leaf silhouettes and illustrated red-stone relief; coherent ornate2D depth."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Warm russet morning architecture and cool dark stone shadows retain clear central devotional focus; pale flower garland separates stone from basin."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No readable letters/glyph, watermark, logo, border or material central structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Selected saved v2 opens as true square1254 x1254 PNG; target2000 not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "v1/v2 with exact generation/edit prompts, full master and source-linked plan retained with review."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Grishneshwar folder beneath source Jyotirlinga hierarchy; local artifacts and report links saved."
+    }
+  ]
+}

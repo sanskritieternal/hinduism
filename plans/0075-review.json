@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 introduced unplanned mountains/waterfalls and oversized doll-like head/photographic scenery. v2 replaces distance with quiet misty lowland glade, refines child proportions and adds designed painted leaf/stone/hair planes.",
+  "Sanaka represented as approximately five-year-old boy sage, one head/two arms/two underlying folded legs, no adult beard/muscles or invented unique weapon. Shared Kumara tradition from Bhagavata3.15.12/30, individual name selected by catalogue line248; not asserted to have exclusive differentiating iconography.",
+  "Opaque ivory shoulder/waist cloth is an explicitly documented modest devotional adaptation, not the unclothed wardrobe described in3.15.30. Warm light-brown skin, hair tuft/mark/beads and hermitage meditation staging are disclosed artistic choices. Sacred sage classification retained.",
+  "Two hands overlap gently at lap with thumbs near one another, right hand above left; wrists traceable. One foot edge/toes exposed beneath folded leg, far foot naturally tucked under cloth. Hidden digits/leg segments not claimed directly inspected.",
+  "Full master archive/all19-section tool-length submission plus v2 edit saved.1254squarePNG below2000target, no resize."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line248 named Sanaka; Bhagavata3.15.12 mind-born son and3.15.30 eternally childlike sage. Modest wardrobe adaptation and shared rather than exclusive attributes explicitly recorded."},
+  {"pass":true,"label":"Features/attire","evidence":"Small boy proportions/round face, thoughtful lowered anime eyes, dark tuft/simple mark/beads, modest opaque ivory cloth; no adult muscle/beard/royal crown. Clothing adaptation disclosed."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two shoulder-connected arms/two wrists and two coherent folded leg structures under cloth. One foot edge visible/far foot concealed plausibly; unseen anatomy not directly verified."},
+  {"pass":true,"label":"Hands/objects","evidence":"Child-sized lap hands with gentle palm/finger overlap and thumbs near meeting, distinct wrist transitions, no free third hand or object. Fine hidden fingers not all separately countable."},
+  {"pass":true,"label":"Support/draping","evidence":"Pelvis rests on grass mat/stone, relaxed upright spine and bent knees, opaque cotton follows seated lap/leg volumes without arbitrary dangling foot."},
+  {"na":true,"label":"Participants/vahana","evidence":"Individual sage portrait requires no mount/participant; other Kumaras not merged into one body."},
+  {"pass":true,"label":"Framing","evidence":"Full hair/tuft, shoulder cloth/lap/knees/visible foot and complete mat inside margins; stone/tree continue as environment."},
+  {"pass":true,"label":"Style","evidence":"Drawn child eyes/hair contours, designed cotton/skin shadows, painted bark/leaf/stone groups and soft glade depth share2D anime finish."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet contemplative posture, ivory/light-brown figure against jade/silver-blue mist with restrained warm rim, simple sage materials and readable lap hands."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible lettering/watermark/logo/border, principal crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v2 visually opened, truePNG1254x1254square;2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Both versions, full-master/exact initial/v2 edit prompts, source-qualified plan and review retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Sanaka folder beneath source Trimurti/Lord-Vishnu/Bhagavata-Avatar-Enumerations headings; linked prompt/image/report."}
+ ]
+}

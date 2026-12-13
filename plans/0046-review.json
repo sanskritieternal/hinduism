@@ -1,0 +1,77 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "v2 pulls back to retain the complete square silver basin and single left outlet; the central rounded sacred stone remains prominent.",
+    "Drawn contour and painted plane treatment on architecture, silver relief and twilight riverbank are strengthened; luminous highlights remain controlled illustrated material accents.",
+    "The background is a devotional evocation of Kashi/Ganga, not an exact present sanctum or claimed actual window view. Small distant boat silhouettes and wall relief are environmental details, not additional commissioned deity portraits; anatomy at that scale cannot be judged in detail.",
+    "The full V7.1 archive exceeds supported prompt length; exact submission faithfully condenses requirements from all19 sections, complete Sections2–19 retained in archive."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line185; institutional Varanasi source identifies Vishvanatha/Vishveshvara Jyotirlinga. One coherent aniconic sacred linga selected."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Dark rounded stone, three pale ash strokes and simple red circular mark; bilva leaves and rose-white offerings, no humanoid face."
+    },
+    {
+      "na": true,
+      "label": "Human head/arm/leg counts",
+      "evidence": "Selected aniconic form has no human body; one sacred linga and square basin with single outlet visible."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No hands or mudras on main sacred form; distant environmental silhouettes too small for direct anatomy assessment."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone set within broad square basin, rim/channel continuous, water drains through one left spout; garland rests around stone, lamps/vessels supported."
+    },
+    {
+      "na": true,
+      "label": "Vahana/participants",
+      "evidence": "No principal live animal or required human participant selected; tiny distant boat silhouettes remain background context."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "v2 whole sacred stone, far-right basin corner, left outlet tip and low plinth inside canvas with margins."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Selective drawn contours and painted planes on metal/stone, illustrated petals and layered twilight scenery; coherent ornate anime environment treatment."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Violet-indigo sky and river balance warm lamp glow, pink/red petals frame the devotional focus."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo, border or material central structure defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Selected v2 saved/opened as true square1254 x1254 PNG; target2000 not returned, no upscaling."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Two revisions with exact generation/edit prompts, full master, source-linked plan and review retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Kashi-Vishwanath folder beneath catalogue Jyotirlinga hierarchy; linked local artifacts saved."
+    }
+  ]
+}

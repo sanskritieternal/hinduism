@@ -1,0 +1,26 @@
+{
+  "selected_version": 3,
+  "status": "needs-review",
+  "observations": [
+    "Three total built-in attempts retained. V1 was too close to a glossy statue render with about1percent top clearance. V2 and v3 progressively simplify background contours and widen the view, but the main black face/arms still look sculpted and polished rather than clearly drawn anime. The style requirement remains unfinished; this entry is not verified.",
+    "Selected v3 shows one main head, four arms and two feet on a complete low lotus base. Viewer-left upper hand supports the wheel, viewer-right upper hand the conch; lower viewer-left palm faces outward with fingers down, and lower viewer-right hand rests against the thigh. Four wrist/forearm paths are distinct; shoulder roots locally disappear under garland and ornaments, not directly inspectable.",
+    "White forehead strokes and a central dark-red/brown mark, plus a white chin spot, are present. Curved dark eye shapes remain visible at the sides of the marking instead of the planned broad eye-region coverage. This feature remains for review. The tiny gold chest reliefs are ornaments; their miniature digit/limb detail cannot be reliably audited at this scale.",
+    "Crown, conch, wheel, whole silk/garland silhouette, feet and lotus base are uncut. Top clearance about4percent, floor beneath base about6percent, less than requested10-12percent but the essentials are complete. Foreground lamps are complete; overhead suspension chains continue beyond the architectural frame as background scenery.",
+    "Actual saved v3 opens as1254x1254PNG; requested2000x2000 was not achieved and no resampling was performed. Exact original submission25763characters covers all19sections; complete longer archive preserves masterSections2-19. Tool32000-character limit required faithful condensation, not a new art-direction override. Both exact edit prompts and all versions saved."
+  ],
+  "checks": [
+    {"pass":true,"label":"Identity/source","evidence":"Catalogue372 Tirumala Venkateshwara selected principal stationary four-arm type; plan records source conflict and detailed institutional hand-map resolution."},
+    {"pass":false,"label":"Features/attire","evidence":"Dark icon, tall gold crown, cream/crimson silk, floral garlands, chest ornaments and chin mark present. Broad namam leaves visible eye shapes at its sides; intended eye coverage remains unresolved."},
+    {"pass":true,"label":"Counts/connections","evidence":"One main head/four main arms/two feet; all forearms and wrist paths distinct. Shoulder roots and underlying legs partly concealed by dressing, not directly seen. Tiny reliefs are decorative images, not additional main-figure limbs."},
+    {"pass":true,"label":"Hands/objects","evidence":"Upper viewer-left wheel and upper viewer-right conch rest at raised hands; lower viewer-left open palm points fingers down, lower viewer-right hand descends inward to thigh. Digits/grips readable with natural upper-hand finger overlap; no handheld mace or lotus added."},
+    {"pass":true,"label":"Support/draping","evidence":"Both feet contact the same lotus platform, torso/pelvis stand coherently, opaque silk explains concealed knees. Base rests on floor; garment and garland trails end within scene."},
+    {"na":true,"label":"Participants/vahana","evidence":"Stationary principal icon chosen without independent consorts or mount. Two tiny gold chest ornaments are not full-size living participants; fine miniature anatomy cannot be verified."},
+    {"pass":true,"label":"Framing","evidence":"Crown, emblems, four hands, whole garment/garlands, feet and entire lotus base uncut. Approximately4percent top and6percent bottom clearance; target margins not fully met but no essential crop. Foreground lamps complete."},
+    {"pass":false,"label":"Style","evidence":"Background has clearer drawn carving/edges in v3, but face and arms retain smooth polished sculptural volume and gold retains render-like highlights. Required clearly drawn anime technique is not sufficiently established after three attempts."},
+    {"pass":true,"label":"Scene/light","evidence":"Lamp-lit indigo recess/amber gold/ivory cloth provides a clear sacred-marking focal point and distinct stationary darshan setting; architecture is original, not a measured sanctum record."},
+    {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo or outer decorative border. No material detached limb or object intersection observed; style/marking issues recorded separately rather than hidden by this check."},
+    {"pass":true,"label":"File","evidence":"Workspace v3 opened through view_image; truePNG header1254square, SHA256cb57254b34beaa1d670ce66e8b1674c0fe818a4c5b70c0df591dcc71bd67ea37. Target2000unmet/noresize."},
+    {"pass":true,"label":"Artifacts","evidence":"Built-in generation and two built-in edits; full archive, exact25763-character original prompt, plan, both exact edit prompts, v1-v3 and this review retained. Selected file does not count as verified."},
+    {"pass":true,"label":"Hierarchy","evidence":"Artifacts under output/02-The-Trimurti/02.02-Lord-Vishnu/Major-Famous-Regional-And-Temple-Manifestations-of-Vishnu/Venkateshwara with images/prompts/reports; tracker uses same canonical directory."}
+  ]
+}

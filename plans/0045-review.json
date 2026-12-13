@@ -1,0 +1,77 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "v2 retains the single compact linga, stone basin with single outlet, bilva/orange-white offerings and forest-temple devotional setting.",
+    "Revised painted stone facets, drawn leaf groups and designed ripples replace v1's photographic/CGI texture. Wall bull figures are shallow architectural reliefs rather than living participants.",
+    "Original setting evokes Maharashtra Bhimashankar's Sahyadri forest context. It is not a measured reconstruction of present sanctum/daily dressing, nor a claim to settle competing place traditions.",
+    "Complete V7.1 archive is retained; exact submitted prompt condenses all19 numbered sections under the tool limit. Both image versions and edit prompt retained."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line184 Maharashtra Bhimashankar and institutional tourism account; one aniconic shrine linga selected, not nearby Gupt waterfall shrine."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Compact dark rounded stone with pale three ash bands/plain red dot, green bilva leaves and orange/white flower offerings."
+    },
+    {
+      "na": true,
+      "label": "Heads/arms/legs",
+      "evidence": "Aniconic form has no human body or limb counts; one sacred stone and single basin outlet reviewed."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No human hands or grips in selected shrine image."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone is seated within continuous shallow basin, low plinth stable on flagstones, flowers lie or float naturally, outlet drains down at left. Lamp/vessel bases rest on floor."
+    },
+    {
+      "na": true,
+      "label": "Living vahana/participants",
+      "evidence": "None selected. Carved wall bulls are architectural relief, not live animal figures."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Complete central stone/basin/spout within frame; main lamp visible with stable base. Peripheral vessel edge and architecture continue out of frame intentionally."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "v2 drawn outlines, painted stone planes, grouped illustrated leaves/petals and atmospheric painted mist unify scene."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Cool forest/rain and shadowed basalt contrast with warm oil lamps; linga remains readable at center, rain background distinct from preceding shrine scenes."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, logo, border or accidental central sacred-object crop."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Selected v2 saved and opened as true 1254 x 1254 square PNG; target2000 not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "v1/v2, full master, exact generation/edit prompts, source-linked plan and review saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Bhimashankar directory follows catalogue Jyotirlinga heading hierarchy; local image/prompt/report links retained."
+    }
+  ]
+}

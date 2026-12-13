@@ -1,0 +1,24 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. Adult standing Chaturvimshati Damodara with one blue masculine head, four arms, two feet and PSGC lower-right/upper-right/upper-left/lower-left. Lower RIGHT lotus, upper RIGHT conch, upper LEFT mace, lower LEFT disc agree catalogue293 and Harnahalli field-documentation table/Figure9 caption. CC20.232 instead PCGS, explicitly not the selected mapping. No child/mortar/belly rope conflation.",
+  "Lower-right curled fingers/opposed thumb hold lotus stem, upper-right fingers cup shell, upper-left fist holds short mace and lower-left index supports discus center. Back shell fingers and proximal roots under garment/garland naturally concealed; not all digits directly visible. Four readable arm chains, plausible elbows/wrists, two feet grounded on octagonal stone with level hips and opaque yellow/plum folds. No material object intersection or extra limb.",
+  "V2 increases crown margin to about11percent and full platform leaves about8percent lower paving; adequate complete framing though bottom differs from requested12percent. Mature anime eye/hair/hand/cloth contours, designed painted sky/cloud/leaf/flower/stone planes and softer gold improve drawn consistency over v1. Gentle smile, indigo moon/jasmine and blue-yellow-plum focal figure form a coherent quiet courtyard. No exact shrine/site/event claim.",
+  "No visible text/logo/watermark/border or material structural defect. Actual1254x1254PNG, target2000 unmet without resizing. Full archive/all19-section24315-character exact condensed prompt, two versions and exact edit retained for32k tool limit."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue293 PSGC with Harnahalli explicit physical-hand caption; conflicting CC variant documented rather than silently substituted."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue face, dark waves/gold kirita/mark/thread/jewel/white-violet garland/yellow-plum silk coherent standing Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four readable arm chains/two grounded feet; roots and covered legs plausibly continue, concealment qualified."},
+  {"pass":true,"label":"Hands/objects","evidence":"Lotus closed grip, cupped conch, short upright mace closed fist and disc index center support checked, no material intersection."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet on complete octagonal disk, balanced hips/knees, yellow-plum gravity folds."},
+  {"na":true,"label":"Participants/vahana","evidence":"Chosen solo four-emblem standing portrait has no necessary participant/vahana."},
+  {"pass":true,"label":"Framing","evidence":"Whole crown/four objects/cloth/feet/platform comfortably inside frame; numerical margin variance disclosed."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime contour work and designed painted jasmine/sky/cloud/stone planes with soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Gentle smile and readable blue-yellow-plum figure against quiet indigo moonlit jasmine courtyard."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural flaw."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true square1254PNG; unmet2000target disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit; full archive/plan/exact24315-character submission/two versions/exact edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Damodara within catalogue Chaturvimshati hierarchy, images/prompts/reports and tracker links."}
+ ]
+}

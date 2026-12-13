@@ -1,0 +1,75 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Selected v2 after a targeted style revision. The central sacred stone and basin retain their original coherent arrangement.",
+    "The sea-facing pavilion is an imagined devotional setting informed by Somnath's location and moon association; it is not documentary shrine imagery."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line 179; Somnath is represented by an aniconic linga. Coastal moonlit setting evokes its association with Chandra and Prabhas; this is not an exact reconstruction of the present sanctum."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Dark rounded stone, three horizontal ash bands and red circular mark, flowers and bilva leaves; no human costume or facial features."
+    },
+    {
+      "na": true,
+      "label": "Human head/arm/leg counts",
+      "evidence": "Aniconic stone representation has no human heads, arms or legs; one rounded linga and one basin outlet are visible."
+    },
+    {
+      "na": true,
+      "label": "Human hands, fingers and mudras",
+      "evidence": "No human anatomy or grips occur in this selected form."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone rests within a continuous silver basin on a broad plinth; the single projecting outlet carries water to the lower channel."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "No human participants or animal vahana selected; only sacred objects and offerings appear."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Entire central linga, basin, projecting outlet and suspended water vessel visible with margins; peripheral architecture and offering decor continue beyond the frame intentionally."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Revision 2 uses drawn contours, grouped painted highlights and illustrated waves, clouds and carved architecture, replacing v1's excessive render-like gloss."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Warm lamp-lit foreground contrasts with cool moonlit sea; the linga remains the dominant focal object."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo or border. Ash stripes and red dot are ritual markings, not text."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved selected file opens as a true 1254 x 1254 PNG. Target 2000 x 2000 was not returned; no resizing performed."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Full master, exact submitted generation and edit prompts, plan, two original revisions and review are retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Artifacts saved within the source Jyotirlinga heading and named Somnath folder; report uses relative artifact links."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG. Indrani/Aindri appears as one four-armed female Matrika in opaque crimson/cream attire, with one short symmetric double-ended gold vajra in her upper deity-right hand, pink lotus in upper deity-left, Abhaya in lower deity-right and Varada in lower deity-left. V1 gave the vajra a long trident-like form; targeted v2 removes that confusing object and retains the four-hand roles. The extra lotus/gestures are qualified compositional choices, not claimed as a universal sculptural prescription.",
+    "Her standing pelvis and two sari-draped leg paths end in two separately visible bare feet with ankles, toes and wet-stone contacts. The one white elephant stands behind and to viewer-right with head, single curled trunk, two tusks, visible four-leg structure, feet and a small tail segment all inside the square. Some far body/leg continuations and much of the rump are naturally overlapped by cloth/near limbs; they are not claimed directly seen. Crown, vajra, lotus, both Goddess feet and elephant's tusks have frame margins.",
+    "Monsoon rain at distance and warm sunbeams create a distinct storm-clearing scene. Drawn 2D anime contours and painted depth are consistent across figure, elephant and terrace. No visible text, watermark, logo, border, accidental crop or material structural defect. Saved genuine PNG opens at 1254 x 1254, below 2000 target with no resize. Exact V8 full/base prompts, v1/v2 PNGs and v2 edit retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Indrani/Aindri of catalogue section 3.4, selected female Matrika with vajra and one white elephant as documented by Bihar Museum/LACMA/DIA."},
+    {"label":"Features/attire","pass":true,"evidence":"Sovereign feminine face, warm complexion, crown, modest opaque crimson/cream sari and protective expression."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, four distinct arm-hand chains and two draped leg paths ending in two feet; covered pelvis/upper legs not directly seen."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both bare feet separately show ankles, toes and stone contact shadows below distinct sari-covered leg paths."},
+    {"label":"Hands/objects","pass":true,"evidence":"Upper right short double-ended vajra grip, upper left lotus stem, lower right Abhaya, lower left Varada; v1 trident-like object corrected."},
+    {"label":"Support/draping","pass":true,"evidence":"Standing weight over two separate grounded feet; modest cream and crimson fabric tracks legs."},
+    {"label":"Participants/vahana","pass":true,"evidence":"One white elephant with single trunk, two tusks and visible four-leg grounding. Far limb/rump continuations partly occluded and not directly asserted."},
+    {"label":"Framing","pass":true,"evidence":"V2 keeps crown, vajra, lotus, Goddess feet and elephant head/tusks/feet/tail segment inside square margins."},
+    {"label":"Style","pass":true,"evidence":"Consistent ornate drawn anime contours and painted depth across Goddess, elephant, stone and rain clouds."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct clearing monsoon light, cream-red focal figure and calm elephant on wet terrace."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine v2 PNG opened at 1254 x 1254; 2000-square target unmet without upscaling."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8 base submission, complete archive, plan, v1/v2 PNGs, exact edit prompt and review retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.04-The-Saptamatrikas-and-Ashta-Matrikas/Indrani; tracker/report links resolve."}
+  ]
+}

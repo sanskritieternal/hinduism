@@ -1,0 +1,27 @@
+{
+  "selected_version":3,
+  "status":"verified",
+  "observations":[
+    "Selected saved v3 reopened. V1 left bench edge cropped and folded/descending legs reversed relative to plan. V2 corrected legs but bench ends had only about1-3percent clearance. V3 frames entire bench at about74percent scene width, around12percent right/14percent left gap and21percent canopy over jata; whole foot/step/pot/bundles and cloth ends inside. Figure smaller but face and hands remain readable.",
+    "One silver-haired elderly masculine head, two arms/hands, two intended leg chains. RIGHT leg/viewerLEFT folded atop bench, right foot naturally concealed; LEFT leg/viewerRIGHT descends from covered hip/knee to visible ankle/foot grounded on stone step. Pelvis rests on cushion/bench, not floating; knees/hip roots partly under cloth, not directly fully inspected. No detached extra foot.",
+    "RIGHT hand open near chest with normal relaxed fingers and visible thumb, LEFT supports one slightly fanned unlettered leaf manuscript across lap with fingers under edge. Bundle remains independent of wrist/cloth, no extra hand or writing. Spare tied leaves on bench and plain waterpot on ground separately supported. Tucked foot concealment retained rather than forced into view.",
+    "Warm golden-brown mature face with drawn eye/nose/mouth contours, long silver grouped beard/jata, ivory-indigo dhoti/blue-gray shawl/thread/beads. Painted stone/bark/foliage depth and selective detailed weave/metal highlights, original tree/roof scene rather than photoreal inserted subject. Foreground foliage softer in depth; anatomy/objects remain clear. Devotional small forehead mark not an invented distinct named manifestation.",
+    "Catalogue400 and Bhagavata genealogy distinguish Pulastya from Pulaha/descendants. VishnuPuranaI.1 role as compassionate giver of knowledge grounds character direction; exact open-manuscript/teaching gesture/pose/courtyard are original completion, not literal entire Parashara/Vashistha scene or unique sculptural prescription. No genealogy participants automatically covered.",
+    "Exact original26277characters covers all19sections condensed below32000limit; full longer V7.1 archive preservesSections2-19. All3versions and2exact edits retained. Selected1254-squarePNG opened locally, target2000unmet/noresize."
+  ],
+  "checks":[
+    {"pass":true,"label":"Identity/source","evidence":"Catalogue400 Pulastya rishi/Prajapati, Bhagavata origin/genealogy and VishnuPuranaI.1knowledge role documented; no false Pulaha/Ravana/Kubera identity or unique canonical book-hand rule."},
+    {"pass":true,"label":"Features/attire","evidence":"Elderly masculine golden-brown face, long silver beard/jata, simple ivory/indigo and blue-gray cloth/thread/beads, modest devotional mark; no crown/weapon/demon traits."},
+    {"pass":true,"label":"Counts/connections","evidence":"One head/two arms/two leg structures, RIGHT folded atop bench/foot hidden, LEFT descends to grounded foot. Hip/knee specifics partly concealed by opaque dhoti, not directly verified."},
+    {"pass":true,"label":"Hands/objects","evidence":"Right relaxed teaching hand with ordinary finger/thumb structure, left supports slightly fanned blank leaf bundle. Natural overlap, no leaf-through-wrist or extra hand; grounded pot/spare bundle separate."},
+    {"pass":true,"label":"Support/draping","evidence":"Cushioned pelvis/bench support coherent, folded right thigh and descending left shin draped naturally, left foot contacts low step with shadow, garments gravity-consistent and opaque."},
+    {"na":true,"label":"Participants/vahana","evidence":"Independent solo scholarly portrait, no necessary mount from cited passages. Not claiming complete three-sage assembly or descendants present/covered."},
+    {"pass":true,"label":"Framing","evidence":"Whole head/robe/hand/manuscript/leftfoot/step/bench and2supports/pot/spare bundle inside, bench74percent width with12-14percent side gaps and21percent headroom. Natural surrounding roots not hiding defects."},
+    {"pass":true,"label":"Style","evidence":"Selective drawn mature eye/face/hand contours, grouped hair/beard, designed illustrated cloth/bark/stone/leaf planes and soft atmospheric forest depth, controlled rich highlights."},
+    {"pass":true,"label":"Scene/light","evidence":"Warm filtered late-morning light with jade shadows/ivory-indigo cloth in quiet banyan scholarly court, asymmetrical supported pose distinct from kneeling fire scene."},
+    {"pass":true,"label":"Restrictions","evidence":"No visible letters/mantra/text/watermark/logo/outer border, essential crop, extra limb or material hand-object defect. Leaves blank, woven edging decorative."},
+    {"pass":true,"label":"File","evidence":"Saved workspace v3 opened, truePNG1254square SHA256ed533d5fd8a255da72167578a1c9eca3220c11f23b599b11e4f225a86a283bf0; target2000unmet/noresize."},
+    {"pass":true,"label":"Artifacts","evidence":"Built-in original/two edits, exact26277-character all19-section submission/fullarchive/plan/v1-v3/exactedits/individualreview saved and linked, condensation explained."},
+    {"pass":true,"label":"Hierarchy","evidence":"Named Pulastya folder under Trimurti/Brahma/Manasaputra source hierarchy, canonical images/prompts/reports reused and selected workspace image reopened."}
+  ]
+}

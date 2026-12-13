@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["Youthful four-armed teacher has a clear chin mudra, rosary, small flame and supported palm-leaf manuscript. Left leg folds across the thigh; pendant right foot contacts the distinct small Apasmara.","Four elderly listeners remain separate, with natural seated robe volumes and attentive expressions. v2 expands the framing to retain their whole seated silhouettes rather than cropping outer figures.","Banyan roots and foliage establish an ashram setting. Faces, hair and garments share an illustrated anime technique, with soft painted morning light. Palm leaves carry no readable text."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Selected Dakshinamurti teaching form follows local catalogue and Smithsonian object description in saved plan."},
+  {"pass":true,"label":"Attire/features","evidence":"Ash-pale youthful Shiva, jata/crescent, third-eye motif, rudraksha, simple ascetic wraps and specified attributes."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head, four connected arm chains, two underlying legs; four separate sages and one separate Apasmara."},
+  {"pass":true,"label":"Hands/objects","evidence":"Thumb-index teaching circle and remaining relaxed fingers readable; bead loop, flame and manuscript have coherent support."},
+  {"pass":true,"label":"Support/draping","evidence":"Rock supports pelvis; folded left knee and pendant right leg agree with garment volume and contact."},
+  {"pass":true,"label":"Participants","evidence":"Adult listeners remain distinct with coherent seated structure; concealed feet accepted. No vahana invented."},
+  {"pass":true,"label":"Framing","evidence":"v2 includes full guru pose, hair, objects, Apasmara and all four listeners within the square."},
+  {"pass":true,"label":"Style","evidence":"Anime faces and designed hair contours, soft painted depth and unified illustrated forest."},
+  {"pass":true,"label":"Scene/light","evidence":"Silent teaching under banyan with warm filtered morning and cool green shadows; clear main figure."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, border or obvious material structural defect."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 PNG verified at registration with checksum; requested 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact prompt, edit prompt, source plan, both versions and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source 2.1 / Primary Forms / Dakshinamurti directory; tracker points to selected v2."}
+ ]
+}

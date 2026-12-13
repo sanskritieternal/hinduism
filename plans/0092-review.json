@@ -1,0 +1,25 @@
+{
+ "selected_version":3,"status":"verified",
+ "observations":[
+  "Saved v3 opened. One adult blue masculine head/four connected arms/two bare feet. Exact Madhava GCSP checked: lower RIGHT mace, upper RIGHT discus, upper LEFT conch, lower LEFT lotus. Matches catalogue284 and CC20.222/228; not pastoral flute Krishna or alternate scheme.",
+  "V1/v2 lower-left hand hung open beside lotus stem, insufficient grip. Targeted v3 rotates/bends forearm and closes four finger contours around stem with opposing thumb; stem emerges above to blossom and below short free end. Grip now reads supported and distinct. Upper-right chakra on index/upper-left conch clasp/lower-right mace grip unchanged. Fine under-grip digits concealed and not directly verified.",
+  "Both feet contact complete round sandstone support, upright balanced pelvis/knees under opaque yellow dhoti; rose upper cloth falls onto platform at one side naturally. Four shoulder-root paths readable despite overlapping garland/cloth. Whole crown/objects/garment/feet/platform inside broad top/ground margins. No extra limb or material object intersection.",
+  "V2 widened composition and removed unplanned palace towers, replacing with quiet low garden canopy under violet-gold evening sky. V3 preserves drawn mature anime face/hair/material contours and illustrated champa/leaf/stone/cloud planes with painted depth. Blue/yellow/rose focal figure, white-yellow garland, pink lotus and small side lamp coherent evening palette, gentle dignified gaze.",
+  "No visible text/watermark/logo/border or essential crop. Actual1254x1254PNG below2000target without upscaling. Full archive and exact24382-character condensed all19-section submission retained for32k limit; three versions and two exact edit prompts saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue284 GCSP and CC20.222/228 mapping; lower-right mace/upper-right disc/upper-left conch/lower-left lotus explicitly checked."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue human face/dark waves/crown/mark/thread/jewels/white-yellow garland/yellow-rose cloth coherent standing Vishnu form."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four arm chains/two feet, legs under dhoti and overlapping roots qualified, no extra limb visible."},
+  {"pass":true,"label":"Hands/objects","evidence":"v3 lower-left curled fingers/opposed thumb now grip lotus stem; other three emblem grips coherent, concealed surfaces not claimed seen."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet/mace tip grounded on platform, level pelvis/natural knees and cloth gravity folds, no floating support."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo standing Madhava type, no animal/other participant selected."},
+  {"pass":true,"label":"Framing","evidence":"Complete crown/objects/garment/feet/round pedestal with ample sky/paving margins in v3."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/hair/cloth/gold contours, designed painted garden/stone/cloud planes and soft atmospheric depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Champa court/low wall/small lamp and violet-gold evening, blue/yellow/rose central palette with coherent light and gentle dignity."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, accidental essential crop or material structural defect."},
+  {"pass":true,"label":"File","evidence":"Saved v3 opens, true PNG1254x1254 square;2000target unmet and disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/two edits, three versions/full master/exact submission/plan/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Madhava folder under Trimurti/Vishnu/The24KeshavaMurtis with child images/prompts/reports and audited resolving links."}
+ ]
+}

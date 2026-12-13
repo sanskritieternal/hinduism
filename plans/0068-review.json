@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 had close parasol finial and over-detailed photographic-looking landscape. v2 scales down full silhouette, leaves clear space around canopy/feet and uses more designed painted vegetation/rocks.",
+  "One youthful compact short-statured brahmachari, one head with shikha, two arms/two legs. No royal crown or cosmic-stride limb. Right holds parasol shaft, left carries copper waterpot by loop. Sacred thread, grass girdle, opaque dhoti and simple dark skin wrap retained.",
+  "Walking arrangement reverses initial plan's contact phase: rear right forefoot bears weight and forward left foot is lifted with sole/toes angled toward viewer. Both ankles and leg continuations coherent, no extra feet; partially garment-covered thighs cannot be directly inspected.",
+  "Traditional two-object umbrella/waterpot type from Sastri chosen; no separate rod or four-armed birth-form added. River-path/pavilion and warm-brown complexion are illustrative choices rather than exact scriptural prescriptions. Distant pavilion silhouettes are atmospheric scale marks, too small for individual anatomical verification.",
+  "Complete V7.1 archive and faithful all19-section supported-length submission saved, with exact v2 edit. Actual1254square PNG below2000target, not resized."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line232 and Sastri chapter3V small Vedic student umbrella/waterpot type; Bhagavata8.18 brahmachari journey context. Distinct from queued Trivikrama."},
+  {"pass":true,"label":"Features/attire","evidence":"Youthful expressive anime face, warm brown skin, shaved scalp/shikha, white-red Vaishnava mark, sacred thread, simple beads/grass girdle, ivory-saffron opaque dhoti/dark wrap, no king's crown."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head, two traceable arms/wrists, two legs with natural stride and dhoti concealment; hidden thighs not claimed directly visible."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right fingers wrap wooden pole continuously connected to canopy, left fingers curl around pot loop; no shaft through head, no floating vessel or extra hand. Overlapped fingers not all separately exposed."},
+  {"pass":true,"label":"Support/draping","evidence":"Rear foot contacts path and forward foot lifted in gentle step; compact pelvis/ankles coherent, opaque folds follow stride and wrap hangs from shoulder."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solitary selected journey type requires no vahana or principal participant; distant sacrificial-ground scale silhouettes not detailed characters."},
+  {"pass":true,"label":"Framing","evidence":"Entire parasol finial/canopy/pole, head, pot, garment silhouette and both feet inside image, clear top and ground margins in v2."},
+  {"pass":true,"label":"Style","evidence":"Clear drawn anime eye/face contours, designed garment folds/leaf groups, illustrated rock facets and river planes share soft painted depth; selective copper/cloth highlights."},
+  {"pass":true,"label":"Scene/light","evidence":"Humble journey with serene gaze, warm sunrise ochre/cream balanced by turquoise river and cool foliage shadows, distant pavilion secondary."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible lettering, watermark, logo, border, accidental defining crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved selected v2 visually opened, truePNG1254x1254square;2000target not returned and no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Initial/full-master/edit prompts, source form plan, both image versions and report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Vamana folder beneath source Trimurti/Lord-Vishnu/Dashavatara headings; linked prompt/image/report."}
+ ]
+}

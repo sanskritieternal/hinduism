@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG. Narasimhi is a solitary crowned leonine-headed female Matrika in an opaque royal-blue and gold sari with two attached arms, two draped leg paths and two separate visible claw-nailed feet. The deity-right raised palm and lower deity-left open clawed hand are readable; no weapon or invented mount appears. This two-arm narrative portrayal follows Devi Mahatmya's mane, roar and claws but does not claim its unprescribed details as canonical. It remains distinct from Pratyangira and from male Narasimha.",
+    "V1 fulfilled framing and feet but had a photo-like lioness face and courtyard. Targeted v2 strengthens outlined mane locks, facial edges, cloth, stone and painted clouds into a coherent drawn 2D fantasy anime scene. Both feet show ankles, toes and separate stone contacts below the sari. Covered hips and most knees are not directly visible; the separate leg paths are inferred from drape and the two distinct feet.",
+    "Crown, mane, both hands, whole garment silhouette and both feet have square margins. The storm-clearing sunrise and petals create a specific peaceful protective setting. No visible text, watermark, logo, border, accidental crop or material structural defect. Saved genuine PNG opens at 1254 x 1254, below 2000 target with no resize. Full V8 archive, exact base prompt, v1/v2 images and exact v2 edit retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Narasimhi of catalogue section 3.4 as optional eighth Mother; Devi Mahatmya chapter 8 verses 20/37 document Narasimha-like body, mane, roar and claws. Independent Pratyangira is not equated."},
+    {"label":"Features/attire","pass":true,"evidence":"Crowned expressive lioness head, tawny mane, amber eyes, modest opaque blue/gold blouse and sari with bronze ornaments; lower clawed limbs."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two clean shoulder-to-hand chains, two draped leg paths and two separate feet. Hidden hips/knees are not asserted directly visible."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both feet show ankles, toes/claw nails and separate courtyard contacts beneath an open hem; separate leg paths remain legible through sari pleats."},
+    {"label":"Hands/objects","pass":true,"evidence":"Raised deity-right clawed protective palm and lower deity-left open clawed hand are separated from body and fabric; no unprescribed weapon."},
+    {"label":"Support/draping","pass":true,"evidence":"Upright weight over two grounded feet; sari and hanging panel drape consistently around two leg routes."},
+    {"label":"Participants/vahana","pass":true,"evidence":"N/A: selected solitary form; no separate lion mount or companion required by cited narrative."},
+    {"label":"Framing","pass":true,"evidence":"Entire crown, mane, hands, garment outline and both feet within square margins."},
+    {"label":"Style","pass":true,"evidence":"V2 shows refined drawn contours around lioness head, mane, claws, sari, architecture and clouds, with painted depth instead of v1 photographic finish."},
+    {"label":"Scene/light","pass":true,"evidence":"Protective dawn stance after a storm, amber edge light, blue sari and petals form a distinct readable composition."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, unintended crop, extra anatomy or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine v2 PNG opened at 1254 x 1254; 2000-square target unmet without resizing."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8 base submission, complete full-master archive, plan, v1/v2 PNGs, v2 edit and review retained using built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.04-The-Saptamatrikas-and-Ashta-Matrikas/Narasimhi; tracker/report links resolve."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["The chosen source-specific animal form is an eaglelike-headed, lion/tiger-bodied Sharabha with Shaiva jata, crescent and symbolic Ganga, rather than an amalgam of all textual variants.","v1 had five grounded paws plus four raised legs and cropped wings. v2 removes the unintended middle grounded leg, leaving four grounded lion legs and four raised clawed legs: eight total. Two complete wings and one tail remain distinct.","Whole feather tips, head, paws and tail now fit the frame. Four lower contacts agree with the rock; raised legs have coherent shoulder/flank joint chains and animal paws, not human hands.","No Narasimha combat, tiny wing deities, thousand arms or separate human arms were added. The report records this as an original devotional study of a particular Shaiva form, not a universal theological assertion."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Documented eight-legged painted Sharabha tradition selected in plan; incompatible bronze/textual variants kept separate."},
+  {"pass":true,"label":"Features/attributes","evidence":"Eaglelike beak, leonine mane/body, small humanlike ear, Shaiva jata/crescent/Ganga, golden stripes and appropriate ornaments."},
+  {"pass":true,"label":"Counts/connections","evidence":"v2 visually shows one head, four raised animal legs, four grounded legs, two wings and one tail; no additional human arms."},
+  {"pass":true,"label":"Paws/joints","evidence":"Unintended v1 middle paw removed; remaining grounded paws trace to distinct legs, raised claws connect through bent animal joint chains."},
+  {"pass":true,"label":"Pose/support","evidence":"Four lower contacts and supporting rock align; wings arch and tail stays distinct."},
+  {"pass":true,"label":"Participants/vahana","evidence":"N/A: the composite itself is the deity, no additional mount/opponent/attendant."},
+  {"pass":true,"label":"Framing","evidence":"v2 repairs both cropped wings and includes all tips, head, claws, paws and tail with internal sky and ground space."},
+  {"pass":true,"label":"Style","evidence":"Designed feather groups, outlined beak/eyes/paws, grouped mane and painted shadow design with unified illustrated ridge/clouds."},
+  {"pass":true,"label":"Scene/light","evidence":"Single protective presence on ridge; ochre/amber creature against sapphire/teal atmosphere with selective highlights."},
+  {"pass":true,"label":"Restrictions","evidence":"No text, watermark, logo, border, combat gore or obvious remaining structural defect observed."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG with checksum; requested 2000 target not achieved, no upscaling."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, anatomy/framing edit, source plan, two versions and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Sharabha directory and selected-v2 tracker link."}
+ ]
+}

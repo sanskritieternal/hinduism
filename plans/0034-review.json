@@ -1,0 +1,76 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Defining action is clear: Shiva's two lower hands place one jasmine garland around kneeling Chandesha's topknot while upper axe/deer remain separate; Parvati observes.",
+    "Shiva's pendant leg is mirrored relative to initial source example, and Parvati holds lily in left/right hand rests seat rather than planned reverse. These are coherent supported pose variations, not defining changes to the garlanding identity; source passage does not prescribe Parvati's individual hand attributes.",
+    "All three chosen poses and cloth silhouettes remain framed; naturally concealed seated anatomy not claimed directly inspected."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Shiva's two front hands garland Chandesha's topknot, Parvati beside him; defining Chandesha-Anugraha action retained."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Ash-pale adult Shiva with third eye/jata/crescent, adult crowned Parvati, youthful devotee, all modest cloth/sacred ornaments."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Four Shiva arms/two legs, two arms/two legs intended for each other figure; naturally concealed seated limbs coherent."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Upper right axe/upper left antelope; two lower hands grip separate sides of one flower garland, devotee two prayer palms. Parvati left lily/right seat, accepted supporting pose variation."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Divine couple pelvises supported on shared throne, pendant feet on footstools; folded legs plausible. Chandesha kneels grounded with both feet naturally behind."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Only required three figures, miniature deer attribute, no anonymous royal coronation or added child."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "All crowns/hair/objects, full chosen poses, garments/feet and footstools contained; foreground offerings intentionally cropped."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine anime face/hair/hand contours, designed shadow planes and richly painted textile/temple scene."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Affectionate garlanding action and grateful prayer, coherent bright morning with readable central hands."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text/logo/watermark/border or material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True 1254 ×1254 PNG,2000 target unmet, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Full master/archive, exact submission, plan, original output and report saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source2.1 /Selected Additional Forms/Chandesha-Anugraha folder."
+    }
+  ]
+}

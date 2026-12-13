@@ -1,0 +1,77 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "v2 strengthens drawn painted rendering and removes the glyph-like scribble from the red dot.",
+    "One low rounded irregular stone remains partly within basin water; offerings lie around it and the continuous basin drains through one ornamental animal-faced outlet. This is carved metal, not an extra animal participant.",
+    "The Narmada riverbank setting is an original devotional evocation, not a measured reproduction of the actual rock, temple interior, current dressing or Mandhata geography.",
+    "Full master archive retained; submitted adaptation condenses requirements from every numbered section to fit the 32000-character tool limit."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line 182; primary trust account identifies Omkareshwar as a self-manifest Jyotirlinga at Mandhata/Narmada. Selected aniconic form, distinct from Mamleshwar."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "One low uneven rounded sacred stone, bilva and red/white offerings, three pale ash strokes and plain red circle; no humanoid features added."
+    },
+    {
+      "na": true,
+      "label": "Human heads/arms/legs",
+      "evidence": "Selected aniconic form contains no human anatomy; one linga and single basin outlet visible."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No human hands or grips present."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone emerges coherently within shallow basin, pedestal supports it; flowers float or rest on edges and copper pot rests on a stand. Water flows from supported pot into basin and through outlet down to channel."
+    },
+    {
+      "na": true,
+      "label": "Living vahana/participants",
+      "evidence": "None selected; animal-faced drain is metal architectural ornament."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Whole central stone, basin rim, ornamental outlet and pedestal inside composition; peripheral lamp/architecture and lower drain channel intentionally continue beyond frame."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "v2 uses drawn contours, painted stone facets, designed water strokes and illustrated flower shapes; atmospheric riverbank shares technique."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Coral evening and turquoise river establish distinct setting; warm shrine foreground and diagonal basin keep sacred stone readable."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "Plain filled red dot replaces v1 glyph; no visible lettering, watermark, border or logo."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Selected v2 saved and opened as true 1254 x 1254 PNG. Target 2000 unavailable in returned image; no upscaling."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Two versions, exact generation and edit prompts, full master, form plan and review retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Omkareshwar folder beneath source Jyotirlinga heading; artifact links preserved."
+    }
+  ]
+}

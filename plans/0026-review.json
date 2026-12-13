@@ -1,0 +1,75 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Eight arms and specified attributes are individually readable; the top pair spreads one continuous dry hide behind the dance.",
+    "Left supporting foot contacts symbolic elephant forehead and right foot rises naturally across body. The elephant head is a closed symbolic temple motif without graphic injury. Background architectural figures are carvings, not additional narrative participants."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Eight-armed elephant-hide dance, source-specific Gajasamharamurti form."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Fierce adult masculine Shiva with third eye, crescent, wild jata, small fangs and modest crimson dhoti."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "One head, eight arms/four per side, two human legs: left supports and right raised; no extra human limb."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Top pair grasps hide, other right hands trident/drum/noose; other left tusk/skull cup/vismaya. Readable grips and separated implements."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Left foot supported on symbolic elephant forehead; raised right leg traces hip-knee-foot. Cloth follows vigorous dance without exposure."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Single dry symbolic elephant hide and head/trunk, no living mount or Ganesha confusion, no blood/wounds."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Whole hair/hide/tail, eight hand gestures/objects, raised foot and elephant head/trunk within square; foreground architecture intentional."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Drawn anime face/hair/hand contours and designed shadows, richly painted hide/cloth and illustrated shrine forest."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Focused fierce gaze with coherent moonlight and warm lamps, calm negative spaces separate hands."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, border or material structural defect; symbolic non-gory treatment."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True square 1254 × 1254 PNG registered, below requested2000; no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Original output, exact submission/full archive and source plan/review saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source 2.1 / Selected Additional Forms / Gajasamharamurti folder."
+    }
+  ]
+}

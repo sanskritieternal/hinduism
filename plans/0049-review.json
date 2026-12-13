@@ -1,0 +1,77 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "The aniconic stone, single cobra hood and continuous curved ceremonial neck form a readable central shrine; lower ornament continuation is partly concealed behind basin and is not directly visible throughout.",
+    "Fine drawn contour design on architecture/ornament and painted courtyard/sky/water shapes unify the ornate 2D illustration. Metallic highlights remain material accents, not a change to a separate live-animal rendering.",
+    "Original coastal courtyard is an imaginative devotional setting, not measured current sanctuary architecture, rock geometry or adornment. Catalogue's Dwarka site selected without resolving alternate Nageshwar traditions.",
+    "Full master archive retained; faithful tool-length submission covers all19 sections and preserves complete Sections2–19 in archive."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line188 and Gujarat institutional shrine identity; one Nageshwar aniconic linga with protective ceremonial serpent ornament."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Dark rounded stone with white ash strokes/plain red circle, bilva and rose-white flowers, silver one-hood cobra canopy."
+    },
+    {
+      "na": true,
+      "label": "Humanoid head/arm/leg counts",
+      "evidence": "No human anatomy on the aniconic stone; one sacred stone, basin outlet and ornamental cobra hood visible."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No human hands or grips in main form."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone firmly seated in broad basin/plinth, single left channel drains down; garlands rest naturally. Cobra neck visibly continuous above and beside stone; hidden lower parts not directly verified."
+    },
+    {
+      "na": true,
+      "label": "Living vahana/participants",
+      "evidence": "No living animals or human participants. Cobra is a metal ornament, not living vahana."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Whole central stone, hood, basin/spout and low main plinth inside margins; peripheral offering tray and lamp decor may continue beyond edge."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn architecture and serpent scale/hood lines, designed painted silver highlights and layered illustrated sky/courtyard; coherent ornate2D rendering."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Cream sandstone, turquoise recess and bright coastal blue daylight maintain clear sacred focus with restrained red/white flowers."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo, border or material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved v1 opens as true square1254 x1254 PNG; requested2000 not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "One generation with exact prompt, full master, source-linked form plan and review retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Nageshwar named directory beneath catalogue Jyotirlinga hierarchy; local artifact links retained."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened saved v1 PNG. Kaumari appears as a single young-adult four-armed Matrika with copper-gold complexion and opaque teal/coral sari. Lower deity-left hand grips an upright vel spear, upper deity-left shows a Vitarka-like teaching gesture, lower deity-right shows Abhaya, and upper deity-right holds one simple fruit. Fruit and right-hand choices are qualified artistic completion because the standalone LACMA statue's right hands are lost; no universal prescription is claimed. No child Skanda or other Mother appears.",
+    "Pelvis and two sari-draped leg paths lead to two distinct bare feet on solid courtyard stone, with ankles, toes and separate contact shadows. Whole spear tip and butt, crown, all four hands and feet are inside the square. One peacock is fully present on viewer-right; head/crest, neck, body, two grounded legs and long folded tail remain within the frame. The tail naturally overlaps its own body and some far feathers are not independently traceable, but no animal part is cropped.",
+    "Copper dawn and teal bird contrast give a distinct scene, with consistent drawn 2D anime contours and painted depth across figure, bird and garden. No visible text, watermark, logo, border, accidental crop or material structural defect. Genuine saved PNG opens at 1254 x 1254, below requested 2000 target without resize. Exact V8 prompt/full archive, source/foot plan and review retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Kaumari of catalogue section 3.4, selected Skanda-associated four-arm Mother with vel and single peacock, sourced to LACMA and Bihar Museum."},
+    {"label":"Features/attire","pass":true,"evidence":"Young-adult feminine face, copper-gold skin, opaque teal/coral sari and gold crown/ornaments; no male Skanda anatomy."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, four separate arms/hands and two separate sari-covered leg paths ending at two feet; covered pelvis/upper legs inferred plausibly."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two bare feet separately show ankles/toes and distinct stone contacts below readable draped leg paths."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-left lower vel grip and upper Vitarka; deity-right lower Abhaya and upper fruit, with distinct fingers/objects. Right roles qualified in plan."},
+    {"label":"Support/draping","pass":true,"evidence":"Balanced standing weight on two feet; modest sari falls over separate legs; spear butt also rests on stone."},
+    {"label":"Participants/vahana","pass":true,"evidence":"Exactly one complete peacock with visible crest, folded tail, two legs/feet and stone support, separate from Goddess."},
+    {"label":"Framing","pass":true,"evidence":"Crown, entire spear, both Goddess feet and peacock through tail fit within square margins."},
+    {"label":"Style","pass":true,"evidence":"Consistent ornate hand-drawn 2D anime outlines and painted depth across Goddess, peacock and garden."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct dawn garden patrol scene, teal/coral focal color and readable warrior Mother silhouette."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine PNG opened at 1254 x 1254; 2000-square target unmet without upscale."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8 submitted prompt, full master archive, plan, v1 PNG and review retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.04-The-Saptamatrikas-and-Ashta-Matrikas/Kaumari; tracker/report links resolve."}
+  ]
+}

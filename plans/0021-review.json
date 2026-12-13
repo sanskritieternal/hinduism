@@ -1,0 +1,19 @@
+{
+ "selected_version":1,"status":"verified",
+ "observations":["Solo standing four-armed crescent-crested Shiva with clear third-eye motif, axe/deer, abhaya and varada matches the selected Chandrashekharamurti type.","Both underlying legs and level feet support the samapada stance; dhoti folds follow hip/knee volumes naturally. Four arm chains and readable hand/object relationships remain separate.","Whole jata/crescent, axe/mriga, body/garment/feet and lotus plinth fit frame. Blue-hour court, bilva tree and lamps provide a purposeful quiet-worship setting.","This specific four-armed standing temple form is retained as distinct from the two-armed seated approved Shiva sample; mere crescent epithets elsewhere remain references."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Solo samapada Chandrashekhara with source-specific four-hand option recorded in plan."},
+  {"pass":true,"label":"Features/attire","evidence":"Ash/ivory masculine Shiva, jata/crescent, third-eye motif, subtle blue throat, rudraksha and modest dhoti/waist wrap."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head, four coherent arms, two standing legs/feet; no disconnected or additional limb observed."},
+  {"pass":true,"label":"Hands/objects","evidence":"Upper-right axe, upper-left miniature mriga, front-right abhaya and front-left varada read clearly."},
+  {"pass":true,"label":"Support/draping","evidence":"Both level feet meet plinth, pelvis/legs balanced and opaque folds coherent."},
+  {"pass":true,"label":"Participants/vahana","evidence":"No full-size companion/mount; only intentionally supported miniature antelope attribute with coherent animal design."},
+  {"pass":true,"label":"Framing","evidence":"Whole headgear, attributes, body/cloth/feet and lotus plinth inside square with margins."},
+  {"pass":true,"label":"Style","evidence":"Fine anime face/hair/hand contours and designed shadow planes, soft painted materials and matching illustrated court/tree."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet moon-crested devotional presence, cool blue-hour and restrained warm lamp accents."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, logo, watermark, canvas border or material structural defect."},
+  {"pass":true,"label":"File","evidence":"Registered 1254 × 1254 square PNG and checksum; requested 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, source/form plan, original output and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Selected Additional Forms / Chandrashekhara folder and tracker link."}
+ ]
+}

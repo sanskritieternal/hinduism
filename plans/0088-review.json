@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Opened saved v2: mature/elder dark-brown human sage, one head/two arms/two underlying folded legs, tawny-brown jata and salt-grey beard, ivory/ochre cloth/thread/beads. Right hand lies on right knee; left palm/fingers support one closed tied leaf bundle on thigh. Human compiler portrayed, no four-arm Vishnu hybrid or Ganesha dictation scene.",
+  "Right hand shows thumb and four naturally graded fingers, continuous wrist/elbow; left four near fingers curl beneath bundle with thumb projecting at upper side, no hand through leaves. Closed bundle has longitudinal stacked leaf edges/ties and unlettered outer surfaces. No readable writing or modern bound paper book. Manuscript is a symbolic compiler attribute, not a historical assertion that1.4.19 specifies a physical book.",
+  "Pelvis supported on woven mat/stone, two bent knees under cloth. Right bare foot at front has five toe silhouettes and plausible ankle continuation beneath drape; other leg/foot is largely concealed under cloth near the crossing and not directly counted. No detached extra foot. Lower ledge extends as natural environment, while whole essential seated silhouette/mat/manuscript/waterpot are framed with margins and jata has clear air.",
+  "V2 replaces photographic first pass with deliberate mature anime facial/eye/age contours, grouped beard/hair locks, designed skin/fabric/stone/leaf/water planes and painted sunrise depth. Dignified contemplative expression, river/low hut setting and ochre/teal palette coherent. Some distant hills are blue rocky rather than fully wooded, a minor environment variation, no temple/waterfall spectacle.",
+  "1254x1254 PNG below2000target, no resize. Full-master archive and exact24138-character all19-section condensed submission saved for32k limit, v1/v2 and edit retained. No visible text/watermark/logo/border or material structural defect in selected image."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue264, Bhagavata1.4.15/19 Vyasa solitary reflection/compiler; tawny matted hair precedent DeviBhagavata1.10 qualified without importing separate scene."},
+  {"pass":true,"label":"Features/attire","evidence":"Dark-brown elder sage, tawny jata/grey beard, ivory/ochre cloth/thread/beads/ascetic mark, conventional age/costume choices disclosed."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two connected arm chains/two folded leg volumes under cloth, one exposed five-toed foot; hidden foot not claimed visible."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right relaxed five-digit hand on knee, left supports closed leaf bundle with coherent fingers/thumb/edge contact; no intersections or extra object."},
+  {"pass":true,"label":"Support/draping","evidence":"Pelvis on mat/stone and crossed legs supported, cloth folds follow knees/ankle, waterpot separately grounded left."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo sage, no selected animal or other participant."},
+  {"pass":true,"label":"Framing","evidence":"Jata/whole seated figure/manuscript/waterpot/mat visible with clear top and side margins; natural tree/ledge scenery extends beyond frame."},
+  {"pass":true,"label":"Style","evidence":"Fine mature anime face/eye contours, grouped drawn beard/hair, designed cloth/rock/leaf/foam planes and painted atmospheric depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet riverside hut and sunrise allusion, inward thoughtful face and ochre/ivory against teal water coherent focal light."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border or accidental essential crop/material structural defect."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens; true PNG1254x1254 square; target2000unmet and disclosed without resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two versions, full master/exact prompt/edit/source plan/review retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Vyasa named folder under Trimurti/Vishnu/Bhagavata Avatar Enumerations with images/prompts/reports and audited resolving links."}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "selected_version":1,"status":"verified",
+ "observations":["Dusky masculine warrior with moustache, third-eye motif, linga-bearing crown and dry symbolic skull garland is distinct from the preceding serene composite forms.","Exactly four arms hold the selected arrow, bow, sword and resting shield arrangement; oblong shield touches the courtyard ground and its resting hand is coherent.","Two legs support a balanced stance with readable feet and cloth folds. Crown and arrow/bow tips fit the canvas; top crown margin is narrow but no crop is observed. No extra figure or mount."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Four-armed Virabhadra follows Hampi museum arrangement and source-linked plan."},
+  {"pass":true,"label":"Features/attire","evidence":"Dark fierce warrior, moustache, Shaiva crown, skull garland, dhoti and anklets are recognizable; no graphic wounds."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head, four connected arm chains and two legs/feet; no detached limb observed."},
+  {"pass":true,"label":"Hands/objects","evidence":"Arrow and bow grips distinct, sword upright and separate from body, lower-left hand rests on shield rim."},
+  {"pass":true,"label":"Support/draping","evidence":"Grounded feet and shield, stable pelvis and credible dhoti folds."},
+  {"pass":true,"label":"Vahana/participants","evidence":"N/A: none specified or invented; skulls are dry symbolic ornament."},
+  {"pass":true,"label":"Framing","evidence":"Whole crown, objects, figure, garment and feet inside square; narrow crown margin recorded."},
+  {"pass":true,"label":"Style","evidence":"Drawn anime eyes/face and shaped hair, painted body/cloth depth and unified illustrated courtyard."},
+  {"pass":true,"label":"Scene/light","evidence":"Protective warrior in ritual courtyard after storm, charcoal/burgundy palette and restrained warm directional light."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible lettering, watermark, logo, decorative border or material structural defect."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 PNG with checksum; no resizing, requested 2000 target not achieved."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, source/form plan, image and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Virabhadra folder, tracker links selected image."}
+ ]
+}

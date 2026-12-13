@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["Selected Pashupatinath is the sacred mukhalinga, not an invented humanoid body. Two adjacent carved faces are visible on one continuous stone form; other directional faces are naturally hidden and the upward aspect is not forced into an extra head.","v2 repairs v1's cropped yoni-pitha, vessel and bull. Complete sacred form/pedestal/spout, suspended vessel and reclining Nandi including tail fit inside the frame.","Nandi's folded forelegs and hindquarters remain coherent without forcing hidden hooves into view. Vessel chains give readable structural support, and water follows a connected path to the drainage spout.","Nepal-inspired pavilion and river scene are original devotional staging, not a claim to reconstruct the actual restricted sanctum or temple bull placement/material."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Mukhalinga tradition and four cardinal/fifth upward aspects supported by official temple trust and Nepal Tourism Board sources in plan."},
+  {"pass":true,"label":"Sacred form/features","evidence":"Single black-stone face-bearing linga, quiet carved faces, offerings, pedestal and drainage; no unrelated human torso."},
+  {"pass":true,"label":"Counts/structure","evidence":"Two visible adjacent faces, far faces concealed; zero human arms/legs appropriate to selected sacred form. No claim to directly verify unseen faces."},
+  {"pass":true,"label":"Hands/objects","evidence":"Humanoid hands/mudras N/A. Vessel chains, water, offerings and spout form coherent supported relationships."},
+  {"pass":true,"label":"Support","evidence":"Continuous stone linga/pitha/platform, connected drainage and stable resting bull."},
+  {"pass":true,"label":"Nandi","evidence":"Recognizable reclining white bull, paired horns, tail and naturally folded legs; no extra isolated hoof observed."},
+  {"pass":true,"label":"Framing","evidence":"v2 retains sacred apex, whole pitha/spout, copper vessel, principal bull and tail inside scene."},
+  {"pass":true,"label":"Style","evidence":"Fine illustrated carved-face contours and painted material depth; drawn Nandi and rich coherently illustrated pavilion/river."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet devotional presence, dusk blue-violet balanced with warm lamps, main sacred form prominent."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, decorative border or invented limbs/heads; no material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG and checksum checked; requested 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, framing edit, source/form plan, two versions and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Pashupatinath folder and selected-v2 tracker link."}
+ ]
+}

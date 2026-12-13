@@ -1,0 +1,75 @@
+{
+  "selected_version": 3,
+  "status": "needs-review",
+  "observations": [
+    "Upper hand assignments and connected lock corrected in v2; v3 folds the loose devotee hem but leaves its farthest edge too close to/caught at right canvas boundary.",
+    "Three total attempts reached. Preserve selected candidate for later final reconciliation; do not count as verified. Other queued entries continue per AGENTS.md."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Gentle Ganga release from connected hair and praying Bhagiratha, selected no-Parvati four-arm variant."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Adult Shiva ash complexion/third eye/jata/crescent and modest blue-ivory dhoti, adult royal ascetic Bhagiratha and tiny crowned Ganga."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Four coherent Shiva arms/two standing legs; Bhagiratha two prayer arms/two kneeling legs; Ganga intentional bust/two hands transitioning to water."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Upper right connected lock/Ganga, upper left antelope, lower right varada/lower left waist. Stream visibly originates within hair and exits down."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Shiva feet grounded on lotus, kneeling devotee on rock; opaque cloth folds coherent."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Required two full-size figures plus integrated Ganga hair motif, no added mount."
+    },
+    {
+      "pass": false,
+      "label": "Framing",
+      "evidence": "Main anatomy and attributes contained, but final loose orange trailing hem at far right remains too close to/caught at canvas edge after third attempt; needs final framing review."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn anime contours, rich painted cloth/water and matching illustrated mountains."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Compassionate release and grateful devotee, coherent luminous morning/river scene."
+    },
+    {
+      "pass": false,
+      "label": "Restrictions",
+      "evidence": "No text/watermark/logo/border; unresolved trailing-cloth edge framing prevents full completion."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True1254 ×1254 PNG,2000 target unmet without resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Three attempts/two exact edits, full master, submission, plan/review retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source2.1 /Selected Additional Forms/Gangavisarjana folder."
+    }
+  ]
+}

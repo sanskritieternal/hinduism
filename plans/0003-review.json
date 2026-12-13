@@ -1,0 +1,24 @@
+{
+  "selected_version":1,"status":"verified",
+  "observations":[
+    "One unified figure has ash-toned masculine deity-right half on viewer left and sari-clad feminine deity-left half on viewer right; one shared head and pelvis.",
+    "Four arms are traceable: upper right axe, lower right hand resting on Nandi, upper left lotus, lower left at hip. Nandi is distinct and standing on the same support.",
+    "Shiva-side foot is visible, while the other underlying leg/foot is naturally concealed by the long opaque sari. No extra exposed foot added.",
+    "Whole hair/crown and pedestal fit the canvas; top breathing room is narrow but there is no observed edge crop. Twilight grove and lamp-lit temple differ from the preceding island scene."
+  ],
+  "checks":[
+    {"pass":true,"label":"Identity and source","evidence":"Coherent four-armed Ardhanarishvara arrangement follows National Museum description in plan; correct deity-relative sides."},
+    {"pass":true,"label":"Complexion, attire and attributes","evidence":"Ash/Shiva and warm/Parvati halves, jata/crescent, braided hair, rudraksha, sari, axe and lotus readable."},
+    {"pass":true,"label":"Counts and connections","evidence":"One head, four connected arm chains, shared pelvis and two plausible underlying legs; hidden sari-side foot not directly inspected."},
+    {"pass":true,"label":"Hands, joints and objects","evidence":"Axe grip, lotus stem, resting palm and hip hand appear coherent; no obvious floating wrist or penetrating object."},
+    {"pass":true,"label":"Pose, support and fabric","evidence":"Standing balance agrees with low lotus platform; sari follows hip and leg volume."},
+    {"pass":true,"label":"Nandi","evidence":"Distinct bull, paired horns, coherent forelegs and partly concealed far/hind legs; hand contact and scale credible."},
+    {"pass":true,"label":"Framing","evidence":"Whole head/hair, garments, axe, lotus, Nandi and pedestal inside square; narrow top margin noted."},
+    {"pass":true,"label":"V7.1 illustration style","evidence":"Anime facial design and shaped hair/cloth contours, painted dimensional light, richly illustrated bull and temple."},
+    {"pass":true,"label":"Scene and lighting","evidence":"One calm divine-presence moment; indigo grove and small warm lamps with clear focal separation."},
+    {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, decorative border or material structural error observed."},
+    {"pass":true,"label":"File","evidence":"PNG signature and metadata read: 1254 × 1254, square; native 2000-pixel target not achieved; no upscaling."},
+    {"pass":true,"label":"Artifacts and review","evidence":"Exact submission, full master archive, form/source plan, original image and review saved."},
+    {"pass":true,"label":"Hierarchy","evidence":"Named folder under source section 1; tracker links point to selected image and report."}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG after a targeted framing edit. Bhuvaneshwari reads as the selected four-armed, red-gold world-space Goddess: one serene head with small forehead eye and crescent-marked crown, upper deity-right looped Pasha, upper deity-left hooked Ankusha, lower deity-right Abhaya and lower deity-left Varada. No bow or arrows appear, keeping this form distinct from Lalita Tripura Sundari. The foreground terrace, cloud belt, rivers and high sky provide an original spatial landscape rather than a literal planet-filled cosmos.",
+    "Both separate bare feet with ankles, toes and ground shadows are visible. Two draped leg paths run from the standing pelvis through separate knee/shin volumes to the feet; opaque sari naturally hides detailed upper-leg surfaces. Four distinct shoulder-elbow-wrist-hand chains are readable, and noose/goad/gestures clear the body and each other. The v1 crown nearly touched the top edge; v2 now leaves a broad blue-sky margin above the complete crown and ample stone below the feet. Figure remains legible despite the wider environmental view.",
+    "The two edge arch piers, warm sunrise, teal-red garments and fine 2D anime contour/painted depth form a coherent scene without animal or person. No visible text, watermark, logo, border, accidental crop or material structural defect. True saved PNG is 1254 x 1254, below the requested 2000 target without resizing. The original V8.0 all-19-section prompt/archive, source/foot plan, v1/v2 PNGs and exact v2 edit instruction are retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Bhuvaneshwari of catalogue section 3.2 line 526 as selected red-gold four-arm Mahavidya with Pasha/Ankusha/Abhaya/Varada, distinct from Lalita."},
+    {"label":"Features/attire","pass":true,"evidence":"Sunrise red-gold adult complexion, gentle sovereign face, small brow eye, crescent-marked crown, opaque coral/teal sari and gold ornaments."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms each side and two standing leg paths; four shoulder/elbow/wrist/hand chains reviewed, unseen upper-leg surfaces not claimed directly verified."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two separate bare feet with ankles, toes and terrace shadows connected by two readable draped knee-shin paths; no concealment exception."},
+    {"label":"Hands/objects","pass":true,"evidence":"Upper deity-right noose loop, upper deity-left goad hook, lower deity-right open Abhaya and lower deity-left open Varada are separate and clear of body."},
+    {"label":"Support/draping","pass":true,"evidence":"Standing pelvis and weight over two terrace contacts, left-weighted gentle stance, opaque sari follows both legs to ground without floating feet."},
+    {"label":"Participants/vahana","na":true,"evidence":"Selected standing cosmic-space portrait has no animal or human participant; landscape/arch are environment only."},
+    {"label":"Framing","pass":true,"evidence":"Corrected v2 has clear sky above whole crescent/crown, full noose/goad, whole garment and two feet plus foreground stone inside square margins."},
+    {"label":"Style","pass":true,"evidence":"Fine drawn 2D anime figure contours and soft painted depth across face, hands, feet, cloth, stone and distant land/sky."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct broad open world panorama with warm sunrise and cool atmosphere layers; Goddess remains readable focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, crop after revision, extra limb/foot or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v2 genuine PNG opened at 1254 x 1254; 2000-square target unmet, no manual upscaling."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 19-section base submission, full master archive, source/foot plan, two image versions, exact v2 edit prompt and report retained; built-in imagegen method."},
+    {"label":"Hierarchy","pass":true,"evidence":"Images, prompts and report under output/03-The-Tridevi-Supreme-Mahashakti/03.02-The-Dasha-Mahavidyas/Bhuvaneshwari; tracker/report links checked."}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "First attempt had nine arms with bell hanging from flame hand and unwanted Om palm lettering. Revision adds distinct bell arm, preserving other nine arm chains, and removes lettering.",
+    "Four directional faces visible and fifth rear naturally concealed, as planned. Rear face and naturally hidden shoulder/leg portions are not directly inspectable; no claim to verify them visually.",
+    "Face names remain attributes of this compound form, not new independent jobs."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Ajita-prescribed Sadashiva five-directional-face/ten-arm meditation form, one body in lotus seat."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Adult divine faces, front gold/right blue-black/left rose-saffron/top crystal, third eyes and crescent/jata, modest white-crimson silk."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Ten distinct hand endpoints/five per side, plausible fan shoulder continuations. Three lower plus upward top faces visible; intended fifth rear naturally hidden. Two crossed legs, no spare foot."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Right trident/axe/sword/vajra/abhaya; left noose/serpent/goad/fire/bell. Revision gives bell own arm/grip, distinct from flame hand."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Upright torso/pelvis supported by broad lotus throne, naturally crossed legs/feet and coherent opaque draping."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Only compound Sadashiva, held serpent and neck serpent motifs, no unrelated deity/mount."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "All jata/top face, weapon tips, ten hands, bell and chosen seated pose/cloth/throne inside square; top margin small but intact."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn anime face/hair/hand contours, designed shadow planes and rich painted cloth/gold/lake/mandapa."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Serene meditation with violet dawn/warm rim and distinct face colors; clean hand/object separation."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "Palm lettering removed, no other visible text/logo/watermark/border or material structural issue."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True1254 ×1254 PNG,2000 target unmet without resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Two versions/exact arm-and-lettering edit, master/submission, source plan/report saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source2.1 /Selected Additional Forms/Sadashiva folder."
+    }
+  ]
+}

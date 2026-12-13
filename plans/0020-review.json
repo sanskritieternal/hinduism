@@ -1,0 +1,19 @@
+{
+ "selected_version":1,"status":"verified",
+ "observations":["Three distinct figures: four-armed Shiva, two-armed Parvati and one-headed/two-armed child Skanda standing securely between them. The selected Tamil child form is not mixed with a six-headed Kartikeya version.","Correct assignments visible: Shiva upper axe/deer, front-right abhaya and front-left citron; Parvati right water-lily/left seat hand; child right lotus/left at thigh. Eight arms connect to their own figures.","Parents' supported seated legs and opaque garments explain far-foot concealment; child's two feet are planted on the central lotus platform. No parental limb is fused into the child.","Complete crowns/jata, objects, chosen family silhouettes, garments and support fit the square. Child and parents' faces remain readable and affectionate; no unrelated family members or vahana."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Somaskanda configuration and object choices follow the Met object record in saved plan."},
+  {"pass":true,"label":"Features/attire","evidence":"Appropriate adult Shiva/Parvati and modestly dressed toddler Skanda, correct age distinction and traditional features."},
+  {"pass":true,"label":"Counts/connections","evidence":"Three heads; Shiva four arms, Parvati two, Skanda two; two coherent underlying legs each. No duplicated child or detached hand."},
+  {"pass":true,"label":"Hands/objects","evidence":"All listed axe/deer/citron/mudra/lily/lotus relationships correctly assigned and supported, no extra objects."},
+  {"pass":true,"label":"Support/draping","evidence":"Separate supported parent pelvises and natural seated feet; toddler balanced with two planted feet on central support."},
+  {"pass":true,"label":"Participants/animal","evidence":"Only inherent three figures and traditional miniature mriga attribute, no unrequested sibling or mount."},
+  {"pass":true,"label":"Framing","evidence":"Complete family poses, headgear, attributes, garments, child feet and main support inside square with margins."},
+  {"pass":true,"label":"Style","evidence":"Age-appropriate drawn anime faces, fine contours and soft painted cloth/material depth with coherent courtyard scenery."},
+  {"pass":true,"label":"Scene/light","evidence":"One affectionate family moment in warm morning courtyard with ivory/gold/green/saffron harmony."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, decorative border or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG and checksum verified; native 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, source/form plan, original image and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Selected Additional Forms / Somaskanda folder and selected-image tracker link."}
+ ]
+}

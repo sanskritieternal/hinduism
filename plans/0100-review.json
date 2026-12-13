@@ -1,0 +1,24 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. One adult blue masculine human head, four arms and two grounded feet. Catalogue292 SPCG agrees CC20.222/232: lower deity-RIGHT conch, upper RIGHT lotus, upper LEFT discus, lower LEFT mace. Standing Chaturvimshati type, no reclining serpent/abdominal lotus/Brahma narrative.",
+  "Upper-right fingers/thumb close around lotus stem, upper-left index supports disc axis, lower-right fingers cup conch and lower-left fingers enclose mace shaft. Back digits behind shell and arm roots beneath silk/garland naturally concealed; unseen anatomy not directly verified. Four readable arm chains with plausible joints and no material intersection. Two feet and mace head rest on stone; level pelvis and yellow/copper-brown folds coherent.",
+  "V1 crown touched upper edge and materials/garden were overly rendered. V2 complete crown has about12percent top air, platform ends about94percent height, leaving6percent lower paving rather than requested12percent; complete silhouette/emblems/support safely inside frame. Fine drawn face/hair/cloth contours and designed painted leaf/sky/stone/water planes improve anime consistency. Gold remains richly shaded. Distant low hills/sun retained as minor atmospheric variation; not a claimed temple replica or specific scriptural dawn event.",
+  "Tranquil adult gaze, blue/yellow/copper-brown against rose-blue garden light, white conch/garland and pink lotus readable. No visible text/logo/watermark/border or material structural defect. Actual1254x1254PNG, below2000target without resize. Full archive and24374-character all19-section exact condensed submission retained for32k tool limit; two versions and exact edit saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue292/CC20.222/232 SPCG physical lower-right/upper-right/upper-left/lower-left verified."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue face, dark waves/crown/mark/thread/jewels, white-pale-red garland and yellow/copper-brown silk coherent."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four arm chains/two feet; cloth-covered roots/legs plausibly continue but are not claimed directly seen."},
+  {"pass":true,"label":"Hands/objects","evidence":"Closed lotus stem grip, disc index support, cupped shell and enclosed grounded mace shaft; concealed back fingers qualified."},
+  {"pass":true,"label":"Support/draping","evidence":"Both feet/mace head on full stone disk, balanced hips and gravitational silk folds."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo standing Chaturvimshati type has no required participant or vahana."},
+  {"pass":true,"label":"Framing","evidence":"Complete finial/emblems/cloth/feet/platform inside generous top/side and adequate lower margins; numerical framing variance disclosed."},
+  {"pass":true,"label":"Style","evidence":"Fine anime facial/hair/material contours with designed painted garden/sky/stone/water planes and soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet lotus garden, small left lamp and rose-blue light support tranquil blue/yellow/copper-brown focal figure."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural flaw."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true square1254x1254PNG; unmet2000target disclosed without resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, full archive/exact submission/plan/two versions/exact edit and report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Padmanabha folder under catalogue Chaturvimshati headings with images/prompts/reports and tracker links."}
+ ]
+}

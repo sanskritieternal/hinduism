@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Opened saved v2: one adult blue masculine human head/four arms/two ordinary grounded feet. Exact Chaturvimshati Trivikrama PGCS mapping checked: lower RIGHT lotus, upper RIGHT short mace, upper LEFT discus, lower LEFT conch. Catalogue288 agrees CC20.222/230. No raised sky leg, dwarf, Bali/Brahma or cosmic narrative; distinct from0069avatar.",
+  "Upper-right fingers/thumb enclose short mace handle, upper-left index supports chakra center, lower-right closed fingers hold lotus stem and lower-left palm/fingers cup shell. Four separate arm chains with some roots behind cloth/garland; no extra hand or material object intersection. Some gripping digits concealed, no direct claim to see underside. V2 lotus is a pink bud rather than fully open blossom, a valid lotus attribute variation.",
+  "Both five-toed feet contact broad flat disk, hips/knees balanced under opaque yellow dhoti, jade silk hangs naturally. Head turns toward viewer-right rather than planned viewer-left, accepted non-defining direction choice with alert composed expression. Entire crown/emblems/garment/feet/platform inside image; crown has broad air and disk several percent ground, narrower lower margin than planned but whole base clear.",
+  "V1 close framing/realistic lake and distant tower forms revised. V2 removes towers, uses geometric jewel crown finial and fine drawn adult anime face/material contours, designed bamboo/leaf/stone/water/cloud planes with painterly depth. Blue/yellow/jade against apricot dawn/lake gives coherent warm/cool light and readable focal arms. No visible text/logo/watermark/border or material structural error.",
+  "Actual1254x1254PNG below2000target, no upscaling. Full master archive and24223-character all19-section condensed exact submission saved for32k limit; two versions and exact edit retained."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue288 PGCS, CC20.222/230; lower-right lotus/upper-right mace/upper-left disc/lower-left conch checked; standing form not0069 narrative."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue human face/dark waves/crown/mark/thread/jewels/white garland/yellow-jade cloth coherent conventional Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four arm chains/two grounded feet and normal underlying legs, draped roots/thighs qualified, no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Mace enclosure/disc index support/lotus closed grip/conch cup plausible, hidden digits not directly counted, no material intersection."},
+  {"pass":true,"label":"Support/draping","evidence":"Two feet on disk, balanced hips/natural knees, yellow/jade cloth follows gravity and short mace fully hand-supported."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo Chaturvimshati type, no animal/other participant selected."},
+  {"pass":true,"label":"Framing","evidence":"Whole crown/four emblems/cloth/feet/stone disk framed with usable air/ground margins and no essential crop."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/hair/material contours and designed painted bamboo/leaf/water/stone/cloud shapes with soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet lakeside/bamboo/apricot dawn, blue-yellow-jade focal figure, alert gaze and coherent warm/cool light."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural defect."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true PNG1254x1254 square,2000target unmet and disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two versions/full archive/exact submission/plan/edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Trivikrama under The24KeshavaMurtis, distinct from Dashavatara folder, with child images/prompts/reports and audited resolving links."}
+ ]
+}

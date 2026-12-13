@@ -1,0 +1,25 @@
+{
+ "selected_version":3,"status":"verified",
+ "observations":[
+  "v1 had close crown and right trailing-cloth crop with sculpted lion rendering. v2 widened framing; v3 strengthened drawn muzzle/mane planes and unified painted architecture. Selected v3 has whole garment silhouette and all defining attributes inside frame.",
+  "One mature lion head, four golden arms and two underlying humanoid legs. Upper right discus and upper left conch, lower right on child's head, lower left on knee. Right leg folded with ankle/foot overlapping left thigh, left leg descends to step. No extra foot required.",
+  "Prahlada is a young child with two arms in anjali, two feet grounded and modest opaque dhoti. Lord's right palm rests visibly on hair, separate from child's hands. Minor finger overlap in anjali/grips is natural; hidden digits and concealed leg portions cannot be directly counted.",
+  "The final closed/near-closed lion mouth differs from initial slightly-open direction, while mature lion muzzle, mane and protective solemnity remain recognizable. Visible fangs are not required for this compassionate moment.",
+  "Narrative basis is Bhagavata7.9.5; laterality, supported seat, clothing and palace layout are illustrative choices. No named Ahobilam subtype, Yoga band or Lakshmi mixed into this general avatar scene. Complete master archive retained, all19 sections represented in exact condensed tool submission."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line231 man-lion protecting Prahlada; Bhagavata7.9.5 hand-on-boy-head scene, familiar four-arm conch/discus type."},
+  {"pass":true,"label":"Features/attire","evidence":"Golden-tawny mature lion muzzle, russet mane, Vaishnava marking/crown, gold ornaments, garland and yellow/crimson opaque silk; child black hair, ivory/saffron dhoti."},
+  {"pass":true,"label":"Counts/connections","evidence":"Lord1head4arms2underlying legs, child1head2arms2legs. Visible arm roots/wrists coherent; folded leg overlap explains partial concealment. No claim to see hidden anatomy."},
+  {"pass":true,"label":"Hands/objects","evidence":"Upper-right index supports hovering discus, upper-left conch grip, lower-right gentle head contact and lower-left palm on knee. Child's separate anjali hands have plausible wrists/digit overlap."},
+  {"pass":true,"label":"Support/draping","evidence":"Pelvis rests on broad throne, folded right leg rests across seat/thigh and left foot on step. Child feet planted on terrace. Dhoti folds follow knee/seat volumes."},
+  {"pass":true,"label":"Participants/vahana","evidence":"Prahlada is sole participant, distinct child proportions and contact. No separate animal mount required; lion head belongs to deity. Decorative throne lion carvings are inanimate motifs."},
+  {"pass":true,"label":"Framing","evidence":"Crown finial has clear space above, discus/conch within margins, full child stance/feet, descending lord foot and trailing red cloth end all inside square."},
+  {"pass":true,"label":"Style","evidence":"v3 drawn muzzle/eyes, layered mane tuft silhouettes and selective contours, painted body/fabric/gold and architectural planes share ornate2D anime depth, child expressive anime face."},
+  {"pass":true,"label":"Scene/light","evidence":"Gentle head contact and upward child gaze readable against warm gold lamps and cool indigo/violet dusk palace; no battle gore."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, border, principal crop or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v3 opened visually; true PNG1254x1254square.2000target unavailable in returned output; no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full master archive, exact initial and both edit prompts, source plan, three image versions and review retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Narasimha named folder under Trimurti/Lord-Vishnu/Dashavatara source hierarchy; image/prompt/report links recorded."}
+ ]
+}

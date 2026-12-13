@@ -1,0 +1,75 @@
+{
+  "selected_version": 3,
+  "status": "verified",
+  "observations": [
+    "First attempt omitted Shiva's fourth arm and reversed upper attributes. Second corrected Shiva but lost Vishnu's conch arm; third restores that arm without disturbing other eight arms.",
+    "Final image presents ten coherent arms across three adults and the selected wedding ceremony. Natural layered shoulder concealment remains; hidden joints are not directly visible."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Three-adult Kalyanasundara wedding: right-hand clasp and Vishnu water-offering follow selected textual tradition."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Ash-pale Shiva, adult golden bride in crimson sari and blue Vishnu in yellow silk, appropriate crowns/markings/ornaments."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Shiva four pale arms, Vishnu four blue arms, Parvati two arms; separate heads and supported pairs of legs. Concealed continuations assessed only for plausibility."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Shiva right axe/left deer/right clasp/left varada; bride right clasp/left lily; Vishnu right disc/left conch/two lower vessel hands. Fine stream crosses joined palms."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Three standing figures on platform; complete feet and plausible opaque cloth folds."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Only required three adult figures and miniature deer attribute, no additional mount or priest."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "All crowns, hair, sacred objects, garments and feet within square; flower canopy architectural crop intentional."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Consistent fine anime facial and hair contours, rich designed fabrics, soft painted volume and matching illustrated courtyard."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Readable ceremonial center, distinct crimson/ivory/yellow group, coherent morning light."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, border or remaining material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "1254 × 1254 genuine PNG registered; target 2000 not met and no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Three retained attempts, two exact edit prompts, full archive, submission, plan and report recorded."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "All artifacts within source 2.1 / Selected Additional Forms / Kalyanasundara folder."
+    }
+  ]
+}

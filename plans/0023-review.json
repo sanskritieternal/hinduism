@@ -1,0 +1,75 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Clearly mounted Shiva, distinct from the following beside-bull type. Four sacred hand attributes follow selected North Indian source rather than combining variant prescriptions.",
+    "Visible bull legs/hooves total four and weight is coherent; far human leg naturally hidden and not claimed directly inspected. Trident tip remains inside canvas with a small top margin."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Mounted Shiva with LACMA-documented trident/lotus/serpent/waterpot selection."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Adult masculine ash-white Shiva, third eye, crescent/jata, subtle blue throat and modest ivory cloth."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "One human head/four attached arms/two intended legs, far leg concealed plausibly by mount. Nandi one head/four grounded legs/one tail."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Right upper trident/right lower lotus, left upper supported coiled serpent/left lower waterpot; grips distinct."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Pelvis seated above broad bull back; visible near thigh/knee/foot descend coherently; opaque draping."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Nandi's four hooves, horns, ears and complete tail clearly separate, sensible relative scale. Neck serpent motif remains separate from held serpent."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "All bull, rider and sacred attributes within image; trident top margin is narrow but intact."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Drawn anime face/hair/hand contours, painted designed folds and richly illustrated animal/mountain scene."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Serene highland journey with coherent morning light and readable white/blue/saffron hierarchy."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo, border or material anatomy defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True 1254 × 1254 PNG, target 2000 not achieved; original copied without resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Exact submission, full master, documented plan, original version and report saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source 2.1 / Selected Additional Forms / Rishabharudha folder."
+    }
+  ]
+}

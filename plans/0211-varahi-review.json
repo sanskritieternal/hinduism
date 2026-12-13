@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG. Varahi appears as one boar-headed female Matrika with natural joined neck, two arms/hands and two legs. Her deity-right hand supports one intact silver fish; deity-left hand holds a shallow bronze bowl. Her opaque maroon sari and bronze jewelry suit the selected two-object variant. There is no second human face, male Varaha body, Vajrayana Vajravarahi ornament, skull cup, chopper, demon or blood.",
+    "V1 had a photo-like buffalo and hid its hindquarters/tail behind Varahi. V2 uses drawn 2D contours and separates the entire buffalo onto its own marsh bank. Head, horns, body, hindquarters, tail, visible four-leg structure and hoof-ground contacts are within square margins. The far hind leg overlaps naturally with the near side and exact hidden joint is not directly seen. Varahi's standing pelvis, two draped knee/shin paths and two distinct bare feet with ankles/toes and stone contacts are clear.",
+    "Whole crown/boar ears, fish, bowl, buffalo and both Goddess feet fit inside the square. Red dawn and marsh contrast give an original scene, with painted depth consistent across figure, animal, water and stone. No visible text, watermark, logo, border, accidental crop or material structural defect. Genuine saved v2 PNG opens at 1254 x 1254, below 2000 target without upscale. Exact V8 base/full prompts, v1/v2 and v2 edit retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Varahi of catalogue section 3.4, selected two-arm boar-headed fish-and-bowl Matrika type with buffalo documented by Singapore National Heritage Board."},
+    {"label":"Features/attire","pass":true,"evidence":"One feminine boar face with muzzle, two ears and short tusks, opaque maroon sari/blouse, bronze ornaments and calm strong expression."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head joined to one female torso, two arm-hand chains, two distinct draped leg paths and feet; covered upper legs plausible but unseen."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both separate bare human feet show ankles, toes and stone contact below independent maroon-sari leg paths."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-right palm supports one intact fish, deity-left hand supports one level bowl; grips and object intersections coherent."},
+    {"label":"Support/draping","pass":true,"evidence":"Stable standing weight over two stone-grounded feet; modest sari drapes around two leg continuations."},
+    {"label":"Participants/vahana","pass":true,"evidence":"One entire dark buffalo on separate bank, full tail/horns/body, visible four-leg structure and hooves; far joints naturally overlap, not claimed seen."},
+    {"label":"Framing","pass":true,"evidence":"V2 corrects obscured v1 buffalo rear and tail; whole boar head, fish, bowl, feet and buffalo within square margins."},
+    {"label":"Style","pass":true,"evidence":"V2 has consistent intentional drawn 2D fantasy anime contour and painted depth for Goddess, buffalo and marsh, correcting v1 photo-like animal."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct wine-red marsh dawn and quiet protective watch, clear Varahi/fish/bowl focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop, gore or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine v2 PNG opened at 1254 x 1254; 2000-square target unmet without resize."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8 base prompt, full archive, plan, v1/v2 PNGs, exact edit prompt and review retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.04-The-Saptamatrikas-and-Ashta-Matrikas/Varahi; tracker/report links resolve."}
+  ]
+}

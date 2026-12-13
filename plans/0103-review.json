@@ -1,0 +1,24 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. Adult divine standing Chaturvimshati Vasudeva with one blue masculine head, four arms and two feet. GSCP mapping checked: lower deity-RIGHT grounded mace, upper RIGHT conch, upper LEFT discus, lower LEFT lotus. Catalogue295/Harnahalli physical-hand table/community corroboration agree. No human father carrying infant or cowherd Krishna conflation.",
+  "Lower-right fingers enclose continuous mace shaft with head grounded, upper-right fingers cup conch, upper-left index supports disc center, lower-left curled fingers/opposed thumb enclose continuous lotus stem. Rear shell digits and part of lotus grip/arm roots naturally concealed, not all hidden anatomy directly seen. Four readable plausible arm chains, no fifth hand/material object intersection. Both feet on full stone disk with level pelvis/natural knees under opaque yellow/olive-green drape.",
+  "V2 increases air above crown to about21percent, full disk leaves about6percent lower paving; differs from12percent numeric framing but complete essential silhouette/objects/support have adequate margins. Head turns to viewer-right rather than initial deity-right; targeted edit deliberately retained this composed artistic variation, not an identity or hand-mapping change. Lotus partly closed rather than fully open remains identifiable padma. V1 distant tower/mountains removed; fine adult anime face/hair/hand/silk contours and designed painted stone/pillar/cloud/flower planes with soft depth improve illustration consistency.",
+  "Thoughtful slight smile, sapphire-yellow-olive figure, white-yellow garland and peach-gold court light coherent; two peripheral pillars are architecture, not added border. No visible writing/logo/watermark/border or material structural defect. Actual1254x1254PNG below2000target, no resize. Full archive and all19-section24363-character exact condensed submission retained for32k limit, two versions/exact edit saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue295/Harnahalli GSCP physical hand mapping verified; divine adult four-emblem type, not human father."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue face/dark waves/crown/mark/thread/jewel/white-yellow garland and yellow-olive silk coherent standing Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four arm chains/two feet; naturally covered roots/legs qualified with no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Grounded mace closed grip, cupped conch, index disc axis support and closed lotus stem grip; back digits concealed naturally."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet/mace head supported on complete disk, balanced pelvis/knees and gravitational silk folds."},
+  {"na":true,"label":"Participants/vahana","evidence":"Selected solo standing four-emblem type has no required participant or vahana."},
+  {"pass":true,"label":"Framing","evidence":"Crown/four emblems/whole cloth/feet/disk inside margins; artistic turn and numeric margin variance explicitly disclosed."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime contours with designed painted pillar/stone/cloud/flower planes and soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet pale stone cloister/peach morning, slight thoughtful smile and clear sapphire-yellow-olive focal figure."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible writing/logo/watermark/border, essential crop or material structural flaw."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true square1254PNG, unmet2000target disclosed without resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit; full archive/exact24363-character submission/plan/two versions/exact edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Vasudeva in catalogue Chaturvimshati hierarchy with child images/prompts/reports and tracker links."}
+ ]
+}

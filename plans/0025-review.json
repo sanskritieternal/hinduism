@@ -1,0 +1,75 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Shiva holds an intact unpulled bow in his left hand and one downward arrow in his right. Three distinct distant citadels retain the identity of this narrative form.",
+    "The selected quiet moment follows the museum's relaxed archer interpretation; it intentionally avoids mixing four-arm/chariot variants. Whole pose and implements fit."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Solo two-armed poised Tripurantaka with three distant cities, source-specific relaxed archer type."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Adult masculine ash-pale Shiva, crescent/jata/third-eye marking, quiet blue throat, shoulder serpent and modest dhoti."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "One head, two arms and two grounded legs, distinct shoulder/elbow/wrist chains."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Own left hand grips tall upright bow; own right holds single lowered arrow. One string spans bow tips without crossing body."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Both feet rest terrace, balanced lightly flexed stance and coherent cloth volumes."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Solo icon; no mount/chariot or extra anthropomorphic participant. Three distant fortified cities show narrative context."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Entire jata/hair, bow/string, arrowhead, clothes and feet within square."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn anime face/hair/hand contours with designed painted depth and ornate fabric/weapon rendering."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Restrained confident expression, copper-lilac twilight and readable three-city composition."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text/watermark/logo/border or material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Registered true 1254 × 1254 square PNG; target2000 not met, no resampling."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Exact submission, full master, plan, original output and report retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source 2.1 / Selected Additional Forms / Tripurantaka folder."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "v1 had sword tip nearly against top edge, photorealistic horse texture and an unplanned colored feather-like crown tuft. v2 widens framing, replaces tuft with geometric gold finial and strengthens drawn horse/landscape planes.",
+  "Kalki is one adult blue human head/two arms/two underlying human legs, right sword and left connected reins. Near boot seated in stirrup; far thigh/knee/boot largely concealed by horse/saddlecloth, plausible straddling continuation rather than directly inspectable. No centaur/horse-headed or four-arm variant.",
+  "Devadatta is one white horse with one head/two ears/four legs/one tail, wingless and hornless. Final pose is a supported poised slow-step/halt with four hooves near/on ground rather than the initial one-foreleg-lift instruction. This coherent contact phase is accepted, no leg artificially removed to force three contacts.",
+  "Blue complexion, warrior dress and hand laterality are disclosed artistic choices. Core source12.2.19-20 is future rider Devadatta/sword, no date/living identity or graphic battle asserted. Complete V7.1 archive/all19-section condensed prompt and v2 edit retained.",
+  "Actual1254squarePNG below2000target, no resize. Fine overlapped rein/grip digits and hidden rider anatomy have normal visual-review limitations."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue line237 and following wing qualification; Bhagavata12.2.19-20 Devadatta/sword, institutional rider-on-white-horse type. Coherent human two-arm rider selected."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult resolute blue masculine anime face, dark hair/Vaishnava mark/geometric gold diadem, ivory-gold tunic/crimson riding drape/boots, no feather or unrelated flute/weapon array."},
+  {"pass":true,"label":"Counts/connections","evidence":"Rider1head2arms2underlying legs, horse1head4legs1tail. Near rider leg/stirrup clear; far leg concealed plausibly. Horse shoulders/hocks/fetlocks/hooves traceable where exposed."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right fingers grip sword hilt with continuous blade, left fingers hold rein loops leading to bridle/bit. Sword clear of face/ears, no floating hand or broken rein through body."},
+  {"pass":true,"label":"Support/draping","evidence":"Rider pelvis rests on saddle, near bent knee and boot in stirrup, balanced torso. Garment/saddlecloth drape over barrel with plausible far leg concealment."},
+  {"pass":true,"label":"Participants/vahana","evidence":"White wingless Devadatta scaled to rider, four coherent hoof contacts/near-contacts on road and grounded shadow, head/body/tail separate from rider. Mane/tail grouped drawn strokes."},
+  {"pass":true,"label":"Framing","evidence":"v2 whole sword tip/crown/sash, horse ears/muzzle/hooves/tail inside margins, ground below and sky above; no principal crop."},
+  {"pass":true,"label":"Style","evidence":"Fine rider/horse contours, designed equine muzzle/eye/coat planes, flowing drawn mane and silk, painted storm/road/rocks share ornate2D depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Protective purposeful rider under parting violet storm/apricot dawn, white/ivory/crimson/blue focal contrast and readable sword/reins."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible lettering/watermark/logo/border, principal crop, modern political symbol or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Saved v2 visually opened; truePNG1254x1254square,2000target not returned, no resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Both versions, full-master/exact initial/v2 edit prompts, source plan and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Named Kalki folder under source Trimurti/Lord-Vishnu/Dashavatara hierarchy; linked prompt/image/report."}
+ ]
+}

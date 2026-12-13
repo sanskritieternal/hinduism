@@ -1,0 +1,77 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "One broad low rounded sacred stone and continuous stone basin remain stable under a visibly bracket-supported copper water vessel. Plain round red mark and simple ash strokes contain no lettering.",
+    "v2 replaces v1's photographic/CGI surface treatment with drawn relief contours, painted dark-stone planes, petal shapes and designed copper highlights.",
+    "Selected Deoghar manifestation follows catalogue location. Ivory/red courtyard is imaginative devotional architecture, not a measured current shrine reconstruction or resolution of competing Vaidyanath place claims.",
+    "Full V7.1 archive retained with Sections2–19 unchanged; exact adapted submission covers all19 sections within tool limit."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line187 Deoghar and district institutional Baidyanath Jyotirlinga account; aniconic sacred form rather than invented physician human."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Low dark rounded stone, simple three ash stripes/plain red dot, bilva leaves and red hibiscus/white flowers."
+    },
+    {
+      "na": true,
+      "label": "Humanoid head/arm/leg counts",
+      "evidence": "Selected aniconic sacred form has no humanoid anatomy; one stone, one basin/outlet, one suspended vessel visible."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No human hands or held objects in chosen shrine portrait."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone seats within continuous basin, plinth stable, bracket attaches to architecture with chains carrying copper vessel, drops descend onto stone and channel drains right; garland follows surfaces."
+    },
+    {
+      "na": true,
+      "label": "Vahana/participants",
+      "evidence": "No humans or animals selected."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Complete linga, basin/outlet and low plinth inside canvas; main lamp and water vessel visible. Peripheral offering tray/architecture intentionally continue beyond image."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "v2 fine drawn edges and painted planes across stone/flowers/metals, illustrated courtyard architecture with soft depth."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Ivory/red-ochre architecture and neutral daylight contrast with dark sacred stone, warm brass and red-white offerings keep clear devotional center."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo, border, accidental central crop or material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved selected v2 opens as true square1254 x1254 PNG; requested2000 target not returned, no resize."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "v1/v2 retained, exact generation/edit prompts and full archive, source-linked form plan and review saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Baidyanath directory beneath source Jyotirlinga hierarchy; local report links retained."
+    }
+  ]
+}

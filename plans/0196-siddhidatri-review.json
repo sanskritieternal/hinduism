@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v1 PNG. Siddhidatri reads as the selected final Navadurga form: one serene four-armed goddess seated in a large fully open pink lotus, with deity-right upper Chakra and lower Gada, deity-left upper Shankha and lower held Padma. The four objects are distinct and not duplicated by the floral seat. No lion is included, matching the documented lotus-seat choice rather than claiming all traditions omit one.",
+    "Both bare feet with ankles and separate toes rest on the forward dry stone step. Two distinct opaque red draped knee/shin paths descend from the lotus-supported seated pelvis; upper legs and seat contact are partly obscured by cloth/petals, so they cannot be directly examined. Four arm chains and grips are readable; the lower mace shaft runs partly behind an outer lotus petal but its hand, handle and mace head remain coherent. Disc lies flat with a central hub, conch has shell form and flared mouth, and the hand-held lotus has a separate stalk.",
+    "A low carved stone platform visibly supports the large lotus, with pool and small distant water lilies behind. Crown, four emblems, full lotus seat, draped garment and both feet have margins inside square. Purple-pink dusk and warm lamps give a quiet ending to the Navadurga sequence, drawn consistently with fine anime contours and soft painted depth across deity, petals, stone and water. No visible text, watermark, logo, border, accidental crop or material structural defect. True PNG 1254 x 1254 remains below requested 2000 target without resizing. Exact V8.0 submission, complete archive and foot/source plan are retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Siddhidatri of catalogue section 3.1 line 515, selected four-armed Shankha/Chakra/Gada/Padma lotus-seat depiction, with source variation explicitly recorded."},
+    {"label":"Features/attire","pass":true,"evidence":"Serene mature face, warm golden-brown complexion, dark hair, gold crown and opaque carmine/gold sari with rich but restrained jewels."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms per side, two underlying legs and four separate hand-object chains; hidden thighs/petal-covered seat anatomy not claimed directly visible."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two separate bare feet/ankles/toes on dry lower step with contact, following two opaque draped knee-shin paths; no concealment exception."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-right upper circular Chakra and lower rounded Gada; deity-left upper white Shankha and lower pink held Padma, all separated from seat petals and torso."},
+    {"label":"Support/draping","pass":true,"evidence":"Pelvis sits in central cup of broad lotus supported by stone plinth, cloth flows over two relaxed legs to step-supported feet; some seat contact naturally hidden."},
+    {"label":"Participants/vahana","na":true,"evidence":"Selected fully bloomed pink lotus seat with no animal or human participant; small distant pond lilies are scenery."},
+    {"label":"Framing","pass":true,"evidence":"Crown, all four attributes, whole large lotus, stone support, garment hem and both feet inside square with margins."},
+    {"label":"Style","pass":true,"evidence":"Fine drawn 2D anime face/hands/feet outlines and painted gold, silk, lotus, stone and water depth; no photographic blossom or CGI sculpture."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct contemplative twilight pool with warm lamps and cool purple distance; clear four-emblem figure/lotus focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop, extra limb/attribute or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v1 genuine PNG opened at 1254 x 1254; requested 2000 target unavailable and no upscaling."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 19-section submission, complete archive, source/foot plan, v1 image and report retained; built-in imagegen method."},
+    {"label":"Hierarchy","pass":true,"evidence":"Images, prompts and report under output/03-The-Tridevi-Supreme-Mahashakti/03.01-Devi-Durga-The-Navadurga/The-Nine-Forms-of-Durga-Navadurga/Siddhidatri; tracker/report links checked."}
+  ]
+}

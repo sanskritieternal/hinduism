@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v1 PNG. Brahmacharini is a two-armed, barefoot adult ascetic walker with deity-relative right-hand prayer beads and left-hand kamandalu. The local catalogue specifies barefoot penance, japamala and water pot; Bṛhat and Drik Panchang support the selected sides. The off-white cotton clothing and forest-hermitage path are original artistic choices, not a claim of a prescribed single canonical scene.",
+    "One head, two coherent shoulders/arms/hands and two underlying legs are intended. Both bare feet appear near the bottom: one full front foot contacting the path, the rear foot partly under the opaque hem. The sari obscures much of the leg paths naturally; those hidden portions cannot be directly verified. The bead loop hangs under the hand with separate round beads; kamandalu handle is held by the opposite hand and the vessel hangs upright. No extra object, fused grip or vahana appears.",
+    "The head and hair have about six percent upper margin; both feet and sari hem have ground space, and no principal silhouette is cropped. Warm dappled sunlight contrasts with cooler forest greens; drawn anime facial and hand contours, illustrated cotton folds, clustered leaves/rock planes and painted depth share one finish. The main figure is large enough to read, with hut/stream subordinate in the background. No visible text, signature, border or material structural defect.",
+    "Actual saved v1 is true 1254 by 1254 PNG, below requested 2000 by 2000, with no upscaling. The exact 23900-character tool submission covers all 19 V7.1 sections after condensing repeated prose to fit the built-in 32000-character limit; full resolved master, source plan, image and individual report are saved. Only one generation attempt was required."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Brahmacharini of catalogue section 3.1, second Navadurga, two-armed barefoot ascetic with japamala and kamandalu; not a multi-armed Durga."},
+    {"label":"Features/attire","pass":true,"evidence":"Thoughtful young adult face, medium warm complexion, dark braid, simple tilak, modest bead necklace and opaque plain white/ochre sari without martial crown."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two connected arms and hands, two intended legs; both bare feet visible to different extents. Opaque folds hide upper leg paths, which cannot be directly checked."},
+    {"label":"Hands/objects","pass":true,"evidence":"Right hand holds one hanging bead loop, left grips the handle of one upright kamandalu. Visible wrists, fingers, object edges and gravity checked; no extra hands/props."},
+    {"label":"Support/draping","pass":true,"evidence":"Small forward step on continuous dry path, front foot grounded, rear foot partly under cloth; cotton sari drapes with movement and does not become transparent."},
+    {"label":"Participants/vahana","na":true,"evidence":"The selected barefoot ascetic form has no vahana or participant in this portrait; none was invented."},
+    {"label":"Framing","pass":true,"evidence":"Whole head/hair, bead loop, kamandalu, garment silhouette and both bare feet inside square; roughly six percent top margin and clear path below feet."},
+    {"label":"Style","pass":true,"evidence":"Visible anime facial/hand contours, painted soft shadows and illustrated cloth, trees, stones and stream; no photographic inserted animal or sculpted CGI figure."},
+    {"label":"Scene/light","pass":true,"evidence":"Original focused morning walking meditation beside stream/hut; dappled warm light and cool green depth create a quiet devotional moment."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, logo, watermark, border, unintended crop, extra limb or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v1 opened and PNG signature/dimensions 1254 x 1254 checked; 2000 target unmet, no resize."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact 23900-character all-19-section original submission, full V7.1 archive, source-linked plan, v1 image and individual report retained; built-in method used once."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.01-Devi-Durga-The-Navadurga/The-Nine-Forms-of-Durga-Navadurga/Brahmacharini/{images,prompts,reports}; tracker/report links checked."}
+  ]
+}

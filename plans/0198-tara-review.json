@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v1 PNG. The selected Hindu Ugra Tara/Mahavidya form is distinct from the preceding Kali: saturated cobalt-blue skin, one subtle forehead eye, gathered hair, four separate arms, deity-right upper curved sword and lower BLUE lotus, deity-left upper smaller knife and lower bone-white skull-cup. The lotus seat is WHITE and separate from the held BLUE flower. A small symbolic skull garland and opaque blue/ivory cloth preserve the chosen serious Tantric character without another Shiva tableau. The ocean passage is original scene symbolism, not a literal episode or Buddhist Green Tara image.",
+    "Both bare blue feet, ankles and toes stand separately on dry rock with visible contacts. Two knee/shin volumes descend from the supported seated pelvis under opaque cloth; upper thighs and lotus-cup contact are partly covered by petals and cloth, so their exact anatomy is inferred rather than directly seen. Four hand-object chains and distinct sword/knife forms are clear. The sword point, knife, cup and held flower do not cross body, seat or each other. The broad white lotus rests on rock and no animal or human participant is present.",
+    "Crown, two blades, four hands, complete lotus and both feet have square margins. Pearl-white petals, deep-blue sea, pale dawn and fine drawn 2D anime contours maintain coherent painted depth across deity, water and rock. No visible text, watermark, logo, border, accidental crop or material structural defect. True saved PNG is 1254 x 1254, below requested 2000 target; no resize was applied. Exact V8.0 all-19-section submission, full resolved master archive and source/foot plan are retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Tara of catalogue section 3.2 line 524 as selected Hindu Ugra Tara Mahavidya on white lotus, with four documented attributes; distinct from Kali and Buddhist Tara."},
+    {"label":"Features/attire","pass":true,"evidence":"Cobalt-blue adult face and hands, small brow eye, gathered dark hair, restrained skull beads, opaque blue/ivory patterned wrap, fierce compassionate expression."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms each side and two leg paths; four shoulders/elbows/wrists/hands reviewed. Hidden upper thighs/seat contact not claimed directly visible."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Two distinct bare blue feet with ankles, toes and rock contact shadows, linked by separate opaque draped knee/shin volumes; no concealment exception."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-right upper curved sword/lower blue lotus; deity-left upper short ritual knife/lower bone-white skull-cup, each held in a separate visible hand without intersection."},
+    {"label":"Support/draping","pass":true,"evidence":"Pelvis supported in broad white lotus on rocky outcrop, cloth drapes over two forward legs to dry step; no floating support."},
+    {"label":"Participants/vahana","na":true,"evidence":"Selected Ugra Tara white-lotus seat with no animal or human participant; small distant water lilies are environment only."},
+    {"label":"Framing","pass":true,"evidence":"Crown, sword and knife tips, cup, held blue lotus, complete white seat, both feet and rock inside square with margins."},
+    {"label":"Style","pass":true,"evidence":"Fine 2D anime face/hand/foot outlines and illustrated petals, sea and stone with painted material depth; no photographic insertion."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct midnight ocean passage toward faint dawn with pearl lotus and warm horizon, clear Goddess/flower focal group."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop, extra limb/foot, gore or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved v1 true PNG opened at 1254 x 1254; 2000-square target unmet and no manual upscale."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 submission under tool limit, full master archive, source/feet plan, v1 image and report retained; built-in imagegen method."},
+    {"label":"Hierarchy","pass":true,"evidence":"Images, prompts and report within output/03-The-Tridevi-Supreme-Mahashakti/03.02-The-Dasha-Mahavidyas/Tara; tracker and report links checked."}
+  ]
+}

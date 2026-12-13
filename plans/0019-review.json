@@ -1,0 +1,19 @@
+{
+ "selected_version":1,"status":"verified",
+ "observations":["Adult Uma is supported at Shiva's left thigh/lap, with separate pelvis/torso, adult proportions, right arm around his shoulder and left hand holding a lily. Shiva's lower-left arm supports her waist rather than touching her breast.","Four Shiva arms carry drum, trident, chin mudra and supporting embrace; two Uma arms remain distinct. Two underlying legs each have coherent folded/pendant paths, with natural overlap and opaque cloth.","All headgear, trident/drum/lily, complete chosen couple silhouette and seat fit inside frame. Trident has narrow intact top clearance. Faces and contact shadows remain readable.","Moonlit balcony/pool and quiet conversation distinguish this lap-seated form from the preceding side-by-side composition."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Lap-seated Uma-Maheshvara configuration and selected Shiva hand objects/gesture supported by National Museum source in plan."},
+  {"pass":true,"label":"Features/attire","evidence":"Ash adult masculine Shiva, blue throat, jata/crescent, third-eye motif; adult Uma in modest crimson/teal sari and crown."},
+  {"pass":true,"label":"Counts/connections","evidence":"Two heads, four Shiva arms plus two Uma arms, two underlying legs each; no floating or duplicate limb observed."},
+  {"pass":true,"label":"Hands/objects","evidence":"Drum, trident, chin mudra, waist embrace, shoulder-resting Uma arm and left lily readable and correctly assigned."},
+  {"pass":true,"label":"Support/draping","evidence":"Supported adult lap contact, credible pelvis/thigh overlap, folded/pendant leg paths and opaque garment folds."},
+  {"pass":true,"label":"Participants/vahana","evidence":"N/A: only the inherent divine couple, no extra child or mount; seat is an ordinary sacred support."},
+  {"pass":true,"label":"Framing","evidence":"Whole headgear, objects, garments, visible feet and double-lotus seat inside square; narrow trident margin noted."},
+  {"pass":true,"label":"Style","evidence":"Fine drawn anime facial/hair/hand contours, soft painted cloth depth and coherently illustrated night scene."},
+  {"pass":true,"label":"Scene/light","evidence":"Tender nonsexual conversation, indigo moonlight balanced with warm lamp and teal/crimson cloth."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, logo, watermark, border, exposed clothing or material structural defect."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG and checksum checked; 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, source/form plan, original image and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Selected Additional Forms / Uma-Maheshvara folder and tracker link."}
+ ]
+}

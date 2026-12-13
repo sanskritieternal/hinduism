@@ -1,0 +1,78 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "v2 reduces the group size enough for the complete mountain peak, tortoise head, short tail and all main feet to fit with clear margins.",
+    "One head, broad scuted shell/plastron and four tortoise legs are visible; near front limb, far front limb and near rear limb trace to appropriate shell openings, far rear leg partly overlaps beneath body. Hidden roots cannot be directly verified.",
+    "Mandara's rocky base rests across upper central shell with readable load/contact; tortoise feet contact broad ocean bed. Illustrative ocean cutaway makes support visible, not a literal diagram or measured cosmological scale.",
+    "Designed scute/scale groups and drawn head/claw contours share painted mountain/water/cloud treatment after v1's render-like finish. Small distant fish are environmental silhouettes, not additional deity participants; fine anatomy at that scale cannot be judged.",
+    "Selected focus is the lifting/support moment, not the full later churning assembly. Full master archive retained; exact submission condenses all19 sections under tool limit."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line229 and Bhagavata8.7.8–10; one pure tortoise avatar supporting Mandara, no human torso or mixed Vishnu form."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Olive/earth-brown tortoise with dignified reptile eye, beak-like natural mouth, scuted shell/plastron; one forested Mandara resting on back."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "One head/shell, four legs/feet, one short tail; visible neck/leg roots coherent. Far rear limb root is concealed under shell, continuation plausible but not directly seen."
+    },
+    {
+      "na": true,
+      "label": "Human hands/mudras",
+      "evidence": "No humanoid hands; reptile feet/claws reviewed instead."
+    },
+    {
+      "pass": true,
+      "label": "Pose/support",
+      "evidence": "Feet rest on broad rocky ocean bed, supported shell/body and mountain-to-shell load contact; no pierced flesh or floating mountain base."
+    },
+    {
+      "na": true,
+      "label": "Principal vahana/participants",
+      "evidence": "Kurma itself is animal avatar; later churning participants outside selected moment. Minor distant fish remain environmental silhouettes with limited detail."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "v2 complete mountain peak has broad sky margin, head/tail and all important feet inside frame with water/ground margins."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn contours and grouped reptile scute/scale design, painted shadow planes and stylized mountain/cloud/sea maintain unified2D illustrated depth."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Warm dawn over pearl-teal surface, cool deep water and earthy tortoise; clear shell/rock support remains focal."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, watermark, logo, border or accidental principal-object crop; no material structural defect."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved selected v2 opens as true square1254 x1254PNG; requested2000 target not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "v1/v2 retained with exact generation/edit prompts, full master, source-linked plan and review."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Kurma folder beneath sourceDashavatara hierarchy; linked local artifacts saved."
+    }
+  ]
+}

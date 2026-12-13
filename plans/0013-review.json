@@ -1,0 +1,19 @@
+{
+ "selected_version":1,"status":"verified",
+ "observations":["Four arms carry the hand drum, feather-decorated trident/staff, feeding grass and skull begging cup; staff is held alongside the left shoulder rather than laid horizontally across it, a coherent accepted pose variation.","Adult mendicant wears a simple draped loincloth/wrap, serpent belt and sandals; the deliberately modest adaptation of traditionally nude imagery is disclosed in plan, not claimed as compulsory canonical clothing.","Two coherent walking legs and a complete antelope with natural far-side overlap share the path; feeding fingers and muzzle remain separate. Staff tip and jata fit the canvas with narrow but intact top clearance.","Forest setting, gentle interaction and restrained ascetic materials distinguish this from Bhairava's night guardianship and the seated teacher forms."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Four-armed Bhikshatana mendicant attributes, antelope, sandals and ankle bell follow source plan; no skeleton staff conflation."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult masculine anime Shiva, jata/crescent, third-eye motif, ash complexion, rudraksha and disclosed modest drape."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head, four connected arms, two walking legs; antelope has coherent four-leg structure with natural overlap."},
+  {"pass":true,"label":"Hands/objects","evidence":"Hand drum, staff grip, grass offering and supported dry skull cup readable; no floating hand or body-penetrating shaft."},
+  {"pass":true,"label":"Support/draping","evidence":"Advanced/supported sandal placement and cloth folds agree with walking pause; shoulder-side staff contact plausible."},
+  {"pass":true,"label":"Animal","evidence":"Recognizable horned antelope, coherent muzzle/legs/tail and gentle feeding relationship; not a mount."},
+  {"pass":true,"label":"Framing","evidence":"Complete main pose, staff/feathers, jata, cup, sandals and antelope inside square; narrow staff-tip margin noted."},
+  {"pass":true,"label":"Style","evidence":"Fine anime facial and hair contours, painted cloth depth and grouped drawn animal surfaces; shared forest technique."},
+  {"pass":true,"label":"Scene/light","evidence":"One quiet feeding pause on deodar path with emerald/amber afternoon light and clear focal hierarchy."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, border, explicit nudity or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG and checksum verified; no upscale, requested 2000 target not achieved."},
+  {"pass":true,"label":"Artifacts","evidence":"Complete archive, exact shortened submission, source/form plan, image and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Bhikshatana folder with selected-image tracker link."}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened the saved v2 PNG after comparing with v1. Shailaputri is distinct from the earlier general Durga: exactly two arms, crescent above forehead, deity-relative right hand on trident and left on pink lotus, seated side-saddle on one white sacred bull. The local catalogue and community/institutional sources support bull, trident and lotus; the ivory-saffron clothing, mountain dawn and exact pose are original artistic completion, not claimed scriptural instructions.",
+    "V1 placed the trident tip about one percent below the upper edge. V2 pulls the full Goddess-and-bull group back; the highest tip now has roughly 16 percent sky and the complete hooves and tail have ground/side breathing room. Head and attributes remain readable. The selected bull has one head, two horns, coherent hump and chest, four legs with hooves contacting one continuous rocky path, and a visible tail. Far leg/body continuations are naturally overlapped; no photograph-like animal insert.",
+    "The torso rests visibly over the bull's broad back and simple pad. Both human legs are intended folded on the viewer-facing side; one foot peeks below the sari, while the other is naturally hidden by opaque folds, so the unseen path cannot be directly verified. Two arm-to-hand chains are visible, trident and lotus supported without crossing the body. Crescent is a distinct pale arc above braided hair, and the bull's forehead motif is an ornamental mark without legible lettering.",
+    "Fine anime face/hand contours, grouped bovine facial and body planes, silk borders, and painted mountain layers share a consistent illustrated finish. No visible text, logo, watermark, decorative border or accidental principal crop. Actual selected image is true 1254 by 1254 PNG below the 2000-square target; no upscaling. The exact 24282-character original submission condenses repeated V7.1 prose while covering all 19 sections; the full resolved master archive, v1-v2, exact edit and source plan remain saved."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Shailaputri, first Navadurga in catalogue section 3.1, two-armed and bull-riding; not conflated with eight-armed lion Durga or other Navadurga."},
+    {"label":"Features/attire","pass":true,"evidence":"Young adult calm face, warm ivory-brown complexion, dark braid, visible crescent, opaque ivory-saffron sari, pink border, moderate jewels and pink lotus."},
+    {"label":"Counts/connections","pass":true,"evidence":"One human head, exactly two connected arms/hands, two intended legs. One foot emerges naturally; the far leg/foot remain behind opaque cloth and cannot be directly checked."},
+    {"label":"Hands/objects","pass":true,"evidence":"Viewer-left/deity-right hand wraps trident shaft; viewer-right/deity-left supports one lotus stalk. No extra hand, object fusion or unexplained floating weapon."},
+    {"label":"Support/draping","pass":true,"evidence":"Side-saddle pelvis supported by bull and pad, folded knees under weighted opaque sari, visible near foot and garment hem consistent with gravity."},
+    {"label":"Participants/vahana","pass":true,"evidence":"One white adult bull with recognizable horns, hump, muzzle, four grounded hooves and tail; bovine and human silhouettes are distinct. Some far-side body paths overlap naturally."},
+    {"label":"Framing","pass":true,"evidence":"V2 highest trident tip about 16 percent below top; crescent, lotus, garment, whole bull/hooves/tail and rocky support remain inside with air/ground margins."},
+    {"label":"Style","pass":true,"evidence":"Fine 2D anime facial and hand lines, designed bovine head/skin planes, ornamented illustrated cloth and painted atmospheric mountains without clear CGI or photo insertion."},
+    {"label":"Scene/light","pass":true,"evidence":"Quiet mountain journey at dawn; warm viewer-left sunlight against blue ridges, calm rider/bull relationship and a readable single focal group."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, logo, watermark, border, lion, extra human arm, extra bull leg, principal crop or material structural defect in selected v2."},
+    {"label":"File","pass":true,"evidence":"Saved v2 opened; PNG signature and dimensions 1254 x 1254 checked, square, below 2000 target; no resize."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact 24282-character original submission, full V7.1 archive, source-linked form plan, v1-v2, exact edit prompt and individual report retained; built-in tool one call per version."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts in output/03-The-Tridevi-Supreme-Mahashakti/03.01-Devi-Durga-The-Navadurga/The-Nine-Forms-of-Durga-Navadurga/Shailaputri/{images,prompts,reports}; tracker/report links checked."}
+  ]
+}

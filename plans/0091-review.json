@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. One adult blue masculine head/four arms/two grounded feet. Verified deity-relative LOWER RIGHT conch, UPPER RIGHT lotus, UPPER LEFT short raised mace, LOWER LEFT discus. Catalogue SPGC agrees CC20.222/227 mapping; this is Chaturvimshati standing Narayana, no serpent couch/Nara pair mixed in.",
+  "Upper-right fingers pinch lotus stem, upper-left fingers/thumb enclose continuous mace handle beneath round head, lower-right hand cups conch securely, lower-left raised index supports horizontal chakra with remaining fingers curled. Horizontal disc differs from initial upright plan but does not change identity and was explicitly accepted in edit. No sharp rim through palm or extra digit/hand apparent. Fine under-grip digits concealed, no direct hidden-anatomy claim.",
+  "Two feet rest on broad flat lotus-stone support, hips/knees upright under opaque yellow dhoti; red silk drapes beside legs and four hands. Shoulder roots partly overlap cloth but four arm chains read separately. Whole crown/objects/garment/feet/pedestal framed with broad top and ground margins in v2. No vahana/participant selected.",
+  "V1 close framing/realistic forest and tiny distant waterfall were revised. V2 has clear fine anime face/hair/garment contours, designed tree/leaf/stone/water planes and soft painted grove depth. Red/yellow/blue against teal trees and lotus pool gives coherent dappled morning light, composed protective gaze and clear focal hands. No visible text/watermark/logo/border or material structural defect.",
+  "Actual1254x1254PNG below2000target without resize. Full-master archive and exact24431-character condensed all19-section prompt retained for32k limit; two versions and exact edit saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue283 SPGC and CC20.222/227 physically mapped to lower-right conch/upper-right lotus/upper-left mace/lower-left disc, checked in saved final."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue human face/dark waves/crown/mark/thread/chest jewel/garland, yellow dhoti and red upper cloth, four selected emblems coherent."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four connected arm chains/two feet and draped underlying legs, some shoulder roots/thighs naturally concealed."},
+  {"pass":true,"label":"Hands/objects","evidence":"Lotus pinch/mace enclosure/conch cup/disc index support plausible; horizontal disc consciously accepted, no material intersection or extra hand."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet on flat pedestal, balanced pelvis/knees, yellow/red cloth follows gravity, raised short mace wholly hand-supported."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo standing Chaturvimshati portrait, no required vahana or participant."},
+  {"pass":true,"label":"Framing","evidence":"Complete crown/four emblems/garment/feet/lotus support inside square with substantial air and ground in v2."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/cloth/hair contours and designed painted forest/stone/water/material planes with soft atmospheric depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet grove/lotus pool, red-yellow-blue focal deity and warm dappled light/cool teal shadows, composed protective expression."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural defect."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true PNG1254x1254 square; target2000unmet and disclosed without upscaling."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit; full archive/exact submission/plan/edit/two versions/review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Narayana folder under Trimurti/Vishnu/The24KeshavaMurtis with images/prompts/reports, links checked by interim audit."}
+ ]
+}

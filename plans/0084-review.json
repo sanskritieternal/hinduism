@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened and inspected: one mature masculine human head with short beard/dark waves, two arms/two legs, composed royal teacher seated in ivory-gold dhoti/forest-green wrap, crown and restrained ornaments. Right open palm explains, left rests on knee. Costume, complexion, gesture and furniture are explicitly artistic choices, not exact Bhagavata icon prescriptions.",
+  "Selected phase precedes abdication/avadhuta conduct in5.5.28. The portrait does not substitute a clothed image for that later naked phase, does not conflate Nabhi's four-armed Vishnu vision with Rishabha's human kingship, and does not identify this Vaishnava avatar with a Jain Tirthankara. It is a solo identity portrait inspired by teaching, not a claim to show all hundred sons.",
+  "Pelvis sits on cushion, knees forward, two bare feet rest on separate padded footrest. Right hand has thumb and four graded finger silhouettes with plausible overlap; left five digits descend naturally over cloth. Inner thighs, rear seat legs and exact hand underside concealed and not claimed directly verified. Whole crown/garment/feet/furniture inside frame with usable air/ground; a natural floor rug extends beyond footrest but remains inside.",
+  "V1 was too polished3D with unplanned palace/mountain distance. V2 removes those structures, uses broad low cultivated land, more deliberate face/hair/garment contours and painted foliage/stone planes. Deep ornament and soft material shading remain but rendering reads drawn illustration. No visible text/watermark/border or material structural defect.",
+  "1254x1254 true PNG, below2000target with no upscaling. Full-master archive retained; exact24652-character condensed all19-section submission reflects32k tool limit. Both versions and exact targeted edit retained."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue255; Bhagavata5.4.1-2/5.5.1/28 royal teacher before abdication, interpretive design qualified."},
+  {"pass":true,"label":"Features/attire","evidence":"Peaceful mature bearded face, warm tan skin, crown/mark/thread, ivory-gold dhoti and forest-green wrap coherent selected royal phase."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/two arms/two grounded feet; garment covers underlying thighs and shins, no extra limb visible."},
+  {"pass":true,"label":"Hands/objects","evidence":"Right open explanatory palm with five-digit silhouette, left relaxed five fingers on knee; elbows/wrists continuous, no held objects or intersections."},
+  {"pass":true,"label":"Support/draping","evidence":"Seated pelvis/cushion and forward knees coherent, bare feet on footrest, furniture grounded and cloth hangs around legs without fused joints."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo portrait; no animal or narrative assembly selected."},
+  {"pass":true,"label":"Framing","evidence":"Whole crown/figure/cloth silhouette/seat/footrest inside square; crown top around10percent, ground beneath support around8percent."},
+  {"pass":true,"label":"Style","evidence":"Fine mature anime facial/hair lines, drawn fabric/gold and designed foliage with painted atmospheric depth, no photographic person insert."},
+  {"pass":true,"label":"Scene/light","evidence":"Restrained courtyard garden and royal seat convey teacher-king; warm coherent morning light and ivory/green/gold focal palette."},
+  {"pass":true,"label":"Restrictions","evidence":"No text/logo/watermark/frame, accidental essential crop or material structural error visible."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, PNG1254x1254 square;2000target unmet and disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two image versions, full master, exact prompt/edit, source plan and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Rishabha folder under Trimurti/Vishnu/Bhagavata Avatar Enumerations with images/prompts/reports and resolving tracker/report links in interim audit."}
+ ]
+}

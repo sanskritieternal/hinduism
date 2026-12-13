@@ -1,0 +1,19 @@
+{
+ "selected_version":1,"status":"verified",
+ "observations":["Kneeling Shiva's blue throat is distinct from pale face/body; right palm cups near the lips without an invented poison vessel, left palm rests on thigh.","Two arm chains, two coherent folded knee volumes and supported kneeling pelvis are readable; feet are naturally hidden behind the folded legs/garment, not missing from framing.","A tiny personified Ganga motif appears at the topknot in addition to the stream. The plan requested a symbolic Ganga feature and no extra scene participants; this familiar integral head ornament is accepted as a permitted traditional variation, not misreported as an absent feature or an unrelated new deity scene.","Complete kneeling silhouette, jata/crescent/Ganga and trailing garment fit the square. Distinct storm-sea setting and compassionate action separate this image from the initial meditation sample."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Nilakantha poison-episode moment with palm and blue neck follows cited Bhagavata verses; pose/environment are acknowledged artistic interpretation."},
+  {"pass":true,"label":"Features/attire","evidence":"Ash body, clear blue throat, third-eye motif, crescent/jata/Ganga, serpent and modest ascetic wrap."},
+  {"pass":true,"label":"Counts/connections","evidence":"Main Shiva has one head, two connected arms and two naturally folded legs. Tiny integral Ganga personification is explicitly noted, not counted as a second Shiva head."},
+  {"pass":true,"label":"Hands/objects","evidence":"Cupped palm and resting hand readable with natural overlap; no bottle, bowl or unsupported object."},
+  {"pass":true,"label":"Pose/support/fabric","evidence":"Knees rest on rock and pelvis sits toward heels; folds and trailing cloth follow pose and support."},
+  {"pass":true,"label":"Participants/vahana","evidence":"No full-scene companion or mount; coherent traditional neck serpent and tiny topknot Ganga motif accepted as attributes."},
+  {"pass":true,"label":"Framing","evidence":"Whole chosen pose, head features, hands and garment silhouette inside square with ground/sky margins."},
+  {"pass":true,"label":"Style","evidence":"Anime facial design and hair contours, soft illustrated depth, drawn fabric and coherent painted storm sea."},
+  {"pass":true,"label":"Scene/light","evidence":"Compassionate post-poison moment; blue neck and sea/storm palette with warm break in cloud light."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, logo, watermark, border, wound/gore or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Square 1254 × 1254 PNG and checksum verified; native 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact prompt, form/source plan, image and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Nilakantha folder and tracker links."}
+ ]
+}

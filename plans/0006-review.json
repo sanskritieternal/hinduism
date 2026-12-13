@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["Unified masculine figure correctly combines ash-toned Shiva on deity-right/viewer-left with blue Vishnu on deity-left/viewer-right; split jata/crown, clothing and ornament identities remain coherent.","Four arms hold the selected trident, rosary, discus and conch. v2 repairs v1's topknot crop and provides comfortable clear sky above all headgear and weapons.","Two connected standing legs meet the platform; natural drapery, feet and support shadows agree. No companion or vahana was invented. River/monsoon temple terrace is distinct from previous scenes."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Harihara with correct deity-relative halves; primary catalogue and documented object configurations linked in plan."},
+  {"pass":true,"label":"Complexion/attire/features","evidence":"Both halves masculine; ash/blue distinction, jata/crescent versus crown, rudraksha versus gold and yellow silk."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/shared torso/pelvis, four connected arms and two underlying standing legs."},
+  {"pass":true,"label":"Hands/objects","evidence":"Four specified objects remain recognizable and supported; rosary and conch grips readable, discus intentionally held above finger."},
+  {"pass":true,"label":"Pose/support/draping","evidence":"Balanced stance on low pedestal; garment folds and visible feet align with pelvis and support."},
+  {"pass":true,"label":"Vahana/participants","evidence":"N/A: no additional figures or animals prescribed for this simple composite devotional scene."},
+  {"pass":true,"label":"Framing","evidence":"v2 includes full jata/crown, trident tip, discus, conch, rosary, clothes, feet and pedestal with space above and below."},
+  {"pass":true,"label":"Style","evidence":"Anime face and designed hair/cloth contours, soft painted material depth and coherent illustrated scene."},
+  {"pass":true,"label":"Scene/light","evidence":"Quiet unity moment on wet riverside terrace, cool monsoon sky and controlled warm light."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, border or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"1254 × 1254 square PNG and checksum read; 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, submission, framing edit, form/source plan, both versions and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source 2.1 / Primary Forms / Harihara folder and linked tracker record."}
+ ]
+}

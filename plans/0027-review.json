@@ -1,0 +1,75 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "First image had an erroneous double-headed trident; targeted edit removed the upper duplicate head while preserving four arm chains and the lower trident head.",
+    "Final has three distinct figures and eight total arms. Shiva's left foot checks Yama's shoulder without injury. Yama is seated-kneeling rather than strictly both-knees-down, a supported narrative pose variation."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Four-armed Kalantaka protects Markandeya at linga while checking kneeling Yama, selected Badami narrative arrangement."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Adult ash-pale three-eyed Shiva, mature moustached Yama and age-appropriate youthful sage in modest garments."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Shiva four arms/two legs; each other figure two arms/two legs intended; concealed kneeling continuations plausible, no extra limbs visible."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Upper right/lower left hold one continuous single-headed trident, upper left drum/lower right hip; Yama noose/ground brace; youth embraces linga."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Shiva right foot grounded, left foot checks Yama shoulder; Yama seated-kneeling support and youth at raised linga platform coherent."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Yama is defeated narrative deity, no buffalo or other mount. Markandeya safely separate, noose slack and no graphic injury."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "All hair/weapon/feet and chosen kneeling poses inside square; shrine architectural crop intentional."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Fine drawn anime faces/hair/hand contours, painted volumes, rich cloth and illustrated shrine."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Protective focused Shiva, hopeful youth and surprised yielding Yama with coherent blue dawn/warm lamp light."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, border, weapon penetration or material structural issue."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True 1254 × 1254 PNG registered;2000 target unmet with no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Two retained versions and exact corrective prompt, full/master submission, plan and review saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source 2.1 / Selected Additional Forms / Kalantaka folder."
+    }
+  ]
+}

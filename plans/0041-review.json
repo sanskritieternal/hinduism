@@ -1,0 +1,76 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Selected v2 retains the low rounded linga, jasmine offerings, basin and single water outlet; fine drawn contours and painted landscape replace v1's render-like finish.",
+    "Srisailam-inspired forest mandapa is an imaginative devotional setting rather than an exact contemporary sanctum reconstruction. Central sacred objects are fully framed; peripheral offering tray and architecture continue beyond the edge intentionally.",
+    "Full master exceeds tool limit; exact submission faithfully condenses all 19 sections below 32000 characters, and the complete master archive retains Sections 2–19."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line 180 and official temple account; one jasmine-adorned aniconic linga, not an invented humanoid union."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Low dark rounded stone, three pale ash stripes and round vermilion mark; jasmine and bilva leaves, restrained floral silver arch."
+    },
+    {
+      "na": true,
+      "label": "Head/arm/leg counts",
+      "evidence": "Aniconic form has no human anatomy; one stone linga and one basin spout reviewed."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/grips",
+      "evidence": "No human hands or mudras occur."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stone seats within basin; garlands rest on stone and basin, outlet drains downward without a visible structural break."
+    },
+    {
+      "na": true,
+      "label": "Vahana/participants",
+      "evidence": "No animals or human participants selected."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Full central stone, pedestal, spout and floral arch have internal margins. Peripheral temple architecture and offering tray may continue out of frame."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "v2 drawn selective contours, grouped leaf/petal shapes and painted shadows unify carved pillars, stone and misty hills."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Warm dawn at right, cool granite and green hills; quiet central devotional focus distinct from Somnath's night sea setting."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, logo, border or central sacred-object crop."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved v2 opens as true square 1254 x 1254 PNG; 2000 target not returned, no upscaling."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Two revisions, exact generation/edit prompts, full master, form plan and report retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Mallikarjuna folder beneath source Jyotirlinga hierarchy; all local report artifact paths retained."
+    }
+  ]
+}

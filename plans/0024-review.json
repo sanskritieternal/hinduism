@@ -1,0 +1,75 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Four-armed standing Shiva leans his right elbow on Nandi's head; this correctly preserves the selected beside-bull relationship.",
+    "Relaxed forehand hangs naturally rather than rising as initially described; defining elbow contact and other hand assignments intact, accepted pose variation. Two human feet and four bull hooves meet the shared courtyard."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Standing beside-bull elbow-resting Rishabhantika, distinct from riding form."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Ash-pale adult Shiva, three-eye marking, crescent/jata, rudraksha/sacred thread and opaque ivory/green dhoti."
+    },
+    {
+      "pass": true,
+      "label": "Counts/connections",
+      "evidence": "Four coherent arms and two standing legs; Nandi four grounded legs, one head/tail. Hidden portions not directly claimed visible."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Upper right axe/upper left miniature antelope; lower right elbow on bull head and relaxed hand; lower left hand rests thigh."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Stable tribhanga with both feet contacting ground, elbow contacts bull forehead without piercing horn; plausible draping."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Single full-size Nandi with separated hooves/ears/horns and complete tail; small antelope is hand attribute."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Whole chosen standing pose, jata, axe/deer, bull and feet within square with margins."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Drawn anime contours and fine face/hair linework, rich painted cloth/gold and matching illustrated animal/garden."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Calm courtyard after rain, coherent warm filtered daylight and green/ivory palette."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, logo, border or material structural issue."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "1254 × 1254 true PNG, below 2000 target without resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Full archive, exact submission, plan, original output and review saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source 2.1 / Selected Additional Forms / Rishabhantika folder."
+    }
+  ]
+}

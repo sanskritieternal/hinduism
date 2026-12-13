@@ -1,0 +1,25 @@
+{
+ "selected_version":3,"status":"verified",
+ "observations":[
+  "Opened saved v3: one blue youthful adult masculine head, four arms/two feet, dark curls/crown/yellow veshti/cream wrap/flower garland. Upper deity-right chakra and upper-left conch match selected Palluruthy iconography; lower-right thumb/index pinch one brown curved legless leech with three other fingers raised, lower-left palm carries one open nectar jar from below. This is a devotional interpretation of its documented type, not an exact idol/site replica.",
+  "The small leech has a rounded curved body and blunt tip, no snake hood/head/tongue or insect legs. Its tiny segmentation/suckers cannot be resolved at this scale; no species claim. Lower-right inner palm is warmer/lighter pink-lavender than blue wrist, accepted natural stylized palm distinction, with continuous wrist and no extra digits. Pot base sits across lower-left palm, fingers curve at lower edge, no detached handle or hand through metal.",
+  "Both feet rest on gold flat support disk over downward pink petal band, an inverted-lotus pedestal on square plinth. V1 upright cup-lotus was corrected in v2. V3 wider camera provides broad sky above crown and sand below complete plinth; no essential crop. Torso/hips and cloth folds support stable standing; upper thighs concealed beneath dhoti and not directly inspected.",
+  "Fine drawn face/cloth/gold contours, designed rock/cloud/foam planes and painted ocean depth read as ornate anime illustration. Reassuring front gaze and blue/yellow against rose-turquoise sea give distinct physician portrait. Ocean is an allusion to emergence, not full churning event; no additional deities, medical procedure or health outcome asserted.",
+  "Three attempts retained: v1 framing/photographic sea/upright lotus, v2 inverted lotus/drawn sea but tight top/base, v3 framing fixed. Actual1254x1254 PNG below2000target, no upscaling. Full archive and exact24485-character condensed all19-section submission retained for32k limit; two exact edit prompts saved."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue259; Palluruthy temple four-arm type plus Bhagavata8.8.31-33 appearance/nectar/ocean context, choices qualified."},
+  {"pass":true,"label":"Features/attire","evidence":"Dark blue adult face/curly hair/reddish-brown eyes, yellow cloth/cream wrap/crown/garland/ornaments and four selected emblems visible."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four coherent arm chains/two feet, no extra limb; dhoti conceals thighs and some shoulder roots overlap fabric naturally."},
+  {"pass":true,"label":"Hands/objects","evidence":"Chakra on index/conch in fingers, leech pinched thumb-index with three raised digits, jar supported below in palm; visible wrists/grips coherent, fine occluded digits limited."},
+  {"pass":true,"label":"Support/draping","evidence":"Both feet grounded on flat disk, inverted petal band/square plinth grounded at shore, pelvis/cloth drape coherent without floating figure."},
+  {"pass":true,"label":"Participants/vahana","evidence":"No vahana; one small held leech appropriate soft curved legless annelid silhouette, no snake/insect features. No other participants."},
+  {"pass":true,"label":"Framing","evidence":"Full crown/disc/conch/leech/pot/feet/lotus/plinth inside square with broad top and lower sand margins in v3."},
+  {"pass":true,"label":"Style","evidence":"Refined anime face, fine illustrated jewelry/cloth, drawn petal/rock/cloud/wave planes, soft painted depth throughout."},
+  {"pass":true,"label":"Scene/light","evidence":"Rose/turquoise shore, yellow/blue focal deity and luminous nectar coherent dawn-like light, reassuring direct expression."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural defect in selected saved image."},
+  {"pass":true,"label":"File","evidence":"Saved v3 opens; true PNG1254x1254 square,2000target unmet and disclosed without resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/two edits, three versions, exact prompts/master/plan/report saved with revision history."},
+  {"pass":true,"label":"Hierarchy","evidence":"Dhanvantari named folder under Trimurti/Vishnu/Bhagavata Avatar Enumerations; child images/prompts/reports and linked tracker/report artifacts checked by interim audit."}
+ ]
+}

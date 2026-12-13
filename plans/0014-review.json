@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["Four connected arms retain feeding gesture, beating stick, supported drum and shoulder-side staff grip. A single dry symbolic skeleton is visibly tied to the feathered staff and remains separate from Shiva's anatomy.","Two coherent walking legs in sandals, dhoti folds and stable pelvis agree. Antelope has two grounded rear legs, one grounded foreleg and one raised bent foreleg, with coherent torso contact and no extra hoof.","v2 widens framing to include complete antelope/tail and every peacock feather tip; full jata, staff, skeleton and sandals remain inside square.","Skeleton is a small adult ritual emblem with no flesh/gore; village-edge setting and drum rhythm distinguish this form from the preceding skull-cup mendicant."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Selected Kasyapa-Silpa/Amsumat drum/stick, antelope and skeleton-staff configuration recorded in plan; not merged with alternate axe version."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult Shiva, ash complexion, jata/crescent/flowers, rudraksha, fine ivory dhoti and muted-red drape."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head, four connected arm chains, two legs; separate four-legged antelope and carried skeletal emblem."},
+  {"pass":true,"label":"Hands/objects","evidence":"Stick/drum contact coherent, feeding hand separate from muzzle, staff held and skeleton secured by cord."},
+  {"pass":true,"label":"Support/draping","evidence":"Natural walking pause, sandals meet ground, supported shoulder-side staff and coherent dhoti folds."},
+  {"pass":true,"label":"Animal/emblem","evidence":"Complete antelope anatomy and tail; dry symbolic skeleton recognized as object, not extra deity limbs or fresh corpse."},
+  {"pass":true,"label":"Framing","evidence":"v2 fixes antelope and feather crops, preserves complete main pose and all essential attributes with margins."},
+  {"pass":true,"label":"Style","evidence":"Fine drawn anime face/hair/hands and designed animal contours, soft painted light on cloth and village environment."},
+  {"pass":true,"label":"Scene/light","evidence":"Solemn ascetic rhythm and feeding moment in warm morning village-edge path, readable focal arrangement."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, border, graphic tissue or material structural defect observed."},
+  {"pass":true,"label":"File","evidence":"Registered 1254 × 1254 square PNG and checksum; no upscale, 2000 target not achieved."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact submission, framing edit, source/form plan, both versions and review saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Kankalamurti folder, tracker selects v2."}
+ ]
+}

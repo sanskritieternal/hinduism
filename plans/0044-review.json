@@ -1,0 +1,76 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "The defining irregular conical rock remains fully visible above a broad grounded base, corresponding to the hump tradition in the temple committee account. It is not replaced by a generic cylindrical linga or human Sadashiva.",
+    "v2 changes noisy photographic texture and rendering toward clearly drawn rock planes and painted mountains. The landscape/doorway is an original devotional setting rather than an exact sanctum reconstruction.",
+    "Full master exceeds supported submission length; archived complete with Sections 2–19 preserved, exact submission faithfully condenses requirements from all19 numbered sections."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line 183 and primary temple committee description identify a conical rock representing Shiva's hump."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Dark grey irregular sloping rock, broad base, pale ash strokes/plain vermilion daub, bilva leaves and restrained marigold-white garland."
+    },
+    {
+      "na": true,
+      "label": "Heads/arms/legs",
+      "evidence": "Aniconic sacred rock has no human anatomy; one continuous natural conical form."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No hands or human held objects in selected shrine depiction."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Wide rock base rests within low rectangular stone surround; garland lies along foot, copper vessel/lamp on stable ledge, shallow channel drains downward at right."
+    },
+    {
+      "na": true,
+      "label": "Vahana/participants",
+      "evidence": "No animals or human participants selected; bull-hump tradition is represented by sacred rock, no literal bull added."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "Whole rock, low surround and main lamp inside frame; doorway and peripheral temple structures intentionally continue beyond canvas."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Drawn selective outlines and painted angular stone planes, designed snow masses and brush-shaped highlights unified in v2."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Warm lamps and side light offset cool slate shrine and blue snowy mountain distance; sacred stone remains prominent."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible text, watermark, logo, border or central sacred-object cropping."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Selected v2 saved and opened as true square 1254 x 1254 PNG; 2000 target not delivered, no rescaling."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "v1/v2 retained with exact generation/edit prompts, full master, source-linked plan and review."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Kedarnath named folder under source Jyotirlinga hierarchy, linked artifact files saved."
+    }
+  ]
+}

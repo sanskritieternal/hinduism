@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Opened saved v2. One adult blue masculine human head/four arms/two feet, exact Govinda CGPS positions checked: lower RIGHT discus, upper RIGHT short raised mace, upper LEFT lotus, lower LEFT conch. No cowherd flute/animal or generic upper conch/disc substitution. Catalogue285 matches CC20.222/228 chosen convention.",
+  "Lower-right index supports chakra center with other digits curled, upper-right grip encloses continuous mace shaft, upper-left curled fingers/thumb hold lotus stem, lower-left fingers cup conch underneath. No extra palm/limb or visible sharp rim through flesh. Concealed grip surfaces cannot be directly counted; fine overlapping digits judged plausible.",
+  "Both feet contact whole plain round support, hips/knees balanced below opaque yellow dhoti and teal cloth hangs naturally. Some upper thigh/shoulder roots concealed by cloth/garland, not claimed visible. Full crown/four emblems/garment/feet/disk framed with broad sky and paving margins after v2, no essential crop.",
+  "V1 tight top/base and photographic sea/moon texture revised. V2 uses fine anime face/hair/material contours, stylized pale moon markings, painted cloud/rock/water/creeper/stone planes and soft depth. Silver-lilac night with warm lamp echo keeps indigo face and four hands legible, yellow/teal/gold contrasting cool sea. Distant low rocky coast is environmental, not a specific temple geography claim.",
+  "No visible writing/watermark/logo/border or material structural error. Actual1254x1254PNG below2000target without upscaling. Full-master archive and24492-character all19-section condensed exact submission saved for32k limit, two versions and exact edit retained."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue285 CGPS and CC20.222/228; lower-right disc/upper-right mace/upper-left lotus/lower-left conch explicitly checked."},
+  {"pass":true,"label":"Features/attire","evidence":"Adult blue human face/dark waves/crown/vertical mark/thread/jewels/white-lavender garland/yellow-teal cloth coherent standing Vishnu type."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four readable shoulder-elbow-wrist-hand chains/two feet, underlying draped thighs and covered shoulder roots qualified."},
+  {"pass":true,"label":"Hands/objects","evidence":"Disc index axis support/mace grip/lotus stem grip/conch cup coherent, no material intersections, concealed digits not claimed directly seen."},
+  {"pass":true,"label":"Support/draping","evidence":"Two feet on flat disk, balanced pelvis/natural knees, cloth falls under gravity and short mace entirely hand-held."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo Chaturvimshati Govinda; no required animal/participant."},
+  {"pass":true,"label":"Framing","evidence":"Whole crown/emblems/cloth/feet/stone disk inside square with ample top/side/bottom margins in v2."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/hair/cloth/gold contours, designed painted moon/cloud/coast/stone/flower planes and soft atmospheric depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Silver-lilac moonlit sea terrace and warm small lamp, blue-yellow-teal focal figure with clear hands/face and gentle protective expression."},
+  {"pass":true,"label":"Restrictions","evidence":"No text/logo/watermark/border, essential crop or material structural defect visible."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true PNG1254x1254 square;2000target unmet and disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two versions/full archive/exact submission/plan/edit/report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Govinda folder under Trimurti/Vishnu/The24KeshavaMurtis with images/prompts/reports and audited resolving links."}
+ ]
+}

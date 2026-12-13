@@ -1,0 +1,19 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":["Four Shiva hands follow the selected without-Gauri arrangement: lifted own lock with Ganga, miniature mriga attribute, Nandi-head contact, and waist. Hair remains connected to Shiva's jata.","Small seated Ganga has joined hands and opaque white drapery; the water flows from her hair-seat into a river below. Miniature antelope is intentionally divinely supported and has a coherent leaping silhouette.","v1's bull had an extra middle leg and hair touched the top. v2 removes that leg, leaving four grounded bull legs, and adds clear sky around the lifted jata and Ganga crown.","Whole Shiva pose and feet, Nandi, antelope and defining head features fit within the square. Two-headed scene symbolism is deliberate: one Shiva head and one Ganga head, not an accidental duplicated Shiva."],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Gangadhara's selected four-hand/bull/deer form follows source plan; no incompatible weapon fan or Parvati variant merged."},
+  {"pass":true,"label":"Complexion/attire/attributes","evidence":"Ash body, blue throat, third eye, crescent/jata, Ganga/stream, rudraksha, ascetic wrap and mriga."},
+  {"pass":true,"label":"Counts/connections","evidence":"Shiva one head, four connected arms, two legs; separate small Ganga and bull, antelope. v2 bull has four coherent legs."},
+  {"pass":true,"label":"Hands/objects","evidence":"Lifted-lock grip, open antelope palm, bull-resting hand and waist hand readable and connected."},
+  {"pass":true,"label":"Support/draping","evidence":"Standing weight and feet on rock, slight relaxed knee and coherent cloth; bull contacts same ground."},
+  {"pass":true,"label":"Animals/participants","evidence":"Extra bull leg corrected; recognizable Nandi and miniature leaping deer, Ganga seated naturally with concealed folded legs."},
+  {"pass":true,"label":"Framing","evidence":"v2 retains complete lifted hair/Ganga crown, body, animals and garments with clear sky/ground margins."},
+  {"pass":true,"label":"Style","evidence":"Anime facial design and contours with soft painted depth, drawn animals and coherent illustrated river landscape."},
+  {"pass":true,"label":"Scene/light","evidence":"Receiving river descent with gentle morning river/mountain light, readable focal hierarchy."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text, watermark, logo, decorative border or material structural defect observed in selected v2."},
+  {"pass":true,"label":"File","evidence":"Registered 1254 × 1254 square PNG and checksum; 2000 target not achieved, no resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Full archive, exact prompt, anatomy/framing edit, plan/source links, both versions and report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Source section 2.1 / Primary Forms / Gangadhara folder, selected-v2 tracker link."}
+ ]
+}

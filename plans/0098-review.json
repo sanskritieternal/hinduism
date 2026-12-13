@@ -1,0 +1,25 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. One mature blue masculine human head/four arms/two feet, exact Sridhara PCGS checked: lower RIGHT lotus, upper RIGHT disc, upper LEFT short mace, lower LEFT conch. Catalogue290 agrees CC20.222/231. No consort/lap or other form combined.",
+  "Lower-right closed grip holds lotus stem, upper-right index supports chakra center, upper-left fingers/thumb enclose mace handle and lower-left palm/fingers cup shell. Four arm chains connect plausibly with some roots behind cloth/garland, no extra palm/material intersection. Concealed grip surfaces/fine digits cannot be directly inspected.",
+  "Both feet contact broad flat lotus-edged support, balanced pelvis/natural knees under yellow dhoti, ivory-rose upper cloth hangs naturally. Whole crown/emblems/garment/feet/pedestal inside broad air/ground margins after v2. V1 tight framing/material realism revised to drawn fine anime face/hair/cloth/gold lines and designed painted stone/wood/leaf/cloud planes with soft depth.",
+  "Welcoming forward gaze, yellow/ivory/blue and coral-white garland against pearl-violet/gold dusk court with warm lamps coherent. Three lamps rather than initial two and low hazy distant hills are minor setting variations, not extra sacred participants or a new narrative. Wooden shelter has no visible idol/extra figure. No visible writing/logo/watermark/border or material structural defect.",
+  "Actual1254x1254PNG below2000target without upscaling. Full master archive and24406-character condensed all19-section exact submission saved for32k limit, two versions and exact edit retained."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue290 PCGS/CC20.222/231: lower-right lotus/upper-right disc/upper-left mace/lower-left conch explicitly checked."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature blue human face/dark waves/crown/mark/thread/jewels/white-coral garland/yellow-ivory silk coherent standing Vishnu form."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four coherent arm chains/two feet and draped underlying legs, roots/thighs concealed qualified, no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Lotus closed grip/disc index axis support/mace enclosure/conch cup plausible, hidden digits not directly counted, no material intersection."},
+  {"pass":true,"label":"Support/draping","evidence":"Two feet on low disk, balanced hips/natural knees and yellow/ivory gravity folds; short mace hand-supported."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo Chaturvimshati Sridhara, no animal/consort/other participant selected."},
+  {"pass":true,"label":"Framing","evidence":"Complete crown/four emblems/cloth/feet/pedestal framed with broad sky/paving margins in v2."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime face/hair/material contours and designed painted wood/stone/leaf/cloud planes with soft atmospheric depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Restrained court/shelter/warm lamps, violet-gold dusk and yellow-ivory-blue focal figure with welcoming gaze."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural flaw."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true PNG1254x1254 square;2000target unmet and disclosed without resize."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit, two versions/full archive/exact submission/plan/edit/report saved."},
+  {"pass":true,"label":"Hierarchy","evidence":"Sridhara within The24KeshavaMurtis hierarchy with child images/prompts/reports and audited resolving links."}
+ ]
+}

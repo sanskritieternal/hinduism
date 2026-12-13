@@ -1,0 +1,25 @@
+{
+  "selected_version": 1,
+  "status": "verified",
+  "observations": [
+    "Opened saved v1 PNG. Selected gentle Raja-Matangi appears as one emerald-skinned adult Goddess, one crowned head with crescent and subtle forehead mark, exactly two arms and two legs. Her deity-right hand plucks a single long vina near its principal resonator, while deity-left hand stops the fretted strings on its neck. One separate green parrot perches on a stand, distinct from her hands and instrument. Fierce Ucchhishta objects and corpse seat are absent.",
+    "Pelvis is supported by the low cushioned stool. Two independent red-sari draped knee/shin paths descend to distinct green bare feet on the stone dais. Both ankles, toes and surface contact are visible; covered upper leg anatomy is plausible rather than directly seen. Full vina, crown crescent, parrot and feet remain inside square margins. The plucking fingers have close contact with the strings but are separable; the far instrument details are decoratively complex, without a material object intersection defect.",
+    "Ornate drawn anime figure, bird, foliage and stone have consistent painted depth. Rust-red and emerald focal palette with quiet lotus pond and dawn light makes this distinct from other Mahavidyas. No visible text, watermark, logo, border, accidental crop or material structural defect. Saved genuine PNG opens at 1254 x 1254, below requested 2000 target with no resize; exact V8.0 prompt/archive and plan retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Matangi of catalogue section 3.2 line 531, gentle two-armed Raja-Matangi musician type documented by British Library Johnson 51,16 and IGNCA source."},
+    {"label":"Features/attire","pass":true,"evidence":"Emerald complexion, serene face, subtle third eye/crescent, long hair, opaque rust-red sari and ornamented crown."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, two arms/hands and two separate draped leg paths ending at two feet; shoulders/elbows/wrists connect."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both separate green bare feet show ankles, toes and dais contact, with readable connections through separate red-draped shins."},
+    {"label":"Hands/objects","pass":true,"evidence":"Deity-right fingers pluck at resonator strings; deity-left fingertips on fretted neck of one vina; no extra hand or fierce-form object."},
+    {"label":"Support/draping","pass":true,"evidence":"Pelvis on broad cushion/stool, two knee arcs under sari, two feet grounded on solid dais."},
+    {"label":"Participants/vahana","pass":true,"evidence":"Exactly one independent green parrot on its own perch; no vahana claim or human participant."},
+    {"label":"Framing","pass":true,"evidence":"Crescent/crown, entire instrument, parrot/perch, stool, sari hem and both feet fit within square margins."},
+    {"label":"Style","pass":true,"evidence":"Consistent drawn 2D anime contours and painted depth across Goddess, parrot, vina, stone and foliage."},
+    {"label":"Scene/light","pass":true,"evidence":"Distinct emerald/rust-red dawn music scene with still lotus pond and clear musician focal point."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, accidental crop or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine PNG opened at 1254 x 1254; 2000-square target unavailable and no upscale."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8.0 submitted prompt, full master archive, source/foot plan, v1 PNG and review retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.02-The-Dasha-Mahavidyas/Matangi; tracker/report links resolve."}
+  ]
+}

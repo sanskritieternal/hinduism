@@ -1,0 +1,25 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Opened saved v2 PNG. Pratyangira has a single dark plum leonine feminine head with flame-shaped mane, one modestly clothed body, four connected arms, a side-saddle support on one tawny lion, and two separate deity feet on front stone. The four hands hold exactly an upright trident, hourglass damaru, coiled rope noose and clean skull-shaped cup with red petals. This selects the four-object lion-rider Sritattvanidhi family summarized by the University of Kerala study; physical hand allocation, modern opaque clothing and devotional scene are interpretive and not asserted universal. It is distinct from the preceding weaponless Narasimhi.",
+    "V1's mount appeared photographic. V2 draws its mane, muzzle, eyes, limbs and paws with prominent contours and simplified painted planes consistent with the Goddess and moonlit temple. The lion is a separate single participant with head, ears, mane, body, four plausible grounded paws and full tail inside frame. Some far-side legs are naturally overlapped by body and saddle; their hidden paths are not directly verified. The Goddess's covered knees descend as two sari-draped leg paths ending in two fully visible bare feet with ankles/toes and separate contact points.",
+    "The calm nighttime threshold, crescent moon and lamps establish a distinct protective scene. Crown, flame mane, trident tip/base, noose, cup, whole lion/tail and all feet have margins. No visible text, watermark, logo, border, accidental crop, gore or material structural defect. Saved genuine PNG opens at 1254 x 1254; 2000 target unavailable and no resize. Exact full V8 archive, base submission, v1/v2 PNGs and v2 edit retained."
+  ],
+  "checks": [
+    {"label":"Identity/source","pass":true,"evidence":"Pratyangira of catalogue section 3.4; four objects and lion mount from Sritattvanidhi as summarized by University of Kerala study. Government of India National Museum note supports independent lion-faced Shaiva depiction but standing variant is not merged."},
+    {"label":"Features/attire","pass":true,"evidence":"Dark lion-faced Goddess, fierce protective eyes, flame mane, crown, opaque plum blouse and sari with copper ornaments; no exposed torso or gore."},
+    {"label":"Counts/connections","pass":true,"evidence":"One head, four distinct shoulder-to-hand chains and two distinct draped leg paths to two feet. Covered knees/hip and far lion limbs are not claimed directly visible."},
+    {"label":"V8 feet and leg visibility","pass":true,"evidence":"Both Goddess feet separately show ankles/toes and front-platform contacts, distinguishable from the lion's four paws."},
+    {"label":"Hands/objects","pass":true,"evidence":"Upper deity-right trident grip, lower right damaru, upper deity-left coiled rope noose and lower left petal-filled symbolic skull cup; four roles separated and objects not interpenetrating."},
+    {"label":"Support/draping","pass":true,"evidence":"Side-saddle pelvis supported over lion back with two sari-covered leg paths descending to front stone; lion stands on four plausible paws."},
+    {"label":"Participants/vahana","pass":true,"evidence":"One complete separately drawn tawny lion, head/mane/body/four plausible legs and full tail within square. Far-side overlaps are noted."},
+    {"label":"Framing","pass":true,"evidence":"Crown/flame mane, complete trident, noose, cup, sari, both deity feet and lion tail/paws all inside margins."},
+    {"label":"Style","pass":true,"evidence":"Targeted v2 adds strong 2D anime outlines and painted depth to lion as well as Goddess, cloth and architecture."},
+    {"label":"Scene/light","pass":true,"evidence":"Moonlit temple threshold with amber lamps, plum clothing and quiet protective focus."},
+    {"label":"Restrictions","pass":true,"evidence":"No visible text, watermark, logo, border, crop, gore or material structural defect."},
+    {"label":"File","pass":true,"evidence":"Saved genuine v2 PNG opened at 1254 x 1254; 2000-square target unmet without upscaling."},
+    {"label":"Artifacts","pass":true,"evidence":"Exact V8 base submission, complete archive, plan, v1/v2 PNGs, v2 edit and review retained; built-in imagegen."},
+    {"label":"Hierarchy","pass":true,"evidence":"Artifacts under output/03-The-Tridevi-Supreme-Mahashakti/03.04-The-Saptamatrikas-and-Ashta-Matrikas/Pratyangira; tracker/report links resolve."}
+  ]
+}

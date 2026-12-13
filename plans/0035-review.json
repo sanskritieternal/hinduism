@@ -1,0 +1,75 @@
+{
+  "selected_version": 3,
+  "status": "needs-review",
+  "observations": [
+    "First version had twelve heads/sixteen arms; second corrected heads to ten. Third removes palm lettering and expands arm fan, but only eighteen distinct arms can be counted, short of twenty.",
+    "Explicit toe-check contact also remains ambiguous. Three-attempt limit reached; retain candidate and report unresolved defects, continue queue without marking verified."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Mountain-lifting Ravana beneath seated Shiva/Parvati follows selected INTACH narrative."
+    },
+    {
+      "pass": true,
+      "label": "Features/attire",
+      "evidence": "Adult divine couple and mature crowned king, distinct complexions, modest draping and sacred ornaments."
+    },
+    {
+      "pass": false,
+      "label": "Counts/connections",
+      "evidence": "Ten Ravana heads achieved (5+4+1), but only NINE arm endpoints each side remain clearly countable:18 rather than intended20. Cannot claim two unseen arms without evidence. Shiva4/Parvati2 and Ravana2legs coherent."
+    },
+    {
+      "pass": true,
+      "label": "Hands/objects",
+      "evidence": "Two highest Ravana hands contact mountain; other visible hands fan outward. Couple axe/deer/abhaya/embrace/lily readable."
+    },
+    {
+      "pass": false,
+      "label": "Support/draping",
+      "evidence": "Ravana grounded lifting stance and couple seat coherent, but Shiva's explicit toe-check contact remains ambiguous; pendant foot hangs close to highest Ravana crown."
+    },
+    {
+      "pass": true,
+      "label": "Participants/vahana",
+      "evidence": "Only three principal figures and miniature deer, no mixed ten-arm Cleveland variant."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "All heads/crowns, fan palms, body/cloth/feet fit square."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Drawn anime contours/expressive adult faces and richly painted cloth/rock/mountain scene."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Readable stacked mountain narrative and coherent silver-blue light/copper/emerald palette."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "Palm lettering removed in third version; no visible watermark/logo/border or graphic injury."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "True1254 ×1254 PNG,2000 target unmet without resampling."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "Three versions/two exact edit prompts, full master/submission, plan/report saved."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Source2.1 /Selected Additional Forms/Ravana-Anugraha folder."
+    }
+  ]
+}

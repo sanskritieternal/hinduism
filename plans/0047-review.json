@@ -1,0 +1,77 @@
+{
+  "selected_version": 2,
+  "status": "verified",
+  "observations": [
+    "Exactly three small rounded sacred forms share one recessed water-filled hollow and surrounding pindi. Selected physical arrangement follows the institutional census description, not a literal three-human-face interpretation.",
+    "v2 strengthens painted stone planes, fine drawn relief/petal lines and illustrated water, and pulls back enough to show full main pindi/plinth and outlet.",
+    "The depiction is an original devotional evocation of the documented recessed triple form; it is not an exact scale model or photograph of the current shrine and adornment. Peripheral wall relief is environmental architecture.",
+    "Full master archive exceeds the tool limit; faithful exact submission condenses all19 sections, preserves full master Sections2–19 in archive."
+  ],
+  "checks": [
+    {
+      "pass": true,
+      "label": "Identity/source",
+      "evidence": "Catalogue line186 and government Nashik census description: one hollow/pit with three small lingas representing Brahma/Vishnu/Mahesh."
+    },
+    {
+      "pass": true,
+      "label": "Features/attributes",
+      "evidence": "Three small rounded dark stone forms in shared water-filled hollow; bilva and white/yellow flowers on rim, no anthropomorphic faces or covering crown."
+    },
+    {
+      "na": true,
+      "label": "Humanoid heads/arms/legs",
+      "evidence": "Aniconic shrine manifestation has no human anatomy. Exactly three sacred small forms visible within one pindi."
+    },
+    {
+      "na": true,
+      "label": "Hands/fingers/mudras",
+      "evidence": "No human hands or held attributes in selected main sacred form."
+    },
+    {
+      "pass": true,
+      "label": "Support/draping",
+      "evidence": "Small forms emerge from hollow floor beneath water; no floating stones. Continuous pindi rim/channel, stable broad stone plinth, flowers rest/float naturally."
+    },
+    {
+      "na": true,
+      "label": "Vahana/participants",
+      "evidence": "No live animal or human participant; wall relief is architectural carving."
+    },
+    {
+      "pass": true,
+      "label": "Framing",
+      "evidence": "v2 main pindi, entire spout and complete supporting plinth inside frame with visible floor beneath; peripheral offering tray intentionally continues beyond edge."
+    },
+    {
+      "pass": true,
+      "label": "Style",
+      "evidence": "Drawn selective contours, painted angular stone patches, grouped highlights, designed ripples and stylized flower petals unify scene."
+    },
+    {
+      "pass": true,
+      "label": "Scene/light",
+      "evidence": "Cool daylight through lattice and warm lamp at left; recessed triple form remains visible and focal rather than obscured by offerings."
+    },
+    {
+      "pass": true,
+      "label": "Restrictions",
+      "evidence": "No visible lettering, logos, watermark, border or accidental main sacred-object crop."
+    },
+    {
+      "pass": true,
+      "label": "File",
+      "evidence": "Saved v2 opens as true square1254 x1254 PNG. Requested target2000 not returned, no resizing."
+    },
+    {
+      "pass": true,
+      "label": "Artifacts",
+      "evidence": "v1/v2 and exact edit/generation prompts, full master archive, source-linked plan and report retained."
+    },
+    {
+      "pass": true,
+      "label": "Hierarchy",
+      "evidence": "Named Trimbakeshwar directory under source Jyotirlinga hierarchy; artifact links saved."
+    }
+  ]
+}

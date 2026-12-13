@@ -1,0 +1,24 @@
+{
+ "selected_version":2,"status":"verified",
+ "observations":[
+  "Saved v2 opened. One adult blue masculine human head/four arms/two grounded feet. CPSG checked: lower deity-RIGHT disc, upper RIGHT lotus, upper LEFT conch, lower LEFT grounded mace. Catalogue298/Harnahalli table/CC20.222/233 agree. Normal standing Chaturvimshati type without Jagannath wooden form, consort or extra head.",
+  "Lower-right index supports disc axis, upper-right closed fingers/thumb hold lotus stem, upper-left fingers cup conch, lower-left hand encloses continuous mace shaft. Back shell digits and shoulder roots under drape/garland naturally concealed, not directly verified. Four readable plausible arm chains with no extra limb/material intersection. Feet/mace head grounded on flat octagonal disk, level hips/natural knees under opaque yellow/pale-rose silk folds.",
+  "V1 tight crown and overly rendered garden/gold revised in v2. Crown has about23percent sky and full base about7percent lower paving, numerically different but adequate complete margins. Lotus is bud rather than open bloom, remains padma. Fine mature anime face/eye/hair/hand/silk contours and designed painted skin/stone/cloud/leaf/flower planes improve drawn consistency; gold retains rich soft shading. Gracious slight smile and blue-yellow-rose focal figure coherent in apricot dawn, no exact shrine/event claim.",
+  "No visible writing/logo/watermark/border or material structural defect. Actual1254x1254PNG below2000target without resize. Full master archive/all19-section23597-character exact condensed submission, two versions and exact edit saved for32k limit."
+ ],
+ "checks":[
+  {"pass":true,"label":"Identity/source","evidence":"Catalogue298/Harnahalli/CC20.222/233 CPSG physical hand mapping verified."},
+  {"pass":true,"label":"Features/attire","evidence":"Mature blue face/dark waves/crown/mark/thread/jewel/white-pink garland/yellow-pale-rose silk coherent."},
+  {"pass":true,"label":"Counts/connections","evidence":"One head/four plausible arm chains/two feet; covered roots/legs qualified, no extra limb."},
+  {"pass":true,"label":"Hands/objects","evidence":"Disc index axis support/closed lotus stem grip/conch cup/mace enclosure and ground contact plausible; hidden digits qualified."},
+  {"pass":true,"label":"Support/draping","evidence":"Feet/mace on full octagonal disk, level hips/natural knees/gravity folds."},
+  {"na":true,"label":"Participants/vahana","evidence":"Solo selected standing four-emblem type has no required participant or vahana."},
+  {"pass":true,"label":"Framing","evidence":"Full crown/emblems/cloth/feet/mace/platform inside adequate margins; numeric variance disclosed."},
+  {"pass":true,"label":"Style","evidence":"Fine adult anime contours and designed painted garden/sky/stone/material planes with soft depth."},
+  {"pass":true,"label":"Scene/light","evidence":"Gracious slight smile and sapphire-yellow-rose focal figure coherent against apricot dawn garden."},
+  {"pass":true,"label":"Restrictions","evidence":"No visible text/logo/watermark/border, essential crop or material structural flaw."},
+  {"pass":true,"label":"File","evidence":"Saved v2 opens, true square1254PNG; unmet2000target disclosed without resizing."},
+  {"pass":true,"label":"Artifacts","evidence":"Built-in generation/edit; full archive/exact23597-character submission/plan/two versions/exact edit/report retained."},
+  {"pass":true,"label":"Hierarchy","evidence":"Purushottama under catalogue Chaturvimshati headings with images/prompts/reports and tracker links."}
+ ]
+}
