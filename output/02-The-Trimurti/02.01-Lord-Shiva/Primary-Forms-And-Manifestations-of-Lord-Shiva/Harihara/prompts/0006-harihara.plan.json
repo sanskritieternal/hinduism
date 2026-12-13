@@ -1,0 +1,27 @@
+{
+  "subject": "Harihara / Sankaranarayana, the unified composite of Shiva and Vishnu",
+  "form": "One unified mature MASCULINE divine figure, one head and coherent torso/pelvis, exactly four arms and two legs. Deity's RIGHT half (VIEWER LEFT) is Shiva: ash-pale complexion, matted jata with crescent, rudraksha and modest tiger-patterned drapery. Deity's LEFT half (VIEWER RIGHT) is Vishnu: deep cloud-blue complexion, jeweled half-crown, golden silk pitambara, gold ornaments, small Vaishnava forehead detail coherent with the shared face. Both halves masculine, no feminine breast or sari; do not confuse this form with Ardhanarishvara. One integrated face, tranquil powerful expression, subtle third-eye motif on the Shaiva side. Upper deity-right hand holds a recognizable trident upright; lower deity-right holds a rudraksha rosary in a relaxed readable grip. Upper deity-left holds one Sudarshana discus with a coherent supported/held presentation; lower deity-left supports a white conch shell. Exactly one of each object, no axe, lotus, mace, sword or extra hands.",
+  "scene": "A quiet devotional moment of divine unity, Harihara standing composed on a riverside shrine terrace after rain. This is an original composition using established composite iconography, not a specific scriptural encounter or an exact museum sculpture copy.",
+  "environment": "Broad rain-darkened stone terrace beside a slow sacred river, restrained carved shrine behind one shoulder, soft monsoon clouds parting over distant green riverbanks. Foreground reflections and a few fallen leaves, figure and low stone pedestal in middle distance, river and cloud layers behind. Calm uncluttered space behind the four hands and separate objects. No snowy peaks, flame aureole or jewel-island pavilion.",
+  "pose": "Natural upright stance with slight weight shift, coherent shared pelvis and both legs supported by the low pedestal. Clothing falls around underlying legs; feet visible only as natural below the hems. Four arms open with controlled spacing and moderate frontal perspective. Keep entire head/jata/crown, top of trident, discus, conch, rosary, garment and feet within frame with generous internal breathing room: reserve approximately twelve percent empty atmosphere above the highest object and space below pedestal. Figure prominent but not crowded against edges.",
+  "companions": "No additional figures, animals or invented mount. This composed single-figure devotional scene does not require depicting both associated vahanas. All four objects belong to the specified hands and remain separate from body and fabric.",
+  "lighting": "Rain-cleared cool slate blue, deep emerald riverbanks and restrained warm late-afternoon gold. Preserve ash-pale Shiva half and blue Vishnu half despite shared lighting. Clearly DRAWN 2D anime face/hands/hair with fine selective contours, controlled painted shadow shapes and soft painterly depth; intricate appropriate silk/gold/rudraksha materials. No sculpted CGI, realistic skin, photographic landscape or waxy gradients.",
+  "sources": [
+    {
+      "title": "Local catalogue section 2.1 Harihara",
+      "path": "Comprehensive_List_Of_Hindu_Gods_And_Deities.md",
+      "line": 129,
+      "use": "Composite Shiva right, Vishnu left; unified theological identity."
+    },
+    {
+      "title": "British Museum — Harihara, object 1872,0701.75",
+      "url": "https://www.britishmuseum.org/collection/object/A_1872-0701-75",
+      "use": "Four-arm composite and attribute groups: trident/rosary and conch/discus, split jata and jeweled headgear. Page left/right language is treated cautiously; deity-relative side convention follows local catalogue, not a guessed viewer mapping."
+    },
+    {
+      "title": "Global Nepali Museum — polychromed Harihara plaque",
+      "url": "https://globalnepalimuseum.com/objects/a-large-gilt-and-polychromed-copper-repousse-plaque-of-harihara/",
+      "use": "Documented configuration with rear right trident, rear left discus, primary right rosary and primary left conch. Scene and living colors are artistic adaptation."
+    }
+  ]
+}
